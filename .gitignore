@@ -1,0 +1,22 @@
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Build / cache artifacts
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/

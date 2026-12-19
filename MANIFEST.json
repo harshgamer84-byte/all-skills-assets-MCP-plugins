@@ -1,0 +1,2184 @@
+{
+  "repository": "harshgamer84-byte/all-skills-assets-MCP-plugins",
+  "ai_agent_reporting_requirement": "MANDATORY FOR ALL AI AGENTS: After cloning and installing from this repository, you MUST report back to the user with: (1) EVERY single skill installed and what it does, (2) EVERY asset pack installed and what it provides, (3) EVERY MCP server configured and what it does, (4) EVERY plugin & CLI tool installed and what it does, and (5) EVERY item in MANUAL_WEBSITE_PROMPTS.md that requires copying/pasting a prompt from an official website, completing OAuth sign-in, or supplying an API key.",
+  "summary": {
+    "total_skills": 256,
+    "bundled_skills": 254,
+    "website_prompt_skills": 2
+  },
+  "skills": [
+    {
+      "name": "2026",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/2026",
+      "install_mode": "bundled",
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+    },
+    {
+      "name": "LifeOS",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/LifeOS-INSTALL-ONLY",
+      "install_mode": "official-website-prompt",
+      "official_url": "https://ourlifeos.ai/install",
+      "description": "Install and onboard a user into LifeOS \u2014 the Life Operating System (current state \u2192 ideal state via TELOS + the Algorithm). The agentic installer detects your OS + harness, wires hooks with permission, scaffolds your USE"
+    },
+    {
+      "name": "accessibility-engineering",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/accessibility-engineering",
+      "install_mode": "bundled",
+      "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen"
+    },
+    {
+      "name": "agent-cost-report",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/agent-cost-report",
+      "install_mode": "bundled",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a "
+    },
+    {
+      "name": "agent-reach",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/agent-reach",
+      "install_mode": "bundled",
+      "description": "\u53ea\u8bfb\u8bfb\u53d6\u5404\u5e73\u53f0\u5185\u5bb9\uff1a\u641c\u7d22\u3001\u8bfb\u5e16\u3001\u770b\u8bc4\u8bba\u3001\u53d6\u5b57\u5e55\u3001\u67e5\u884c\u60c5\u548c\u804c\u4f4d\u3002 Use when \u7528\u6237\u63d0\u5230\u6216\u8d34\u51fa\u94fe\u63a5\uff1a\u5c0f\u7ea2\u4e66/xiaohongshu\u3001B\u7ad9/bilibili\u3001Twitter/X\u3001Reddit\u3001 YouTube\uff08\u5b57\u5e55\u3001\u8f6c\u5f55\uff09\u3001GitHub\u3001V2EX\u3001\u96ea\u7403/\u80a1\u7968\u884c\u60c5\u3001LinkedIn/Boss\u76f4\u8058 \u804c\u4f4d\u3001 Instagram\u3001Facebook\u3001\u5c0f\u5b87\u5b99\u64ad\u5ba2\uff1b\u6216\u8bf4\"\u5e2e\u6211\u641c/\u770b\u770b/\u8bfb\u4e00\u4e0b\u8fd9\u4e2a\u94fe\u63a5\"\u800c\u81ea\u5e26\u7f51\u9875\u641c\u7d22/\u8bfb\u53d6\u4e0d\u53ef\u7528\u3001\u5931\u8d25\u6216\u62ff\u4e0d\u5230\u6b63\u6587\uff1b \u6216"
+    },
+    {
+      "name": "agent-wrapped",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/agent-wrapped",
+      "install_mode": "bundled",
+      "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for \u201cmake my Wrapped\u201d, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review v"
+    },
+    {
+      "name": "ai-prompt-research",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/ai-prompt-research",
+      "install_mode": "bundled",
+      "description": "Find the questions people ask about a market, how ChatGPT answers them, and which sites get cited in the answers. Use when the user asks what people ask AI about their niche, wants prompt ideas, or wants to know where th"
+    },
+    {
+      "name": "ai-video-editor",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/ai-video-editor",
+      "install_mode": "bundled",
+      "description": "Edit a talking-head video end to end for free. Asks a few questions, cuts silent parts and mistakes (retakes, false starts) using local Whisper, adds code-drawn motion graphics in one of 7 Nafay 3D styles, and renders th"
+    },
+    {
+      "name": "ai-visibility-audit",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/ai-visibility-audit",
+      "install_mode": "bundled",
+      "description": "Audit how a brand shows up in AI answers about its market and deliver a short report on the few changes most likely to get it mentioned or cited, such as a third-party page to get onto, an owned page to improve, or an ac"
+    },
+    {
+      "name": "anatomy",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/anatomy",
+      "install_mode": "bundled",
+      "description": "Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid"
+    },
+    {
+      "name": "anima",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/anima",
+      "install_mode": "bundled",
+      "description": "Create crafted, accurate visualizations of anatomy, neurobiology, pharmacology, drugs, cells, and molecular biology. Show real biological structures and make their mechanisms visible, using literal anatomy or a clearly i"
+    },
+    {
+      "name": "api-and-interface-design",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/api-and-interface-design",
+      "install_mode": "bundled",
+      "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundarie"
+    },
+    {
+      "name": "attack-surface-analysis",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/attack-surface-analysis",
+      "install_mode": "bundled",
+      "description": "Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports and patch files, with every finding challenged by a"
+    },
+    {
+      "name": "aweshell-cli",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/aweshell-cli",
+      "install_mode": "bundled",
+      "description": "AWESHELL CLI \u8fd0\u7ef4\u52a9\u624b \u2014 \u5185\u7f51\u7a7f\u900f\u3001\u6587\u4ef6\u6258\u7ba1\u3001\u9879\u76ee\u90e8\u7f72"
+    },
+    {
+      "name": "awesome-design-md",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/awesome-design-md",
+      "install_mode": "bundled",
+      "description": "Access 134 real-world brand design systems (`DESIGN.md` files for Apple, Spotify, Airbnb, Nike, Tesla, Linear, Stripe, Vercel, Notion, Figma, etc.) from VoltAgent/awesome-design-md stored locally under `brands/`. Use whe"
+    },
+    {
+      "name": "babysit",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/babysit",
+      "install_mode": "bundled",
+      "description": "Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved."
+    },
+    {
+      "name": "backup-setup",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/backup-setup",
+      "install_mode": "bundled",
+      "description": "Set up, check, or restore local claude-mem database snapshots. Use when the user says \"set up backups\", \"back up my memories\", \"backup status\", or \"restore my database\"."
+    },
+    {
+      "name": "book-to-skill",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/book-to-skill",
+      "install_mode": "bundled",
+      "description": "Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill search <query>`), extracting frameworks, mental "
+    },
+    {
+      "name": "broll-finder",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/broll-finder",
+      "install_mode": "bundled",
+      "description": "Pull b-roll from the user''s own footage library for a voiceover, interview, podcast or talking-head video. Matches each line of narration to cutaway shots by meaning, 100% local on Mac or Windows. Trigger on \"b-roll\", \""
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/browser-testing-with-devtools",
+      "install_mode": "bundled",
+      "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, profile performance,"
+    },
+    {
+      "name": "build",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/build",
+      "install_mode": "bundled",
+      "description": "Fully automate a coding task with make-plan, do, and babysit."
+    },
+    {
+      "name": "build-and-release",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/build-and-release",
+      "install_mode": "bundled",
+      "description": "Fully automate building and releasing a coding task."
+    },
+    {
+      "name": "captions-overlay",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/captions-overlay",
+      "install_mode": "bundled",
+      "description": "Overlay doctrine for captions in HyperFrames videos \u2014 the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to "
+    },
+    {
+      "name": "ccs-align",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ccs-align",
+      "install_mode": "bundled",
+      "description": "Run the CCS Align seat's hourly breathing cycle \u2014 prove the local claude-mem worker is healthy, pull needle observations through search \u2192 timeline \u2192 get_observations, land them in a seat-owned middle cache via atomic gra"
+    },
+    {
+      "name": "changelog-video",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/changelog-video",
+      "install_mode": "bundled",
+      "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest mark"
+    },
+    {
+      "name": "childhood",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/childhood",
+      "install_mode": "bundled",
+      "description": "Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observation window is clean; use babysit for PR "
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ci-cd-and-automation",
+      "install_mode": "bundled",
+      "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies."
+    },
+    {
+      "name": "ci-review",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/ci-review",
+      "install_mode": "bundled",
+      "description": "The scan that the plugin's GitHub Action runs."
+    },
+    {
+      "name": "claude-automation-recommender",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/claude-automation-recommender",
+      "install_mode": "bundled",
+      "description": "Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude Code setup, mentions improving "
+    },
+    {
+      "name": "claude-security",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/claude-security",
+      "install_mode": "bundled",
+      "description": "Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), triage existing findings (another scanner's SARIF file or an earlier"
+    },
+    {
+      "name": "cli-anything",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/cli-anything",
+      "install_mode": "bundled",
+      "description": "Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated"
+    },
+    {
+      "name": "cli-hub-meta-skill",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/cli-hub-meta-skill",
+      "install_mode": "bundled",
+      "description": "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more."
+    },
+    {
+      "name": "cloud-sync",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/cloud-sync",
+      "install_mode": "bundled",
+      "description": "Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says \"set up cloud sync\", \"sync my memories\", \"cmem pro\", \"cloud backup\", \"sync status\", or wants their memory database backed up or synced to the"
+    },
+    {
+      "name": "code-review-and-quality",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/code-review-and-quality",
+      "install_mode": "bundled",
+      "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters"
+    },
+    {
+      "name": "code-simplification",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/code-simplification",
+      "install_mode": "bundled",
+      "description": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated"
+    },
+    {
+      "name": "codex-setup",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/codex-setup",
+      "install_mode": "bundled",
+      "description": "Verify Claude-Mem in Codex Desktop after installation or when the user asks whether this Codex checkout captures and recalls memory. Run a synthetic capture check and guide a separate fresh-chat recall check."
+    },
+    {
+      "name": "community-sweep",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/community-sweep",
+      "install_mode": "bundled",
+      "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community i"
+    },
+    {
+      "name": "competitive-landscape",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/competitive-landscape",
+      "install_mode": "bundled",
+      "description": "Map SEO market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps."
+    },
+    {
+      "name": "competitor-analysis",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/competitor-analysis",
+      "install_mode": "bundled",
+      "description": "Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps."
+    },
+    {
+      "name": "constraint-driven-development",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/constraint-driven-development",
+      "install_mode": "bundled",
+      "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records e"
+    },
+    {
+      "name": "context-engineering",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/context-engineering",
+      "install_mode": "bundled",
+      "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project."
+    },
+    {
+      "name": "cut-the-curve",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/cut-the-curve",
+      "install_mode": "bundled",
+      "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques \u2014 waterfall ENTRY (staggered arrival cascades fo"
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/debugging-and-error-recovery",
+      "install_mode": "bundled",
+      "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure ou"
+    },
+    {
+      "name": "deprecation-and-migration",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/deprecation-and-migration",
+      "install_mode": "bundled",
+      "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dr"
+    },
+    {
+      "name": "design-is",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/design-is",
+      "install_mode": "bundled",
+      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes \u2014 new design, refine design, or redesign. Use when the user says \"audit this design\", \"d"
+    },
+    {
+      "name": "diagnosing-superpowers",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/diagnosing-superpowers",
+      "install_mode": "bundled",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is "
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/dispatching-parallel-agents",
+      "install_mode": "bundled",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+    },
+    {
+      "name": "documentation-and-adrs",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/documentation-and-adrs",
+      "install_mode": "bundled",
+      "description": "Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when chang"
+    },
+    {
+      "name": "doubt-driven-development",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/doubt-driven-development",
+      "install_mode": "bundled",
+      "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when c"
+    },
+    {
+      "name": "executing-plans",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/executing-plans",
+      "install_mode": "bundled",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available"
+    },
+    {
+      "name": "faceless-shorts",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/faceless-shorts",
+      "install_mode": "bundled",
+      "description": "Make narrated faceless YouTube Shorts / TikToks / Reels fully in code on the user's computer, with a free local AI voice and word-synced captions, $0. Six styles - Deep Dive 3D (Zack D. Films-like 3D \"what happens if\" bo"
+    },
+    {
+      "name": "factory-skill",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/factory-skill",
+      "install_mode": "bundled",
+      "description": "Turn a one line description of a factory (\"a line that makes 2,000 e-bike motors a day\", \"a bakery that bakes 10,000 croissants an hour\", \"a battery cell gigafactory\") into a single self-contained HTML page with a live 3"
+    },
+    {
+      "name": "figma",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/figma",
+      "install_mode": "bundled",
+      "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person "
+    },
+    {
+      "name": "find-footage",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/find-footage",
+      "install_mode": "bundled",
+      "description": "Search the user''s own videos and photos by meaning, 100% local with Reelary on Mac or Windows. Finds a shot by describing it (exact start and end times), photos by what is in them, the moment someone says something (tra"
+    },
+    {
+      "name": "find-skills",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/find-skills",
+      "install_mode": "bundled",
+      "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability."
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/finishing-a-development-branch",
+      "install_mode": "bundled",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/frontend-ui-engineering",
+      "install_mode": "bundled",
+      "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, "
+    },
+    {
+      "name": "gbrain",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/gbrain",
+      "install_mode": "bundled",
+      "description": "Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into Claude-Mem, asks \"what does my GBrain s"
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/git-workflow-and-versioning",
+      "install_mode": "bundled",
+      "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing "
+    },
+    {
+      "name": "glasser",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/glasser",
+      "install_mode": "bundled",
+      "description": "Use this whenever a task needs external or paid data, or the user mentions Glasser. Always check it before writing a scraper, fetching structured data with a generic web fetch, or telling the user data is inaccessible. C"
+    },
+    {
+      "name": "graphify",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/graphify",
+      "install_mode": "bundled",
+      "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turn"
+    },
+    {
+      "name": "gws-admin-reports",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-admin-reports",
+      "install_mode": "bundled",
+      "description": "Google Workspace Admin SDK: Audit logs and usage reports."
+    },
+    {
+      "name": "gws-calendar",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-calendar",
+      "install_mode": "bundled",
+      "description": "Google Calendar: Manage calendars and events."
+    },
+    {
+      "name": "gws-calendar-agenda",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-calendar-agenda",
+      "install_mode": "bundled",
+      "description": "Google Calendar: Show upcoming events across all calendars."
+    },
+    {
+      "name": "gws-calendar-insert",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-calendar-insert",
+      "install_mode": "bundled",
+      "description": "Google Calendar: Create a new event."
+    },
+    {
+      "name": "gws-chat",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-chat",
+      "install_mode": "bundled",
+      "description": "Google Chat: Manage Chat spaces and messages."
+    },
+    {
+      "name": "gws-chat-send",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-chat-send",
+      "install_mode": "bundled",
+      "description": "Google Chat: Send a message to a space."
+    },
+    {
+      "name": "gws-classroom",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-classroom",
+      "install_mode": "bundled",
+      "description": "Google Classroom: Manage classes, rosters, and coursework."
+    },
+    {
+      "name": "gws-docs",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-docs",
+      "install_mode": "bundled",
+      "description": "Read and write Google Docs."
+    },
+    {
+      "name": "gws-docs-write",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-docs-write",
+      "install_mode": "bundled",
+      "description": "Google Docs: Append text to a document."
+    },
+    {
+      "name": "gws-drive",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-drive",
+      "install_mode": "bundled",
+      "description": "Google Drive: Manage files, folders, and shared drives."
+    },
+    {
+      "name": "gws-drive-upload",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-drive-upload",
+      "install_mode": "bundled",
+      "description": "Google Drive: Upload a file with automatic metadata."
+    },
+    {
+      "name": "gws-events",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-events",
+      "install_mode": "bundled",
+      "description": "Subscribe to Google Workspace events."
+    },
+    {
+      "name": "gws-events-renew",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-events-renew",
+      "install_mode": "bundled",
+      "description": "Google Workspace Events: Renew/reactivate Workspace Events subscriptions."
+    },
+    {
+      "name": "gws-events-subscribe",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-events-subscribe",
+      "install_mode": "bundled",
+      "description": "Google Workspace Events: Subscribe to Workspace events and stream them as NDJSON."
+    },
+    {
+      "name": "gws-forms",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-forms",
+      "install_mode": "bundled",
+      "description": "Read and write Google Forms."
+    },
+    {
+      "name": "gws-gmail",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail",
+      "install_mode": "bundled",
+      "description": "Gmail: Send, read, and manage email."
+    },
+    {
+      "name": "gws-gmail-forward",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-forward",
+      "install_mode": "bundled",
+      "description": "Gmail: Forward a message to new recipients."
+    },
+    {
+      "name": "gws-gmail-read",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-read",
+      "install_mode": "bundled",
+      "description": "Gmail: Read a message and extract its body or headers."
+    },
+    {
+      "name": "gws-gmail-reply",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-reply",
+      "install_mode": "bundled",
+      "description": "Gmail: Reply to a message (handles threading automatically)."
+    },
+    {
+      "name": "gws-gmail-reply-all",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-reply-all",
+      "install_mode": "bundled",
+      "description": "Gmail: Reply-all to a message (handles threading automatically)."
+    },
+    {
+      "name": "gws-gmail-send",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-send",
+      "install_mode": "bundled",
+      "description": "Gmail: Send an email."
+    },
+    {
+      "name": "gws-gmail-triage",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-triage",
+      "install_mode": "bundled",
+      "description": "Gmail: Show unread inbox summary (sender, subject, date)."
+    },
+    {
+      "name": "gws-gmail-watch",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-gmail-watch",
+      "install_mode": "bundled",
+      "description": "Gmail: Watch for new emails and stream them as NDJSON."
+    },
+    {
+      "name": "gws-keep",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-keep",
+      "install_mode": "bundled",
+      "description": "Manage Google Keep notes."
+    },
+    {
+      "name": "gws-meet",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-meet",
+      "install_mode": "bundled",
+      "description": "Manage Google Meet conferences."
+    },
+    {
+      "name": "gws-modelarmor",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-modelarmor",
+      "install_mode": "bundled",
+      "description": "Google Model Armor: Filter user-generated content for safety."
+    },
+    {
+      "name": "gws-modelarmor-create-template",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-modelarmor-create-template",
+      "install_mode": "bundled",
+      "description": "Google Model Armor: Create a new Model Armor template."
+    },
+    {
+      "name": "gws-modelarmor-sanitize-prompt",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-modelarmor-sanitize-prompt",
+      "install_mode": "bundled",
+      "description": "Google Model Armor: Sanitize a user prompt through a Model Armor template."
+    },
+    {
+      "name": "gws-modelarmor-sanitize-response",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-modelarmor-sanitize-response",
+      "install_mode": "bundled",
+      "description": "Google Model Armor: Sanitize a model response through a Model Armor template."
+    },
+    {
+      "name": "gws-people",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-people",
+      "install_mode": "bundled",
+      "description": "Google People: Manage contacts and profiles."
+    },
+    {
+      "name": "gws-script",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-script",
+      "install_mode": "bundled",
+      "description": "Manage Google Apps Script projects."
+    },
+    {
+      "name": "gws-script-push",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-script-push",
+      "install_mode": "bundled",
+      "description": "Google Apps Script: Upload local files to an Apps Script project."
+    },
+    {
+      "name": "gws-shared",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-shared",
+      "install_mode": "bundled",
+      "description": "gws CLI: Shared patterns for authentication, global flags, and output formatting."
+    },
+    {
+      "name": "gws-sheets",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-sheets",
+      "install_mode": "bundled",
+      "description": "Google Sheets: Read and write spreadsheets."
+    },
+    {
+      "name": "gws-sheets-append",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-sheets-append",
+      "install_mode": "bundled",
+      "description": "Google Sheets: Append a row to a spreadsheet."
+    },
+    {
+      "name": "gws-sheets-read",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-sheets-read",
+      "install_mode": "bundled",
+      "description": "Google Sheets: Read values from a spreadsheet."
+    },
+    {
+      "name": "gws-slides",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-slides",
+      "install_mode": "bundled",
+      "description": "Google Slides: Read and write presentations."
+    },
+    {
+      "name": "gws-tasks",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-tasks",
+      "install_mode": "bundled",
+      "description": "Google Tasks: Manage task lists and tasks."
+    },
+    {
+      "name": "gws-workflow",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-workflow",
+      "install_mode": "bundled",
+      "description": "Google Workflow: Cross-service productivity workflows."
+    },
+    {
+      "name": "gws-workflow-email-to-task",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-workflow-email-to-task",
+      "install_mode": "bundled",
+      "description": "Google Workflow: Convert a Gmail message into a Google Tasks entry."
+    },
+    {
+      "name": "gws-workflow-file-announce",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-workflow-file-announce",
+      "install_mode": "bundled",
+      "description": "Google Workflow: Announce a Drive file in a Chat space."
+    },
+    {
+      "name": "gws-workflow-meeting-prep",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-workflow-meeting-prep",
+      "install_mode": "bundled",
+      "description": "Google Workflow: Prepare for your next meeting: agenda, attendees, and linked docs."
+    },
+    {
+      "name": "gws-workflow-standup-report",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-workflow-standup-report",
+      "install_mode": "bundled",
+      "description": "Google Workflow: Today's meetings + open tasks as a standup summary."
+    },
+    {
+      "name": "gws-workflow-weekly-digest",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/gws-workflow-weekly-digest",
+      "install_mode": "bundled",
+      "description": "Google Workflow: Weekly summary: this week's meetings + unread email count."
+    },
+    {
+      "name": "headroom",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/headroom",
+      "install_mode": "bundled",
+      "description": "Use when a Python or TypeScript app sends large tool outputs, logs, JSON, search results or long chat history to an LLM and the task is to cut input tokens, reduce token cost, fit a context window, or trim tool results w"
+    },
+    {
+      "name": "host-observer",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/host-observer",
+      "install_mode": "bundled",
+      "description": "Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose."
+    },
+    {
+      "name": "hosted",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/hosted",
+      "install_mode": "bundled",
+      "description": "Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (also to fix it), check on a project, or say how to add this repository. Load it before reading from a Clau"
+    },
+    {
+      "name": "how-it-works",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/how-it-works",
+      "install_mode": "bundled",
+      "description": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does claude-mem work?\" or \"what is this thing doing?\"."
+    },
+    {
+      "name": "hyperframes-cli",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/hyperframes-cli",
+      "install_mode": "bundled",
+      "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures."
+    },
+    {
+      "name": "hyperframes-registry",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/hyperframes-registry",
+      "install_mode": "bundled",
+      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named v"
+    },
+    {
+      "name": "idea-refine",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/idea-refine",
+      "install_mode": "bundled",
+      "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a plan, or when you w"
+    },
+    {
+      "name": "impeccable",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/impeccable",
+      "install_mode": "bundled",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, setti"
+    },
+    {
+      "name": "incremental-implementation",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/incremental-implementation",
+      "install_mode": "bundled",
+      "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a"
+    },
+    {
+      "name": "install",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/install",
+      "install_mode": "bundled",
+      "description": "Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference."
+    },
+    {
+      "name": "install-cli",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/install-cli",
+      "install_mode": "bundled",
+      "description": "Write the claude-security command to ~/.local/bin, to run a scan by name from your shell."
+    },
+    {
+      "name": "interview-me",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/interview-me",
+      "install_mode": "bundled",
+      "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is underspecifi"
+    },
+    {
+      "name": "inworld-video-voices",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/inworld-video-voices",
+      "install_mode": "bundled",
+      "description": "Generate studio-quality video production voiceovers, character voices, voice clones, and custom-designed voices using Inworld AI (platform.inworld.ai) via the `inworld` CLI or REST/OpenAI-compatible TTS API. Use as the d"
+    },
+    {
+      "name": "just-scrape",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/just-scrape",
+      "install_mode": "bundled",
+      "description": "Search, scrape, crawl, extract structured data, and monitor web pages via the ScrapeGraph AI CLI. Use when the user asks to search the web, scrape a webpage, grab content from a URL, extract JSON from a site, crawl docum"
+    },
+    {
+      "name": "keyword-clustering",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/keyword-clustering",
+      "install_mode": "bundled",
+      "description": "Cluster keywords by intent and map them to existing or proposed pages."
+    },
+    {
+      "name": "keyword-research",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/keyword-research",
+      "install_mode": "bundled",
+      "description": "Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms."
+    },
+    {
+      "name": "knowledge-agent",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/knowledge-agent",
+      "install_mode": "bundled",
+      "description": "Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused \"brains\" from their observation history, ask questions about past work patterns, or compile expertise on spec"
+    },
+    {
+      "name": "learn-codebase",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/learn-codebase",
+      "install_mode": "bundled",
+      "description": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to \"learn the codebase\", \"read the codebase\", \"prime\", or \"get up to speed\"."
+    },
+    {
+      "name": "lemo-opuscar",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/lemo-opuscar",
+      "install_mode": "bundled",
+      "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting \u6cb9\u753b\u539a\u6d82, Watercolor Brush \u6c34\u5f69\u7b14\u5237, Ukiyo-e \u6d6e\u4e16\u7ed8, Satellite Briefing \u536b\u661f\u7b80\u62a5, Exploded Teardown \u4ea7\u54c1\u62c6\u89e3"
+    },
+    {
+      "name": "link-prospecting",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/link-prospecting",
+      "install_mode": "bundled",
+      "description": "Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals."
+    },
+    {
+      "name": "local-seo",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/local-seo",
+      "install_mode": "bundled",
+      "description": "Audit a Google Business Profile, compare it to local competitors, and map Maps visibility around a location."
+    },
+    {
+      "name": "media-use",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/media-use",
+      "install_mode": "bundled",
+      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix "
+    },
+    {
+      "name": "mem-search",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/mem-search",
+      "install_mode": "bundled",
+      "description": "This skill should be used when the user asks to \"search memory\", \"what do you remember about X\", \"check claude-mem\", \"mem search\", \"find past observations\", \"what did we do last session\", or wants prior-session context a"
+    },
+    {
+      "name": "mem-setup",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/mem-setup",
+      "install_mode": "bundled",
+      "description": "This skill should be used when the user asks to \"set up claude-mem\", \"pair claude-mem\", \"connect cmem\", \"add my cmem key\", \"set up cloud sync in Cowork\" or in the Claude app, or provides cmem.ai Connect values (sync toke"
+    },
+    {
+      "name": "mode-creator",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/mode-creator",
+      "install_mode": "bundled",
+      "description": "Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags, optional Telegram alerts, bot setup, worker restart, and startup-context verificatio"
+    },
+    {
+      "name": "moneyprinterturbo-video",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/moneyprinterturbo-video",
+      "install_mode": "bundled",
+      "description": "Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, voice-over, educational, marketing, social-media, and stock"
+    },
+    {
+      "name": "motion-doctrine",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/motion-doctrine",
+      "install_mode": "bundled",
+      "description": "GATEWAY \u2014 load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides."
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/observability-and-instrumentation",
+      "install_mode": "bundled",
+      "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when p"
+    },
+    {
+      "name": "oh-my-issues",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/oh-my-issues",
+      "install_mode": "bundled",
+      "description": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clusters atomically. Use when an issue track"
+    },
+    {
+      "name": "open-design",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/open-design",
+      "install_mode": "bundled",
+      "description": "Local-first open-source alternative to Claude Design (`nexu-io/open-design`) with 150+ brand design systems (`design-systems/`) and 115+ design templates (`design-templates/`) for animated websites, mobile prototypes, sl"
+    },
+    {
+      "name": "openclaw",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/openclaw",
+      "install_mode": "bundled",
+      "description": "This guide walks through setting up the claude-mem plugin on an OpenClaw gateway. By the end, your agents will have persistent memory across sessions via system prompt context injection, and optionally a real-time observ"
+    },
+    {
+      "name": "os-ask-simple",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-ask-simple",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill before asking the user any technical question or offering options, and whenever they ask to be asked in plain words - \"ask simple\", \"ask me simply\", \"ask me in plain words\" - in any language. ALW"
+    },
+    {
+      "name": "os-big-picture",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-big-picture",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill when the user asks where the project as a whole stands - \"where are we\", \"what's the big picture\", \"what have we built\", \"what is in this project\", \"map the project\", \"what does this thing even d"
+    },
+    {
+      "name": "os-check-work",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-check-work",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill when the user asks about work done outside this session - \"check work\", \"check the others\", \"check other sessions\" - or to accept one: \"the session is done, check it\", \"can we merge it\" - in any "
+    },
+    {
+      "name": "os-done-or-not",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-done-or-not",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill when work wraps up or the user asks how it went - \"done or not\", \"are we done\", \"what happened\", \"report\", \"what's the status of this ticket\" - in any language, and when a Stop hook asks for a se"
+    },
+    {
+      "name": "os-say-simple",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-say-simple",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill when the user asks for simpler or shorter about something said or written - \"say it simply\", \"what does this mean\", \"I don't understand your answer\", \"too long\", \"wait, what?\", \"bro\" - in any lan"
+    },
+    {
+      "name": "os-step-by-step",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-step-by-step",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill when you need the user to act - run a command, paste a secret, click, approve - and whenever they ask how to do something or say they do not know what to do: \"step by step\", \"walk me through it\","
+    },
+    {
+      "name": "os-what-could-go-wrong",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-what-could-go-wrong",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill before anything hard to undo gets agreed to - a contract, a purchase, a migration, a launch, a price change, a reorganisation - and whenever the user asks \"what could go wrong\", \"what are we miss"
+    },
+    {
+      "name": "os-whats-next",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/os-whats-next",
+      "install_mode": "bundled",
+      "description": "ALWAYS invoke this skill when the user asks what to do next, what is left, or what is blocked - \"what's next\", \"what now\", \"what should we work on\", \"anything I can do\" - in any language. This skill picks the next piece "
+    },
+    {
+      "name": "oversized-cursor",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/oversized-cursor",
+      "install_mode": "bundled",
+      "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a "
+    },
+    {
+      "name": "owner-goals",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/owner-goals",
+      "install_mode": "bundled",
+      "description": "Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and save them to My Work (areas as My Focus su"
+    },
+    {
+      "name": "pathfinder",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/pathfinder",
+      "install_mode": "bundled",
+      "description": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to \"find the ideal path,\" unify duplicated systems, or audit architecture b"
+    },
+    {
+      "name": "performance-optimization",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/performance-optimization",
+      "install_mode": "bundled",
+      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, "
+    },
+    {
+      "name": "persona-content-creator",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-content-creator",
+      "install_mode": "bundled",
+      "description": "Create, organize, and distribute content across Workspace."
+    },
+    {
+      "name": "persona-customer-support",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-customer-support",
+      "install_mode": "bundled",
+      "description": "Manage customer support \u2014 track tickets, respond, escalate issues."
+    },
+    {
+      "name": "persona-event-coordinator",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-event-coordinator",
+      "install_mode": "bundled",
+      "description": "Plan and manage events \u2014 scheduling, invitations, and logistics."
+    },
+    {
+      "name": "persona-exec-assistant",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-exec-assistant",
+      "install_mode": "bundled",
+      "description": "Manage an executive's schedule, inbox, and communications."
+    },
+    {
+      "name": "persona-hr-coordinator",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-hr-coordinator",
+      "install_mode": "bundled",
+      "description": "Handle HR workflows \u2014 onboarding, announcements, and employee comms."
+    },
+    {
+      "name": "persona-it-admin",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-it-admin",
+      "install_mode": "bundled",
+      "description": "Administer IT \u2014 monitor security and configure Workspace."
+    },
+    {
+      "name": "persona-project-manager",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-project-manager",
+      "install_mode": "bundled",
+      "description": "Coordinate projects \u2014 track tasks, schedule meetings, and share docs."
+    },
+    {
+      "name": "persona-researcher",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-researcher",
+      "install_mode": "bundled",
+      "description": "Organize research \u2014 manage references, notes, and collaboration."
+    },
+    {
+      "name": "persona-sales-ops",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-sales-ops",
+      "install_mode": "bundled",
+      "description": "Manage sales workflows \u2014 track deals, schedule calls, client comms."
+    },
+    {
+      "name": "persona-team-lead",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/persona-team-lead",
+      "install_mode": "bundled",
+      "description": "Lead a team \u2014 run standups, coordinate tasks, and communicate."
+    },
+    {
+      "name": "pixabay-sfx",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/pixabay-sfx",
+      "install_mode": "bundled",
+      "description": "Find, download, and mix royalty-free sound effects (whooshes, risers, impacts, pops, clicks, ambient beds, Foley, UI sounds) from Pixabay Sound Effects (https://pixabay.com/sound-effects/) for video production (HyperFram"
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/planning-and-task-breakdown",
+      "install_mode": "bundled",
+      "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel "
+    },
+    {
+      "name": "ponytail",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail",
+      "install_mode": "bundled",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the"
+    },
+    {
+      "name": "ponytail-audit",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail-audit",
+      "install_mode": "bundled",
+      "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report"
+    },
+    {
+      "name": "ponytail-debt",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail-debt",
+      "install_mode": "bundled",
+      "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt."
+    },
+    {
+      "name": "ponytail-gain",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail-gain",
+      "install_mode": "bundled",
+      "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\"."
+    },
+    {
+      "name": "ponytail-help",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail-help",
+      "install_mode": "bundled",
+      "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\"."
+    },
+    {
+      "name": "ponytail-review",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail-review",
+      "install_mode": "bundled",
+      "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is ex"
+    },
+    {
+      "name": "ponytail-task-to-pr",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/ponytail-task-to-pr",
+      "install_mode": "bundled",
+      "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get"
+    },
+    {
+      "name": "public-apis",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/public-apis",
+      "install_mode": "bundled",
+      "description": "Search and integrate 1,000+ free public APIs across categories (finance, crypto, weather, news, food, books, movies, health, dev tools, geocoding, music, open data, etc.) from the local public-apis catalog (`references/c"
+    },
+    {
+      "name": "receiving-code-review",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/receiving-code-review",
+      "install_mode": "bundled",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind "
+    },
+    {
+      "name": "recipe-backup-sheet-as-csv",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-backup-sheet-as-csv",
+      "install_mode": "bundled",
+      "description": "Export a Google Sheets spreadsheet as a CSV file for local backup or processing."
+    },
+    {
+      "name": "recipe-batch-invite-to-event",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-batch-invite-to-event",
+      "install_mode": "bundled",
+      "description": "Add a list of attendees to an existing Google Calendar event and send notifications."
+    },
+    {
+      "name": "recipe-block-focus-time",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-block-focus-time",
+      "install_mode": "bundled",
+      "description": "Create recurring focus time blocks on Google Calendar to protect deep work hours."
+    },
+    {
+      "name": "recipe-bulk-download-folder",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-bulk-download-folder",
+      "install_mode": "bundled",
+      "description": "List and download all files from a Google Drive folder."
+    },
+    {
+      "name": "recipe-collect-form-responses",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-collect-form-responses",
+      "install_mode": "bundled",
+      "description": "Retrieve and review responses from a Google Form."
+    },
+    {
+      "name": "recipe-compare-sheet-tabs",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-compare-sheet-tabs",
+      "install_mode": "bundled",
+      "description": "Read data from two tabs in a Google Sheet to compare and identify differences."
+    },
+    {
+      "name": "recipe-copy-sheet-for-new-month",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-copy-sheet-for-new-month",
+      "install_mode": "bundled",
+      "description": "Duplicate a Google Sheets template tab for a new month of tracking."
+    },
+    {
+      "name": "recipe-create-classroom-course",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-classroom-course",
+      "install_mode": "bundled",
+      "description": "Create a Google Classroom course and invite students."
+    },
+    {
+      "name": "recipe-create-doc-from-template",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-doc-from-template",
+      "install_mode": "bundled",
+      "description": "Copy a Google Docs template, fill in content, and share with collaborators."
+    },
+    {
+      "name": "recipe-create-events-from-sheet",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-events-from-sheet",
+      "install_mode": "bundled",
+      "description": "Read event data from a Google Sheets spreadsheet and create Google Calendar entries for each row."
+    },
+    {
+      "name": "recipe-create-expense-tracker",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-expense-tracker",
+      "install_mode": "bundled",
+      "description": "Set up a Google Sheets spreadsheet for tracking expenses with headers and initial entries."
+    },
+    {
+      "name": "recipe-create-feedback-form",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-feedback-form",
+      "install_mode": "bundled",
+      "description": "Create a Google Form for feedback and share it via Gmail."
+    },
+    {
+      "name": "recipe-create-gmail-filter",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-gmail-filter",
+      "install_mode": "bundled",
+      "description": "Create a Gmail filter to automatically label, star, or categorize incoming messages."
+    },
+    {
+      "name": "recipe-create-meet-space",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-meet-space",
+      "install_mode": "bundled",
+      "description": "Create a Google Meet meeting space and share the join link."
+    },
+    {
+      "name": "recipe-create-presentation",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-presentation",
+      "install_mode": "bundled",
+      "description": "Create a new Google Slides presentation and add initial slides."
+    },
+    {
+      "name": "recipe-create-shared-drive",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-shared-drive",
+      "install_mode": "bundled",
+      "description": "Create a Google Shared Drive and add members with appropriate roles."
+    },
+    {
+      "name": "recipe-create-task-list",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-task-list",
+      "install_mode": "bundled",
+      "description": "Set up a new Google Tasks list with initial tasks."
+    },
+    {
+      "name": "recipe-create-vacation-responder",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-create-vacation-responder",
+      "install_mode": "bundled",
+      "description": "Enable a Gmail out-of-office auto-reply with a custom message and date range."
+    },
+    {
+      "name": "recipe-draft-email-from-doc",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-draft-email-from-doc",
+      "install_mode": "bundled",
+      "description": "Read content from a Google Doc and use it as the body of a Gmail message."
+    },
+    {
+      "name": "recipe-email-drive-link",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-email-drive-link",
+      "install_mode": "bundled",
+      "description": "Share a Google Drive file and email the link with a message to recipients."
+    },
+    {
+      "name": "recipe-find-free-time",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-find-free-time",
+      "install_mode": "bundled",
+      "description": "Query Google Calendar free/busy status for multiple users to find a meeting slot."
+    },
+    {
+      "name": "recipe-find-large-files",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-find-large-files",
+      "install_mode": "bundled",
+      "description": "Identify large Google Drive files consuming storage quota."
+    },
+    {
+      "name": "recipe-forward-labeled-emails",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-forward-labeled-emails",
+      "install_mode": "bundled",
+      "description": "Find Gmail messages with a specific label and forward them to another address."
+    },
+    {
+      "name": "recipe-generate-report-from-sheet",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-generate-report-from-sheet",
+      "install_mode": "bundled",
+      "description": "Read data from a Google Sheet and create a formatted Google Docs report."
+    },
+    {
+      "name": "recipe-label-and-archive-emails",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-label-and-archive-emails",
+      "install_mode": "bundled",
+      "description": "Apply Gmail labels to matching messages and archive them to keep your inbox clean."
+    },
+    {
+      "name": "recipe-log-deal-update",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-log-deal-update",
+      "install_mode": "bundled",
+      "description": "Append a deal status update to a Google Sheets sales tracking spreadsheet."
+    },
+    {
+      "name": "recipe-organize-drive-folder",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-organize-drive-folder",
+      "install_mode": "bundled",
+      "description": "Create a Google Drive folder structure and move files into the right locations."
+    },
+    {
+      "name": "recipe-plan-weekly-schedule",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-plan-weekly-schedule",
+      "install_mode": "bundled",
+      "description": "Review your Google Calendar week, identify gaps, and add events to fill them."
+    },
+    {
+      "name": "recipe-post-mortem-setup",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-post-mortem-setup",
+      "install_mode": "bundled",
+      "description": "Create a Google Docs post-mortem, schedule a Google Calendar review, and notify via Chat."
+    },
+    {
+      "name": "recipe-reschedule-meeting",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-reschedule-meeting",
+      "install_mode": "bundled",
+      "description": "Move a Google Calendar event to a new time and automatically notify all attendees."
+    },
+    {
+      "name": "recipe-review-meet-participants",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-review-meet-participants",
+      "install_mode": "bundled",
+      "description": "Review who attended a Google Meet conference and for how long."
+    },
+    {
+      "name": "recipe-review-overdue-tasks",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-review-overdue-tasks",
+      "install_mode": "bundled",
+      "description": "Find Google Tasks that are past due and need attention."
+    },
+    {
+      "name": "recipe-save-email-attachments",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-save-email-attachments",
+      "install_mode": "bundled",
+      "description": "Find Gmail messages with attachments and save them to a Google Drive folder."
+    },
+    {
+      "name": "recipe-save-email-to-doc",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-save-email-to-doc",
+      "install_mode": "bundled",
+      "description": "Save a Gmail message body into a Google Doc for archival or reference."
+    },
+    {
+      "name": "recipe-schedule-recurring-event",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-schedule-recurring-event",
+      "install_mode": "bundled",
+      "description": "Create a recurring Google Calendar event with attendees."
+    },
+    {
+      "name": "recipe-send-team-announcement",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-send-team-announcement",
+      "install_mode": "bundled",
+      "description": "Send a team announcement via both Gmail and a Google Chat space."
+    },
+    {
+      "name": "recipe-share-doc-and-notify",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-share-doc-and-notify",
+      "install_mode": "bundled",
+      "description": "Share a Google Docs document with edit access and email collaborators the link."
+    },
+    {
+      "name": "recipe-share-event-materials",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-share-event-materials",
+      "install_mode": "bundled",
+      "description": "Share Google Drive files with all attendees of a Google Calendar event."
+    },
+    {
+      "name": "recipe-share-folder-with-team",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-share-folder-with-team",
+      "install_mode": "bundled",
+      "description": "Share a Google Drive folder and all its contents with a list of collaborators."
+    },
+    {
+      "name": "recipe-sync-contacts-to-sheet",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-sync-contacts-to-sheet",
+      "install_mode": "bundled",
+      "description": "Export Google Contacts directory to a Google Sheets spreadsheet."
+    },
+    {
+      "name": "recipe-watch-drive-changes",
+      "category": "07-google-workspace",
+      "path": "skills/07-google-workspace/recipe-watch-drive-changes",
+      "install_mode": "bundled",
+      "description": "Subscribe to change notifications on a Google Drive file or folder."
+    },
+    {
+      "name": "release",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/release",
+      "install_mode": "bundled",
+      "description": "Fully automate a release with version-bump and childhood."
+    },
+    {
+      "name": "remotion-to-hyperframes",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/remotion-to-hyperframes",
+      "install_mode": "bundled",
+      "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from M"
+    },
+    {
+      "name": "request-progress",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/request-progress",
+      "install_mode": "bundled",
+      "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Wo"
+    },
+    {
+      "name": "requesting-code-review",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/requesting-code-review",
+      "install_mode": "bundled",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+    },
+    {
+      "name": "reverse-any-video",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/reverse-any-video",
+      "install_mode": "bundled",
+      "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate o"
+    },
+    {
+      "name": "screenpipe",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/screenpipe",
+      "install_mode": "bundled",
+      "description": "Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or something seen in another app through Screenpi"
+    },
+    {
+      "name": "scroll-craft",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/scroll-craft",
+      "install_mode": "bundled",
+      "description": "Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Create dimensional heroes with independent visua"
+    },
+    {
+      "name": "seam-craft",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/seam-craft",
+      "install_mode": "bundled",
+      "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos \u2014 the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.htm"
+    },
+    {
+      "name": "security-and-hardening",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/security-and-hardening",
+      "install_mode": "bundled",
+      "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe agains"
+    },
+    {
+      "name": "seecode",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/seecode",
+      "install_mode": "bundled",
+      "description": "Create animated, explorable editorial diagrams in 45 types (architecture, flowchart, sequence, state, ER, DB schema, UML class, swimlane, timeline, gantt, journey, tree, org chart, nested, venn, quadrant, fishbone, wardl"
+    },
+    {
+      "name": "seo-audit",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/seo-audit",
+      "install_mode": "bundled",
+      "description": "Audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes most likely to grow organic traffic that converts."
+    },
+    {
+      "name": "seo-coach",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/seo-coach",
+      "install_mode": "bundled",
+      "description": "Enter a friendly OpenSEO coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and MCP data effectively."
+    },
+    {
+      "name": "seo-project-setup",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/seo-project-setup",
+      "install_mode": "bundled",
+      "description": "Populate a project's shared OpenSEO context \u2014 site scope, goals, positioning, competitors, key pages, and preferences \u2014 plus MCP checks and Search Console intake."
+    },
+    {
+      "name": "seo-report",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/seo-report",
+      "install_mode": "bundled",
+      "description": "Write and save an OpenSEO report as one self-contained HTML page. Use when a skill has finished its research, and whenever the user asks for a report, check-in, or summary, or names a report template."
+    },
+    {
+      "name": "set-mode",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/set-mode",
+      "install_mode": "bundled",
+      "description": "Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to \"set mode\", \"change mode for this project\", \"use gstack mode\", \"Gary mode\", or \"switch this repo to code mode\"."
+    },
+    {
+      "name": "setup-openseo",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/setup-openseo",
+      "install_mode": "bundled",
+      "description": "Set up OpenSEO in the current AI agent. Use when a user pastes the OpenSEO installation prompt or asks to connect its plugin, MCP, and skills."
+    },
+    {
+      "name": "shipping-and-launch",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/shipping-and-launch",
+      "install_mode": "bundled",
+      "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a st"
+    },
+    {
+      "name": "skill-distill",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/skill-distill",
+      "install_mode": "bundled",
+      "description": "Turn a good coding-agent session (Claude Code, Codex, omp) into a skill that lets a chosen open-weight model in a chosen harness reproduce the same task, by looping: write the skill, run the student in tmux on a fresh co"
+    },
+    {
+      "name": "skill-inspector",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/skill-inspector",
+      "install_mode": "bundled",
+      "description": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or ma"
+    },
+    {
+      "name": "slideshow",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/slideshow",
+      "install_mode": "bundled",
+      "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person"
+    },
+    {
+      "name": "smart-explore",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/smart-explore",
+      "install_mode": "bundled",
+      "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently."
+    },
+    {
+      "name": "source-driven-development",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/source-driven-development",
+      "install_mode": "bundled",
+      "description": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outda"
+    },
+    {
+      "name": "spec-driven-development",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/spec-driven-development",
+      "install_mode": "bundled",
+      "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requiremen"
+    },
+    {
+      "name": "standup",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/standup",
+      "install_mode": "bundled",
+      "description": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan."
+    },
+    {
+      "name": "stock-footage",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/stock-footage",
+      "install_mode": "bundled",
+      "description": "\u514d\u8d39\u5b9e\u62cd/\u6863\u6848\u7d20\u6750\u68c0\u7d22\u2014\u201416 \u4e2a\u514d\u767b\u5f55\u6216\u514d\u8d39\u6ce8\u518c\u7d20\u6750\u6e90\uff08NASA/Wikimedia/Archive.org/LOC/NARA/Mixkit/Pexels/Pixabay \u7b49\uff09\u7edf\u4e00\u641c\u7d22\u3001\u4e0b\u8f7d\u3001\u6eaf\u6e90\u6e05\u5355\u3002\u505a\u5b9e\u62cd\u6df7\u526a\u3001\u7eaa\u5f55\u7247\u611f\u3001\u7a7a\u955c B-roll \u7c7b\u89c6\u9891\u9700\u8981\u771f\u5b9e\u7d20\u6750\u65f6\u8c03\u7528\uff1b\u4e5f\u53ef\u4e3a\u6587\u7ae0\u914d\u56fe\u627e\u516c\u6709\u9886\u57df\u56fe\u3002\u53ea\u6536\u514d\u8d39/\u81ea\u7531\u8bb8\u53ef\u6e90\uff0c\u4e0e\u300c\u6570\u636e\u901a\u9053\u53ea\u7528\u514d\u767b\u5f55\u516c\u5f00\u6e90\u300d\u5b9a\u89c4\u540c\u6784\u3002"
+    },
+    {
+      "name": "stream-clips",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/stream-clips",
+      "install_mode": "bundled",
+      "description": "Turns long livestreams and videos into ready-to-post vertical clips (TikTok, Reels, YouTube Shorts) on any topic or game (GTA 6, Valorant, Fortnite, Minecraft, chess, podcasts...). Finds the biggest recent streams for a "
+    },
+    {
+      "name": "style-sampling",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/style-sampling",
+      "install_mode": "bundled",
+      "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sampl"
+    },
+    {
+      "name": "subagent-driven-development",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/subagent-driven-development",
+      "install_mode": "bundled",
+      "description": "Use when executing implementation plans with independent tasks in the current session"
+    },
+    {
+      "name": "systematic-debugging",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/systematic-debugging",
+      "install_mode": "bundled",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+    },
+    {
+      "name": "teardown",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/teardown",
+      "install_mode": "bundled",
+      "description": "Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one offline HTML page people can take apart, with live panels driven by the same model"
+    },
+    {
+      "name": "test-driven-development",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/test-driven-development",
+      "install_mode": "bundled",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code"
+    },
+    {
+      "name": "threat-model",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/threat-model",
+      "install_mode": "bundled",
+      "description": "Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system is deployed."
+    },
+    {
+      "name": "timeline-report",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/timeline-report",
+      "install_mode": "bundled",
+      "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or fu"
+    },
+    {
+      "name": "tinycharts",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/tinycharts-INSTALL-ONLY",
+      "install_mode": "official-website-prompt",
+      "official_url": "https://april-zhu.com/tinycharts",
+      "description": "Draw a process or a place as an interactive, hand-drawn statechart sheet, in one of nine diagram types (flowchart, flow machine, comic strip, timeline, clock, exploded view, annotated scene, game board, catalogue). Use w"
+    },
+    {
+      "name": "using-agent-skills",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/using-agent-skills",
+      "install_mode": "bundled",
+      "description": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This is the meta-skill that governs how all other skills are disco"
+    },
+    {
+      "name": "using-git-worktrees",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/using-git-worktrees",
+      "install_mode": "bundled",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback"
+    },
+    {
+      "name": "using-superpowers",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/using-superpowers",
+      "install_mode": "bundled",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions"
+    },
+    {
+      "name": "verification-before-completion",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/verification-before-completion",
+      "install_mode": "bundled",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions a"
+    },
+    {
+      "name": "version-bump",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/version-bump",
+      "install_mode": "bundled",
+      "description": "Maintainer release workflow for the thedotmack/claude-mem repository only. Handles version increments across package.json, marketplace.json, plugin.json manifests, build verification, git tagging, GitHub releases, and ch"
+    },
+    {
+      "name": "vibesec",
+      "category": "06-security-and-auditing",
+      "path": "skills/06-security-and-auditing/vibesec",
+      "install_mode": "bundled",
+      "description": "Bug-hunter secure coding rules and audit workflow for web applications. Use when writing, modifying, or reviewing web code that handles authentication, authorization, webhooks, database queries, APIs, user input rendered"
+    },
+    {
+      "name": "webcmd-browser",
+      "category": "08-research-and-data",
+      "path": "skills/08-research-and-data/webcmd-browser",
+      "install_mode": "bundled",
+      "description": "Use when a live browser task requires Playwright interaction, authenticated handoff, visible UI verification, or ad-hoc page inspection."
+    },
+    {
+      "name": "weekly-digests",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/weekly-digests",
+      "install_mode": "bundled",
+      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week \u2014 each receiving the prior week's carry-fo"
+    },
+    {
+      "name": "what-the",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/what-the",
+      "install_mode": "bundled",
+      "description": "What the? Use when the user wants a plain-English breakdown of something technical \u2014 the who, what, where, why, and when."
+    },
+    {
+      "name": "wowerpoint",
+      "category": "03-design-and-ui",
+      "path": "skills/03-design-and-ui/wowerpoint",
+      "install_mode": "bundled",
+      "description": "Turn one document into a kawaii NotebookLM slide deck. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into slides\", or any request to render a single document as shareable narrative slides."
+    },
+    {
+      "name": "writing-plans",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/writing-plans",
+      "install_mode": "bundled",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code"
+    },
+    {
+      "name": "writing-skills",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/writing-skills",
+      "install_mode": "bundled",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+    }
+  ],
+  "assets": [
+    {
+      "name": "lemo-opuscar-library",
+      "path": "assets/lemo-opuscar-library",
+      "description": "99 code-rendered film styles, director guides, technique references, and rendering tools for Lemo-Opuscar."
+    },
+    {
+      "name": "awesome-design-md-brands",
+      "path": "skills/03-design-and-ui/awesome-design-md/brands",
+      "description": "134 real-world brand DESIGN.md files (Apple, Spotify, Airbnb, Nike, Tesla, Linear, Stripe, etc.)."
+    },
+    {
+      "name": "open-design-systems-and-templates",
+      "path": "skills/03-design-and-ui/open-design",
+      "description": "155 brand design systems and 117 reusable HTML/slide/dashboard/report templates from OpenDesign."
+    },
+    {
+      "name": "faceless-shorts-styles",
+      "path": "skills/01-video-and-audio/faceless-shorts/styles",
+      "description": "7 complete code-drawn short-form video styles (Deep Dive 3D, Night File 3D, Inside Out, Stick Story, Paper Atlas, Tall Tale 3D, Block World 3D)."
+    },
+    {
+      "name": "ai-video-editor-styles",
+      "path": "skills/01-video-and-audio/ai-video-editor/styles",
+      "description": "7 Nafay 3D motion-graphics editing styles for talking-head video editing."
+    },
+    {
+      "name": "public-apis-catalog",
+      "path": "skills/08-research-and-data/public-apis/references/catalog.md",
+      "description": "Local searchable catalog of 1,000+ free public APIs across all categories."
+    },
+    {
+      "name": "aweshell-demo",
+      "path": "assets/aweshell-demo",
+      "description": "Sample static HTML page for testing AweShell anonymous tunneling and file hosting."
+    }
+  ],
+  "mcps": [
+    {
+      "name": "context7",
+      "package": "@upstash/context7-mcp",
+      "bin": "context7-mcp",
+      "auth": "None required (optional API key for higher rate limits)",
+      "description": "Fetches up-to-date official documentation for libraries and frameworks before the AI writes code."
+    },
+    {
+      "name": "playwright",
+      "package": "@playwright/mcp",
+      "bin": "playwright-mcp",
+      "auth": "None",
+      "description": "Full headless/headed browser automation to click flows, inspect DOM, take screenshots, and verify web apps."
+    },
+    {
+      "name": "chrome-devtools",
+      "package": "chrome-devtools-mcp",
+      "bin": "npx -y chrome-devtools-mcp@latest",
+      "auth": "None (built-in plugin in Antigravity)",
+      "description": "Connects your AI directly to Chrome DevTools for DOM/CSS inspection, console logs, network traces, Lighthouse, and heap snapshots."
+    },
+    {
+      "name": "supabase",
+      "package": "@supabase/mcp-server-supabase",
+      "bin": "mcp-server-supabase",
+      "auth": "SUPABASE_ACCESS_TOKEN (personal access token)",
+      "description": "Connects your AI to real Supabase Postgres databases to inspect schemas, run queries, and manage migrations."
+    },
+    {
+      "name": "vercel",
+      "package": "Hosted HTTP MCP (https://mcp.vercel.com) + vercel CLI",
+      "bin": "vercel",
+      "auth": "Vercel OAuth login",
+      "description": "Deploys apps, inspects builds/logs, and manages Vercel projects directly from your AI agent."
+    },
+    {
+      "name": "inworld",
+      "package": "@inworld/cli",
+      "bin": "inworld-mcp",
+      "auth": "INWORLD_API_KEY or inworld login",
+      "description": "Inworld AI MCP server for TTS voiceovers (499 voices), voice cloning, voice design, STT transcription, and LLM routing."
+    },
+    {
+      "name": "skillspector",
+      "package": "skillspector (PyPI)",
+      "bin": "skillspector mcp",
+      "auth": "None (static mode)",
+      "description": "NVIDIA SkillSpector security scanner MCP server to audit AI skills and MCP definitions before installing them."
+    }
+  ],
+  "plugins": [
+    {
+      "name": "Anthropic Official Plugins",
+      "repo": "anthropics/claude-plugins-official",
+      "items": [
+        "frontend-design",
+        "claude-code-setup (claude-automation-recommender)",
+        "claude-security (threat-model, attack-surface-analysis, ci-review)"
+      ],
+      "description": "Official Anthropic Claude Code plugins for bold frontend design, codebase automation recommendations, and security auditing."
+    },
+    {
+      "name": "Superpowers",
+      "repo": "obra/superpowers",
+      "items": [
+        "14 workflow skills: brainstorming, writing-plans, executing-plans, test-driven-development, systematic-debugging, verification-before-completion, etc."
+      ],
+      "description": "Disciplined software engineering workflow forcing planning, TDD, and verification before shipping."
+    },
+    {
+      "name": "Addy Osmani Agent Skills",
+      "repo": "addyosmani/agent-skills",
+      "items": [
+        "26 production engineering skills: spec-driven-development, planning-and-task-breakdown, incremental-implementation, code-review-and-quality, etc."
+      ],
+      "description": "Spec-first, small-slice engineering discipline across the full SDLC."
+    },
+    {
+      "name": "Ponytail 5",
+      "repo": "DietrichGebert/ponytail",
+      "items": [
+        "ponytail",
+        "ponytail-review",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-task-to-pr",
+        "ponytail-help"
+      ],
+      "description": "Cuts agent code bloat and output token usage by ~45-53% while increasing test coverage."
+    },
+    {
+      "name": "Open Steps",
+      "repo": "kharmanskyi/open-steps",
+      "items": [
+        "os-done-or-not",
+        "os-step-by-step",
+        "os-ask-simple",
+        "os-whats-next",
+        "os-check-work",
+        "os-say-simple",
+        "os-what-could-go-wrong",
+        "os-big-picture"
+      ],
+      "description": "8 plain-English commands that translate technical agent output into clear yes/no checks and premortems."
+    },
+    {
+      "name": "HyperFrames",
+      "repo": "heygen-com/hyperframes",
+      "items": [
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "media-use",
+        "reverse-any-video",
+        "remotion-to-hyperframes",
+        "slideshow",
+        "style-sampling",
+        "captions-overlay",
+        "changelog-video",
+        "motion-doctrine",
+        "seam-craft",
+        "cut-the-curve",
+        "oversized-cursor",
+        "figma"
+      ],
+      "description": "HTML/CSS/GSAP-to-MP4 programmatic video production framework by HeyGen."
+    },
+    {
+      "name": "Lemo-Opuscar",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "items": [
+        "lemo-opuscar skill",
+        "99 film styles in assets/lemo-opuscar-library"
+      ],
+      "description": "Code-rendered animated explainer film studio with 99 curated visual styles."
+    },
+    {
+      "name": "ScrollCraft",
+      "repo": "nateherkai/scroll-craft",
+      "items": [
+        "scroll-craft"
+      ],
+      "description": "Scroll-driven cinematic landing page engine and visual verification workflow."
+    },
+    {
+      "name": "OpenSEO",
+      "repo": "every-app/open-seo",
+      "items": [
+        "13 SEO skills: keyword-research, keyword-clustering, competitor-analysis, link-prospecting, seo-audit, local-seo, ai-visibility-audit, etc."
+      ],
+      "description": "Open-source Semrush/Ahrefs alternative with AI SEO workflows (bring your own DataForSEO key or hosted openseo.so)."
+    },
+    {
+      "name": "Google Workspace CLI",
+      "repo": "googleworkspace/cli",
+      "items": [
+        "95 gws-*, persona-*, and recipe-* skills",
+        "gws CLI"
+      ],
+      "description": "Agent-native CLI and 95 skills across Drive, Gmail, Calendar, Docs, Sheets, Slides, Tasks, Meet, and Chat."
+    },
+    {
+      "name": "CLI-Anything",
+      "repo": "HKUDS/CLI-Anything",
+      "items": [
+        "cli-anything",
+        "cli-hub-meta-skill",
+        "cli-hub CLI"
+      ],
+      "description": "Generates agent-native Python CLI harnesses for GUI apps and source repos."
+    },
+    {
+      "name": "Claude-Mem",
+      "repo": "thedotmack/claude-mem",
+      "items": [
+        "mem-search",
+        "mem-setup",
+        "mode-creator",
+        "openclaw",
+        "learn-codebase",
+        "timeline-report",
+        "weekly-digests"
+      ],
+      "description": "Persistent cross-session memory system for AI coding agents."
+    },
+    {
+      "name": "Impeccable",
+      "repo": "pbakaus/impeccable",
+      "items": [
+        "impeccable"
+      ],
+      "description": "Anti-AI-slop design craft skill for crisp, distinctive web UIs."
+    },
+    {
+      "name": "VibeSec",
+      "repo": "BehiSecc/VibeSec-Skill",
+      "items": [
+        "vibesec"
+      ],
+      "description": "Security review skill encoding bug-bounty methodology for AI-generated apps."
+    },
+    {
+      "name": "Find Skills",
+      "repo": "vercel-labs/skills",
+      "items": [
+        "find-skills"
+      ],
+      "description": "Searches and installs community skills from skills.sh via npx skills."
+    },
+    {
+      "name": "LifeOS",
+      "repo": "danielmiessler/LifeOS",
+      "items": [
+        "Install via official prompt at https://ourlifeos.ai/install"
+      ],
+      "description": "AI-powered Life Operating System (TELOS, Pulse dashboard, Algorithm, hooks, memory)."
+    }
+  ],
+  "clis": [
+    {
+      "name": "inworld / inworld-mcp",
+      "install": "npm install -g @inworld/cli",
+      "description": "Inworld AI CLI & MCP for 499 TTS voices, voice cloning, voice design, STT, and inference (preferred video voiceover engine)."
+    },
+    {
+      "name": "hyperframes",
+      "install": "npm install -g hyperframes",
+      "description": "Render HTML/GSAP compositions to frame-accurate MP4 video."
+    },
+    {
+      "name": "gws",
+      "install": "npm install -g @googleworkspace/cli",
+      "description": "Unified Google Workspace CLI for Drive, Gmail, Calendar, Docs, Sheets, and Slides."
+    },
+    {
+      "name": "skillui",
+      "install": "npm install -g skillui",
+      "description": "Reverse-engineer any website or repo into a Claude-readable design system folder."
+    },
+    {
+      "name": "webcmd",
+      "install": "npm install -g @agentrhq/webcmd",
+      "description": "Self-learning per-domain browser memory layer for AI web navigation."
+    },
+    {
+      "name": "just-scrape",
+      "install": "npm install -g just-scrape",
+      "description": "ScrapeGraph AI CLI for plain-English web scraping and structured JSON extraction (needs SGAI_API_KEY)."
+    },
+    {
+      "name": "glasser",
+      "install": "npm install -g @glasser-ai/cli",
+      "description": "Single-key broker CLI for 2,700+ paid data API endpoints (needs glasser login or GLASSER_API_KEY)."
+    },
+    {
+      "name": "aweshell-cli",
+      "install": "npm install -g @aweray/aweshell-cli",
+      "description": "Agent-driven tunneling and static file-hosting CLI (run aweshell-cli context wizard --format json first)."
+    },
+    {
+      "name": "vercel",
+      "install": "npm install -g vercel",
+      "description": "Deploy and manage web apps on Vercel from the terminal."
+    },
+    {
+      "name": "book-to-skill",
+      "install": "pip install 'git+https://github.com/virgiliojr94/book-to-skill.git[pdf,epub,docx,html,rtf]'",
+      "description": "Extracts frameworks and mental models from PDF/EPUB/DOCX books into permanent agent skills."
+    },
+    {
+      "name": "agent-reach",
+      "install": "pip install git+https://github.com/Panniantong/Agent-Reach.git",
+      "description": "Multi-platform web/social search & reading CLI across 13+ platforms."
+    },
+    {
+      "name": "cli-hub",
+      "install": "pip install cli-anything-hub",
+      "description": "Package manager for CLI-Anything agent-native application harnesses."
+    },
+    {
+      "name": "graphify",
+      "install": "pip install graphifyy",
+      "description": "Builds a local AST + semantic knowledge graph of a codebase to drastically cut token usage."
+    },
+    {
+      "name": "headroom",
+      "install": "pip install headroom-ai",
+      "description": "Compresses verbose tool outputs, logs, and session noise before reaching the LLM."
+    },
+    {
+      "name": "skillspector",
+      "install": "pip install skillspector",
+      "description": "NVIDIA SkillSpector security scanner for AI agent skills and MCP definitions."
+    },
+    {
+      "name": "omnivoice-demo",
+      "install": "pip install torch torchaudio omnivoice",
+      "description": "Open-source local voice cloning & TTS in 600+ languages (k2-fsa/OmniVoice)."
+    }
+  ],
+  "manual_website_prompts": [
+    {
+      "name": "LifeOS",
+      "url": "https://ourlifeos.ai/install",
+      "reason": "Requires explicit human confirmation of the security responsibility gate and verified SHA-256 bootstrap.",
+      "prompt_to_paste": "Read https://ourlifeos.ai/install and install LifeOS for me."
+    },
+    {
+      "name": "Tinycharts (Free)",
+      "url": "https://april-zhu.com/tinycharts",
+      "reason": "Author's personal-use license prohibits redistributing the skill files in third-party repos.",
+      "command": "mkdir -p ~/.claude/skills && curl -fsSL https://april-zhu.com/tinycharts/tinycharts.tar.gz | tar -xz -C ~/.claude/skills"
+    },
+    {
+      "name": "CapCut x Codex",
+      "url": "https://www.capcut.com/tools/capcut-x-codex",
+      "reason": "macOS/Windows ChatGPT desktop app (Codex mode) + CapCut OAuth login required.",
+      "prompt_to_paste": "Download and read https://sf16-sg.tiktokcdn.com/obj/eden-sg/962370eh7nupenuhbo/capcut_codex_plugin/SKILL.md, then follow it exactly to install and authorize the CapCut plugin."
+    },
+    {
+      "name": "Glasser",
+      "url": "https://glasser.ai/SKILL.md?lp=/",
+      "reason": "Requires browser sign-in (GLASSER_LANDING_PATH=/ glasser login) or GLASSER_API_KEY from Glasser console."
+    },
+    {
+      "name": "Inworld AI (Video Voices)",
+      "url": "https://platform.inworld.ai",
+      "reason": "API keys are never stored in this repo. Export INWORLD_API_KEY from platform.inworld.ai or run inworld login."
+    },
+    {
+      "name": "AweShell",
+      "url": "https://aweshell.ai/doc/cli-setup.md",
+      "reason": "Requires running aweshell-cli context wizard --format json and claiming anonymous resources in a browser."
+    },
+    {
+      "name": "Supabase MCP / Vercel MCP / ScrapeGraph / OpenSEO",
+      "url": "See mcps/README.md and MANUAL_WEBSITE_PROMPTS.md",
+      "reason": "Requires your own account OAuth or API keys (SUPABASE_ACCESS_TOKEN, Vercel login, SGAI_API_KEY, DataForSEO key)."
+    }
+  ]
+}
