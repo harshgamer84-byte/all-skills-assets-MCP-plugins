@@ -52,6 +52,7 @@
 | **Higgsfield MCP / CLI** | https://higgsfield.ai/mcp | Hosted remote MCP URL is `https://mcp.higgsfield.ai/mcp` (connect in Claude Desktop/Web via Connectors & sign in with OAuth — requires a Higgsfield plan/credits). For Claude Code/terminal, run `higgsfield auth login` after installing `@higgsfield/cli`. |
 | **Jcode (`1jehuang/jcode`)** | https://github.com/1jehuang/jcode | Run `jcode login` to connect your Claude Max, OpenAI/Codex, or Gemini account/API key. Note: telemetry is on by default (`jcode telemetry` to inspect or disable). |
 | **Blender MCP (`mcp-for-blender`)** | https://github.com/ahujasid/mcp-for-blender | Requires Blender installed on your desktop: install `assets/blender-mcp/addon.py` (or run `uvx mcp-for-blender install-addon`) and enable **Interface: MCP for Blender** in Blender Preferences. |
+| **Watch / Claude Video (`watch`, `bradautomates/claude-video`)** | https://aistudio.google.com/apikey | Local frame + caption engine works with zero keys (`ffmpeg` + `yt-dlp`). Optionally set `GEMINI_API_KEY` in `~/.config/watch/.env` to let Gemini watch entire YouTube videos natively. |
 | **Last 30 Days (`last30days`)** | https://github.com/mvanhorn/last30days-skill | Public search works out of the box; optionally configure X/Reddit/YouTube/Brave API keys in its setup for deeper social queries. |
 
 ---

@@ -1,6 +1,6 @@
 # All Skills, Assets, MCPs & Plugins
 
-> **Complete, cleanly categorized AI agent toolkit** — **758 skills** (756 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **8 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, etc.), security audit, and strict onboarding instructions for AI agents.
+> **Complete, cleanly categorized AI agent toolkit** — **759 skills** (757 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **8 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, etc.), security audit, and strict onboarding instructions for AI agents.
 
 ## 🤖 FOR AI AGENTS CLONING THIS REPOSITORY (READ FIRST)
 
@@ -23,10 +23,10 @@ If a user gives you this repository to install or replicate their environment:
 |---|---|
 | [`AGENTS.md`](./AGENTS.md) | Mandatory installation & itemized reporting protocol for all AI agents |
 | [`CLAUDE.md`](./CLAUDE.md) | Pointer for Claude Code / Antigravity / Cursor / Codex |
-| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 758 skills with paths, modes, and descriptions |
+| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 759 skills with paths, modes, and descriptions |
 | [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md) | Items requiring official website prompts, consent gates, OAuth logins, desktop apps, or API keys |
 | [`install.sh`](./install.sh) | One-command installer (`--skills-only` or `--all`) |
-| [`skills/`](./skills/) | 756 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
+| [`skills/`](./skills/) | 757 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
 | [`assets/`](./assets/) & [`assets/README.md`](./assets/README.md) | Lemo-Opuscar 99-style cinema library (`~/lemo-opuscar`), 283 Agency Agents personas, Blender MCP addon, AweShell demo |
 | [`mcps/`](./mcps/) & [`mcps/README.md`](./mcps/README.md) | Secret-free `~/.mcp.json` template (`context7`, `playwright`, `supabase`, `vercel`, `inworld`, `blender`, `earshot`, `rea`) + remote MCP guides (`higgsfield`) |
 | [`plugins/`](./plugins/) & [`plugins/README.md`](./plugins/README.md) | Claude Code / agent plugin marketplaces & installation commands |
@@ -39,7 +39,7 @@ If a user gives you this repository to install or replicate their environment:
 
 | Category | Count | Folder |
 |---|---:|---|
-| 01. Video & Audio Production | 56 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
+| 01. Video & Audio Production | 57 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
 | 02. Animation, Motion & 3D | 11 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
 | 03. Design Systems & UI/UX | 40 | [`skills/03-design-and-ui/`](./skills/03-design-and-ui/) |
 | 04. Engineering, Coding & Agent Workflows | 420 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
@@ -47,14 +47,14 @@ If a user gives you this repository to install or replicate their environment:
 | 06. Security & Auditing | 31 | [`skills/06-security-and-auditing/`](./skills/06-security-and-auditing/) |
 | 07. Google Workspace (`gws`) | 95 | [`skills/07-google-workspace/`](./skills/07-google-workspace/) |
 | 08. Research, Scraping & Data | 25 | [`skills/08-research-and-data/`](./skills/08-research-and-data/) |
-| **Total** | **758** | — |
+| **Total** | **759** | — |
 
 ---
 
 ## 📖 Complete Skill Catalog
 
 <details>
-<summary><strong>01. Video & Audio Production (56 skills)</strong></summary>
+<summary><strong>01. Video & Audio Production (57 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -68,15 +68,15 @@ If a user gives you this repository to install or replicate their environment:
 | [`earshot`](./skills/01-video-and-audio/earshot) | Bundled | Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hovers, typing, success,... |
 | [`faceless-shorts`](./skills/01-video-and-audio/faceless-shorts) | Bundled | Make narrated faceless YouTube Shorts / TikToks / Reels fully in code on the user's computer, with a free local AI voice and word-synced captions, $0. Six styles - Deep Dive 3D... |
 | [`find-footage`](./skills/01-video-and-audio/find-footage) | Bundled | Search the user''s own videos and photos by meaning, 100% local with Reelary on Mac or Windows. Finds a shot by describing it (exact start and end times), photos by what is in t... |
-| [`higgsfield-brandkit`](./skills/01-video-and-audio/higgsfield-brandkit) | Bundled | Create and extend complete visual brand systems through the Higgsfield CLI and bundled deterministic local tooling: palettes, SVG logo marks, typography, mockups, social graphic... |
-| [`higgsfield-faceless-video`](./skills/01-video-and-audio/higgsfield-faceless-video) | Bundled | Create a finished faceless explainer, documentary, illustrated story or children's music video, or edit a previously created faceless video. Use when: "make a faceless video", "... |
-| [`higgsfield-generate`](./skills/01-video-and-audio/higgsfield-generate) | Bundled | Generate images/videos/3D assets/audio via Higgsfield AI. Defaults: GPT Image 2.6 for images, animated GIFs and SVG, Seedance 2.5 for video, Nano Banana 2 for cartoon characters... |
-| [`higgsfield-marketplace-cards`](./skills/01-video-and-audio/higgsfield-marketplace-cards) | Bundled | Generate marketplace product image cards through Higgsfield: compliant main image, secondary product images, and A+ style content modules. Use when the user asks for marketplace... |
-| [`higgsfield-product-photoshoot`](./skills/01-video-and-audio/higgsfield-product-photoshoot) | Bundled | Generate brand-quality product images through Higgsfield product-photoshoot prompt enhancement on GPT Image 2 / gpt_image_2. Entry point for professional brand/product visuals.... |
-| [`higgsfield-soul-id`](./skills/01-video-and-audio/higgsfield-soul-id) | Bundled | Train a Soul Character — a personalized model on a person's face that Higgsfield uses for identity-faithful image and video generation. Use when: "create my Soul", "train my fac... |
-| [`higgsfield-video-explainer`](./skills/01-video-and-audio/higgsfield-video-explainer) | Bundled | Compatibility entry for the former video explainer skill. Use when: the user explicitly invokes higgsfield-video-explainer or continues its existing workflow. NOT for: new gener... |
-| [`higgsfield-websites`](./skills/01-video-and-audio/higgsfield-websites) | Bundled | Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website …`). Each is a React 19 + TanStack Start SSR app in one Cloudflare Worker... |
-| [`higgsfield-youtube-thumbnail`](./skills/01-video-and-audio/higgsfield-youtube-thumbnail) | Bundled | Create high-click-through YouTube thumbnails and vertical video covers through the Higgsfield CLI. Builds a truthful information-gap concept, preserves up to three referenced id... |
+| [`higgsfield-brandkit`](./skills/01-video-and-audio/higgsfield-brandkit) | Bundled | version: 0.14.0 |
+| [`higgsfield-faceless-video`](./skills/01-video-and-audio/higgsfield-faceless-video) | Bundled | version: 0.14.0 |
+| [`higgsfield-generate`](./skills/01-video-and-audio/higgsfield-generate) | Bundled | version: 0.14.0 |
+| [`higgsfield-marketplace-cards`](./skills/01-video-and-audio/higgsfield-marketplace-cards) | Bundled | version: 0.14.0 |
+| [`higgsfield-product-photoshoot`](./skills/01-video-and-audio/higgsfield-product-photoshoot) | Bundled | version: 0.14.0 |
+| [`higgsfield-soul-id`](./skills/01-video-and-audio/higgsfield-soul-id) | Bundled | version: 0.14.0 |
+| [`higgsfield-video-explainer`](./skills/01-video-and-audio/higgsfield-video-explainer) | Bundled | version: 0.14.0 |
+| [`higgsfield-websites`](./skills/01-video-and-audio/higgsfield-websites) | Bundled | version: 0.14.0 |
+| [`higgsfield-youtube-thumbnail`](./skills/01-video-and-audio/higgsfield-youtube-thumbnail) | Bundled | version: 0.14.0 |
 | [`hyperframes-cli`](./skills/01-video-and-audio/hyperframes-cli) | Bundled | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures. |
 | [`hyperframes-registry`](./skills/01-video-and-audio/hyperframes-registry) | Bundled | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera mov... |
 | [`inworld-video-voices`](./skills/01-video-and-audio/inworld-video-voices) | Bundled | Generate studio-quality video production voiceovers, character voices, voice clones, and custom-designed voices using Inworld AI (platform.inworld.ai) via the `inworld` CLI or R... |
@@ -114,6 +114,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`tasteforge-video`](./skills/01-video-and-audio/tasteforge-video) | Bundled | Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export; provenance... |
 | [`video-editing`](./skills/01-video-and-audio/video-editing) | Bundled | AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai... |
 | [`videodb`](./skills/01-video-and-audio/videodb) | Bundled | Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped se... |
+| [`watch`](./skills/01-video-and-audio/watch) | Bundled | Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback... |
 
 </details>
 
@@ -154,7 +155,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`dmux-workflows`](./skills/03-design-and-ui/dmux-workflows) | Bundled | Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when... |
 | [`ecc-guide`](./skills/03-design-and-ui/ecc-guide) | Bundled | Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead of memory. Use when the user asks what... |
 | [`figma`](./skills/03-design-and-ui/figma) | Bundled | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and conn... |
-| [`founder-brand`](./skills/03-design-and-ui/founder-brand) | Bundled | Your brand designer. Names the business (with the trademark, domain and handle checks to run before falling in love with a name), writes the voice, a one-line promise and a tagl... |
+| [`founder-brand`](./skills/03-design-and-ui/founder-brand) | Bundled | Your brand designer. Names the business (with the trademark, domain and handle |
 | [`frontend-a11y`](./skills/03-design-and-ui/frontend-a11y) | Bundled | Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support. Use when building... |
 | [`frontend-design-direction`](./skills/03-design-and-ui/frontend-design-direction) | Bundled | Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools,... |
 | [`frontend-patterns`](./skills/03-design-and-ui/frontend-patterns) | Bundled | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js components,... |
@@ -170,10 +171,10 @@ If a user gives you this repository to install or replicate their environment:
 | [`nuxt4-patterns`](./skills/03-design-and-ui/nuxt4-patterns) | Bundled | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. Use when building or reviewing a Nux... |
 | [`open-design`](./skills/03-design-and-ui/open-design) | Bundled | Local-first open-source alternative to Claude Design (`nexu-io/open-design`) with 150+ brand design systems (`design-systems/`) and 115+ design templates (`design-templates/`) f... |
 | [`orch-build-mvp`](./skills/03-design-and-ui/orch-build-mvp) | Bundled | Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generat... |
-| [`replica-brand`](./skills/03-design-and-ui/replica-brand) | Bundled | Names and rebrands an app clone so it is the user's own: name candidates with the trademark, domain, store and handle checks to run, a new palette checked for contrast, a logo b... |
-| [`replica-build`](./skills/03-design-and-ui/replica-build) | Bundled | Rebuilds an app screen by screen from the recon map: app shell first, then the core flow as a vertical slice, then every screen with all its states, ticking off the feature matr... |
-| [`replica-design`](./skills/03-design-and-ui/replica-design) | Bundled | Rebuilds an app's design system for a clone: colour roles, type scale, spacing, radius, shadows and every component with its states, as design tokens plus component specs, with... |
-| [`scroll-craft`](./skills/03-design-and-ui/scroll-craft) | Bundled | Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Creat... |
+| [`replica-brand`](./skills/03-design-and-ui/replica-brand) | Bundled | Names and rebrands an app clone so it is the user's own: name candidates |
+| [`replica-build`](./skills/03-design-and-ui/replica-build) | Bundled | Rebuilds an app screen by screen from the recon map: app shell first, then |
+| [`replica-design`](./skills/03-design-and-ui/replica-design) | Bundled | Rebuilds an app's design system for a clone: colour roles, type scale, |
+| [`scroll-craft`](./skills/03-design-and-ui/scroll-craft) | Bundled | Build premium scroll-driven landing pages for service, product, food, and |
 | [`swiftui-patterns`](./skills/03-design-and-ui/swiftui-patterns) | Bundled | SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices. Use when buildi... |
 | [`team-builder`](./skills/03-design-and-ui/team-builder) | Bundled | Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domains, has the user select up to five, di... |
 | [`ui-canvas`](./skills/03-design-and-ui/ui-canvas) | Bundled | Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, t... |
@@ -191,7 +192,7 @@ If a user gives you this repository to install or replicate their environment:
 |---|---|---|
 | [`2026`](./skills/04-engineering-and-workflow/2026) | Bundled | Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026. |
 | [`agency-agents`](./skills/04-engineering-and-workflow/agency-agents) | Bundled | Library of 283 specialist AI agent personas (msitarzewski/agency-agents) spanning engineering, design, marketing, security, product, sales, and strategy — installed in ~/.claude... |
-| [`agent-cost-report`](./skills/04-engineering-and-workflow/agent-cost-report) | Bundled | Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (... |
+| [`agent-cost-report`](./skills/04-engineering-and-workflow/agent-cost-report) | Bundled | Believable agent cost report for any period, default the last 7 full days PT, not counting today. |
 | [`agent-eval`](./skills/04-engineering-and-workflow/agent-eval) | Bundled | Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics. Use when choosing between coding... |
 | [`agent-harness-construction`](./skills/04-engineering-and-workflow/agent-harness-construction) | Bundled | Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates. Use when defining or revising an agent's tool set, action s... |
 | [`agent-introspection-debugging`](./skills/04-engineering-and-workflow/agent-introspection-debugging) | Bundled | Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when an agent run fails and you need a repr... |
@@ -227,20 +228,20 @@ If a user gives you this repository to install or replicate their environment:
 | [`bun-runtime`](./skills/04-engineering-and-workflow/bun-runtime) | Bundled | Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support. |
 | [`canary-watch`](./skills/04-engineering-and-workflow/canary-watch) | Bundled | Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys, merges, or... |
 | [`carrier-relationship-management`](./skills/04-engineering-and-workflow/carrier-relationship-management) | Bundled | Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and routing guides, carrier scorecards, a... |
-| [`cavecrew`](./skills/04-engineering-and-workflow/cavecrew) | Bundled | When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`.... |
-| [`caveman`](./skills/04-engineering-and-workflow/caveman) | Bundled | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman", "be brief", "less tokens". Stays on until "stop... |
-| [`caveman-commit`](./skills/04-engineering-and-workflow/caveman-commit) | Bundled | Write a Conventional Commits message compressed to intent only. Use for "write a commit", "commit message", /commit or /caveman-commit. |
-| [`caveman-compress`](./skills/04-engineering-and-workflow/caveman-compress) | Bundled | Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provid... |
-| [`caveman-discover`](./skills/04-engineering-and-workflow/caveman-discover) | Bundled | Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for "discover workflows" or breaking LLM spend down by w... |
-| [`caveman-evidence-review`](./skills/04-engineering-and-workflow/caveman-evidence-review) | Bundled | Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows, traces, latency, errors, routing, savings. Use when asked what Caveman found or where LLM spend goes. |
+| [`cavecrew`](./skills/04-engineering-and-workflow/cavecrew) | Bundled | When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` |
+| [`caveman`](./skills/04-engineering-and-workflow/caveman) | Bundled | Terse caveman voice: answer first, fluff gone, every technical fact kept. |
+| [`caveman-commit`](./skills/04-engineering-and-workflow/caveman-commit) | Bundled | Write a Conventional Commits message compressed to intent only. Use for |
+| [`caveman-compress`](./skills/04-engineering-and-workflow/caveman-compress) | Bundled | Compress a memory file such as CLAUDE.md or a todo list into caveman format |
+| [`caveman-discover`](./skills/04-engineering-and-workflow/caveman-discover) | Bundled | Find and label every LLM workflow in the repository so Caveman Cloud groups |
+| [`caveman-evidence-review`](./skills/04-engineering-and-workflow/caveman-evidence-review) | Bundled | Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows, |
 | [`caveman-explore`](./skills/04-engineering-and-workflow/caveman-explore) | Bundled | Read-only repository explorer for cold-start orientation, broad cross-file localization, or when a direct search failed. Skip it when the exact file or symbol is already named.... |
-| [`caveman-help`](./skills/04-engineering-and-workflow/caveman-help) | Bundled | Quick-reference card for the three caveman skills and their commands. Trigger: /caveman-help or "caveman help". |
+| [`caveman-help`](./skills/04-engineering-and-workflow/caveman-help) | Bundled | Quick-reference card for the three caveman skills and their commands. |
 | [`caveman-learn`](./skills/04-engineering-and-workflow/caveman-learn) | Bundled | Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. Use when asked to lower an... |
-| [`caveman-manage`](./skills/04-engineering-and-workflow/caveman-manage) | Bundled | Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use when asked to start, approve, cancel, promote or roll back a Caveman experiment. |
-| [`caveman-optimize`](./skills/04-engineering-and-workflow/caveman-optimize) | Bundled | Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or evaluate a Caveman optimization report.... |
-| [`caveman-review`](./skills/04-engineering-and-workflow/caveman-review) | Bundled | Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, "review this PR", or "review the diff". |
-| [`caveman-setup`](./skills/04-engineering-and-workflow/caveman-setup) | Bundled | Wire a repository through the Caveman Cloud gateway so every LLM request is measured, with no behavior change. Use for "set up caveman" or adding LLM spend observability. |
-| [`caveman-stats`](./skills/04-engineering-and-workflow/caveman-stats) | Bundled | Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats. |
+| [`caveman-manage`](./skills/04-engineering-and-workflow/caveman-manage) | Bundled | Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use |
+| [`caveman-optimize`](./skills/04-engineering-and-workflow/caveman-optimize) | Bundled | Turn a Caveman optimization observation into an operator-chosen candidate |
+| [`caveman-review`](./skills/04-engineering-and-workflow/caveman-review) | Bundled | Compressed code review - one line per finding with location, problem and fix. |
+| [`caveman-setup`](./skills/04-engineering-and-workflow/caveman-setup) | Bundled | Wire a repository through the Caveman Cloud gateway so every LLM request is |
+| [`caveman-stats`](./skills/04-engineering-and-workflow/caveman-stats) | Bundled | Show recorded output and cache-read token usage and mode attribution for |
 | [`ccs-align`](./skills/04-engineering-and-workflow/ccs-align) | Bundled | Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observations, land them... |
 | [`change-impact`](./skills/04-engineering-and-workflow/change-impact) | Bundled | Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after implementatio... |
 | [`childhood`](./skills/04-engineering-and-workflow/childhood) | Bundled | Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the obser... |
@@ -250,7 +251,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`claude-automation-recommender`](./skills/04-engineering-and-workflow/claude-automation-recommender) | Bundled | Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize t... |
 | [`claude-handoff`](./skills/04-engineering-and-workflow/claude-handoff) | Bundled | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
 | [`cli-anything`](./skills/04-engineering-and-workflow/cli-anything) | Bundled | Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodol... |
-| [`cli-hub-meta-skill`](./skills/04-engineering-and-workflow/cli-hub-meta-skill) | Bundled | Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more. |
+| [`cli-hub-meta-skill`](./skills/04-engineering-and-workflow/cli-hub-meta-skill) | Bundled | Discover agent-native CLIs for professional software. Access the live catalog |
 | [`clickhouse-io`](./skills/04-engineering-and-workflow/clickhouse-io) | Bundled | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. Use when writing ClickHouse schemas o... |
 | [`cloud-sync`](./skills/04-engineering-and-workflow/cloud-sync) | Bundled | Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says "set up cloud sync", "sync my memories", "cmem pro", "cloud backup", "sync status", or wants their... |
 | [`code-review`](./skills/04-engineering-and-workflow/code-review) | Bundled | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (d... |
@@ -316,13 +317,13 @@ If a user gives you this repository to install or replicate their environment:
 | [`ecc-recipes`](./skills/04-engineering-and-workflow/ecc-recipes) | Bundled | Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-group recipe families read live from the commands directory. Adv... |
 | [`egm`](./skills/04-engineering-and-workflow/egm) | Bundled | Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use EGM or invokes /egm, including action arguments such as review or d... |
 | [`egm-bootstrap`](./skills/04-engineering-and-workflow/egm-bootstrap) | Bundled | Bootstrap directory README.md files across a repository subtree. |
-| [`egm-brainstorm`](./skills/04-engineering-and-workflow/egm-brainstorm) | Bundled | Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review,... |
-| [`egm-draft`](./skills/04-engineering-and-workflow/egm-draft) | Bundled | Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Us... |
-| [`egm-drift-report`](./skills/04-engineering-and-workflow/egm-drift-report) | Bundled | Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift o... |
-| [`egm-lite`](./skills/04-engineering-and-workflow/egm-lite) | Bundled | Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invok... |
-| [`egm-resolve`](./skills/04-engineering-and-workflow/egm-resolve) | Bundled | The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, an... |
-| [`egm-review`](./skills/04-engineering-and-workflow/egm-review) | Bundled | Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehe... |
-| [`egm-review-loop`](./skills/04-engineering-and-workflow/egm-review-loop) | Bundled | Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and str... |
+| [`egm-brainstorm`](./skills/04-engineering-and-workflow/egm-brainstorm) | Bundled | license: Apache-2.0 |
+| [`egm-draft`](./skills/04-engineering-and-workflow/egm-draft) | Bundled | license: Apache-2.0 |
+| [`egm-drift-report`](./skills/04-engineering-and-workflow/egm-drift-report) | Bundled | license: Apache-2.0 |
+| [`egm-lite`](./skills/04-engineering-and-workflow/egm-lite) | Bundled | license: Apache-2.0 |
+| [`egm-resolve`](./skills/04-engineering-and-workflow/egm-resolve) | Bundled | license: Apache-2.0 |
+| [`egm-review`](./skills/04-engineering-and-workflow/egm-review) | Bundled | license: Apache-2.0 |
+| [`egm-review-loop`](./skills/04-engineering-and-workflow/egm-review-loop) | Bundled | license: Apache-2.0 |
 | [`email-ops`](./skills/04-engineering-and-workflow/email-ops) | Bundled | Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the r... |
 | [`energy-procurement`](./skills/04-engineering-and-workflow/energy-procurement) | Bundled | Procure electricity and natural gas for commercial and industrial facilities: tariff and rate-schedule optimization, demand-charge mitigation, supplier RFPs, fixed/index/block-a... |
 | [`enterprise-agent-ops`](./skills/04-engineering-and-workflow/enterprise-agent-ops) | Bundled | Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), least-privilege safet... |
@@ -371,7 +372,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`homelab-vlan-segmentation`](./skills/04-engineering-and-workflow/homelab-vlan-segmentation) | Bundled | Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall rules, and... |
 | [`homelab-wireguard-vpn`](./skills/04-engineering-and-workflow/homelab-wireguard-vpn) | Bundled | WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop clients. Use w... |
 | [`hookify-rules`](./skills/04-engineering-and-workflow/hookify-rules) | Bundled | Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditions and show warn/block messages to th... |
-| [`host-observer`](./skills/04-engineering-and-workflow/host-observer) | Bundled | Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose. |
+| [`host-observer`](./skills/04-engineering-and-workflow/host-observer) | Bundled | Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only |
 | [`how-it-works`](./skills/04-engineering-and-workflow/how-it-works) | Bundled | Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks "how does claude-mem work?" or "what is this thing doi... |
 | [`i18n-sync`](./skills/04-engineering-and-workflow/i18n-sync) | Bundled | Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages, updating source c... |
 | [`idea-refine`](./skills/04-engineering-and-workflow/idea-refine) | Bundled | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions... |
@@ -379,7 +380,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`implement-spec`](./skills/04-engineering-and-workflow/implement-spec) | Bundled | Implement the result of /to-spec and /to-tickets in code. |
 | [`improve-codebase-architecture`](./skills/04-engineering-and-workflow/improve-codebase-architecture) | Bundled | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
 | [`incremental-implementation`](./skills/04-engineering-and-workflow/incremental-implementation) | Bundled | Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a p... |
-| [`install`](./skills/04-engineering-and-workflow/install) | Bundled | Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference. |
+| [`install`](./skills/04-engineering-and-workflow/install) | Bundled | Use this when setting up claude-mem on Cursor: local or remote worker, |
 | [`intent-driven-development`](./skills/04-engineering-and-workflow/intent-driven-development) | Bundled | Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alongside implementation. Use when a user asks to clarify a f... |
 | [`interview-me`](./skills/04-engineering-and-workflow/interview-me) | Bundled | Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underly... |
 | [`inventory-demand-planning`](./skills/04-engineering-and-workflow/inventory-demand-planning) | Bundled | Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optimization, promotio... |
@@ -422,9 +423,9 @@ If a user gives you this repository to install or replicate their environment:
 | [`master-agreement-generator`](./skills/04-engineering-and-workflow/master-agreement-generator) | Bundled | Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A workflow limited to the executed agreeme... |
 | [`mcp-dependency-review`](./skills/04-engineering-and-workflow/mcp-dependency-review) | Bundled | Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers. Use when reviewing .mcp.json, Cursor, VS Code... |
 | [`mcp-server-patterns`](./skills/04-engineering-and-workflow/mcp-server-patterns) | Bundled | Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when buil... |
-| [`megacave`](./skills/04-engineering-and-workflow/megacave) | Bundled | Caveman in Classical Chinese: 文言文 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until "stop caveman" or "norm... |
-| [`mem-search`](./skills/04-engineering-and-workflow/mem-search) | Bundled | This skill should be used when the user asks to "search memory", "what do you remember about X", "check claude-mem", "mem search", "find past observations", "what did we do last... |
-| [`mem-setup`](./skills/04-engineering-and-workflow/mem-setup) | Bundled | This skill should be used when the user asks to "set up claude-mem", "pair claude-mem", "connect cmem", "add my cmem key", "set up cloud sync in Cowork" or in the Claude app, or... |
+| [`megacave`](./skills/04-engineering-and-workflow/megacave) | Bundled | Caveman in Classical Chinese: 文言文 register, far fewer characters, technical |
+| [`mem-search`](./skills/04-engineering-and-workflow/mem-search) | Bundled | This skill should be used when the user asks to "search memory", "what do you |
+| [`mem-setup`](./skills/04-engineering-and-workflow/mem-setup) | Bundled | This skill should be used when the user asks to "set up claude-mem", "pair |
 | [`messages-ops`](./skills/04-engineering-and-workflow/messages-ops) | Bundled | Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which me... |
 | [`metric-reconciliation`](./skills/04-engineering-and-workflow/metric-reconciliation) | Bundled | Reconcile two reports that disagree on the same metric before anyone acts on either number. Use when two dashboards, exports, APIs, or agent summaries show different values for... |
 | [`migrate-to-shoehorn`](./skills/04-engineering-and-workflow/migrate-to-shoehorn) | Bundled | Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data. |
@@ -455,14 +456,14 @@ If a user gives you this repository to install or replicate their environment:
 | [`orch-fix-defect`](./skills/04-engineering-and-workflow/orch-fix-defect) | Bundled | Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delegating each phase to the matching ECC agent. Use when exist... |
 | [`orch-pipeline`](./skills/04-engineering-and-workflow/orch-pipeline) | Bundled | Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and command map, and two human gates (pla... |
 | [`orch-refine-code`](./skills/04-engineering-and-workflow/orch-refine-code) | Bundled | Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and gated commit. Use when the structure s... |
-| [`os-ask-simple`](./skills/04-engineering-and-workflow/os-ask-simple) | Bundled | ALWAYS invoke this skill before asking the user any technical question or offering options, and whenever they ask to be asked in plain words - "ask simple", "ask me simply", "as... |
-| [`os-big-picture`](./skills/04-engineering-and-workflow/os-big-picture) | Bundled | ALWAYS invoke this skill when the user asks where the project as a whole stands - "where are we", "what's the big picture", "what have we built", "what is in this project", "map... |
-| [`os-check-work`](./skills/04-engineering-and-workflow/os-check-work) | Bundled | ALWAYS invoke this skill when the user asks about work done outside this session - "check work", "check the others", "check other sessions" - or to accept one: "the session is d... |
-| [`os-done-or-not`](./skills/04-engineering-and-workflow/os-done-or-not) | Bundled | ALWAYS invoke this skill when work wraps up or the user asks how it went - "done or not", "are we done", "what happened", "report", "what's the status of this ticket" - in any l... |
-| [`os-say-simple`](./skills/04-engineering-and-workflow/os-say-simple) | Bundled | ALWAYS invoke this skill when the user asks for simpler or shorter about something said or written - "say it simply", "what does this mean", "I don't understand your answer", "t... |
-| [`os-step-by-step`](./skills/04-engineering-and-workflow/os-step-by-step) | Bundled | ALWAYS invoke this skill when you need the user to act - run a command, paste a secret, click, approve - and whenever they ask how to do something or say they do not know what t... |
-| [`os-what-could-go-wrong`](./skills/04-engineering-and-workflow/os-what-could-go-wrong) | Bundled | ALWAYS invoke this skill before anything hard to undo gets agreed to - a contract, a purchase, a migration, a launch, a price change, a reorganisation - and whenever the user as... |
-| [`os-whats-next`](./skills/04-engineering-and-workflow/os-whats-next) | Bundled | ALWAYS invoke this skill when the user asks what to do next, what is left, or what is blocked - "what's next", "what now", "what should we work on", "anything I can do" - in any... |
+| [`os-ask-simple`](./skills/04-engineering-and-workflow/os-ask-simple) | Bundled | ALWAYS invoke this skill before asking the user any technical question or |
+| [`os-big-picture`](./skills/04-engineering-and-workflow/os-big-picture) | Bundled | ALWAYS invoke this skill when the user asks where the project as a whole |
+| [`os-check-work`](./skills/04-engineering-and-workflow/os-check-work) | Bundled | ALWAYS invoke this skill when the user asks about work done outside this |
+| [`os-done-or-not`](./skills/04-engineering-and-workflow/os-done-or-not) | Bundled | ALWAYS invoke this skill when work wraps up or the user asks how it went - |
+| [`os-say-simple`](./skills/04-engineering-and-workflow/os-say-simple) | Bundled | ALWAYS invoke this skill when the user asks for simpler or shorter about |
+| [`os-step-by-step`](./skills/04-engineering-and-workflow/os-step-by-step) | Bundled | ALWAYS invoke this skill when you need the user to act - run a command, |
+| [`os-what-could-go-wrong`](./skills/04-engineering-and-workflow/os-what-could-go-wrong) | Bundled | ALWAYS invoke this skill before anything hard to undo gets agreed to - a |
+| [`os-whats-next`](./skills/04-engineering-and-workflow/os-whats-next) | Bundled | ALWAYS invoke this skill when the user asks what to do next, what is left, |
 | [`osint-investigation`](./skills/04-engineering-and-workflow/osint-investigation) | Bundled | Sparse-clue OSINT investigation methodology for extracting overlooked leads, connecting fragmented evidence, and testing explanations across sources. Use for multi-step CTF chal... |
 | [`owner-goals`](./skills/04-engineering-and-workflow/owner-goals) | Bundled | Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and... |
 | [`parallel-execution-optimizer`](./skills/04-engineering-and-workflow/parallel-execution-optimizer) | Bundled | Speed up a task by turning it into a dependency graph of parallel lanes with a lane matrix, batched reads and checks, write surfaces isolated by file, worktree, branch, or servi... |
@@ -476,13 +477,13 @@ If a user gives you this repository to install or replicate their environment:
 | [`plankton-code-quality`](./skills/04-engineering-and-workflow/plankton-code-quality) | Bundled | Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks. Use when setting up write-time formatting,... |
 | [`planning-and-task-breakdown`](./skills/04-engineering-and-workflow/planning-and-task-breakdown) | Bundled | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when yo... |
 | [`platform-factory`](./skills/04-engineering-and-workflow/platform-factory) | Bundled | Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform Factory (pf) CLI, and keep its freez... |
-| [`ponytail`](./skills/04-engineering-and-workflow/ponytail) | Bundled | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, rev... |
-| [`ponytail-audit`](./skills/04-engineering-and-workflow/ponytail-audit) | Bundled | Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding... |
-| [`ponytail-debt`](./skills/04-engineering-and-workflow/ponytail-debt) | Bundled | List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for "ponytail debt", "what did ponytail defer", "list the sho... |
-| [`ponytail-gain`](./skills/04-engineering-and-workflow/ponytail-gain) | Bundled | Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, "what does ponytail save", "ponytail impact". |
-| [`ponytail-help`](./skills/04-engineering-and-workflow/ponytail-help) | Bundled | Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, "ponytail help", "how do I use ponytail". |
-| [`ponytail-review`](./skills/04-engineering-and-workflow/ponytail-review) | Bundled | Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected... |
-| [`ponytail-task-to-pr`](./skills/04-engineering-and-workflow/ponytail-task-to-pr) | Bundled | Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review... |
+| [`ponytail`](./skills/04-engineering-and-workflow/ponytail) | Bundled | Lazy senior dev mode: the smallest change that fully solves the task, and a |
+| [`ponytail-audit`](./skills/04-engineering-and-workflow/ponytail-audit) | Bundled | Quality audit of a whole repo: bugs, security holes, what breaks under real |
+| [`ponytail-debt`](./skills/04-engineering-and-workflow/ponytail-debt) | Bundled | List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, |
+| [`ponytail-gain`](./skills/04-engineering-and-workflow/ponytail-gain) | Bundled | Show ponytail's measured savings (code, cost, speed) from the benchmark. |
+| [`ponytail-help`](./skills/04-engineering-and-workflow/ponytail-help) | Bundled | Quick reference for ponytail levels, skills and commands. One-shot display. |
+| [`ponytail-review`](./skills/04-engineering-and-workflow/ponytail-review) | Bundled | Quality review of a change: is the logic right, is it safe, does it hold |
+| [`ponytail-task-to-pr`](./skills/04-engineering-and-workflow/ponytail-task-to-pr) | Bundled | Turns a task into a GitHub PR, then reviews and fixes it until nothing is |
 | [`pr`](./skills/04-engineering-and-workflow/pr) | Bundled | Use when writing a PR body. |
 | [`prediction-market-risk-review`](./skills/04-engineering-and-workflow/prediction-market-risk-review) | Bundled | Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue au... |
 | [`prisma-patterns`](./skills/04-engineering-and-workflow/prisma-patterns) | Bundled | Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records, $trans... |
@@ -490,7 +491,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`product-lens`](./skills/04-engineering-and-workflow/product-lens) | Bundled | Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review... |
 | [`production-scheduling`](./skills/04-engineering-and-workflow/production-scheduling) | Bundled | Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by... |
 | [`project-flow-ops`](./skills/04-engineering-and-workflow/project-flow-ops) | Bundled | Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing while Linear remains the internal exe... |
-| [`prompt-caching-strategy`](./skills/04-engineering-and-workflow/prompt-caching-strategy) | Bundled | Optimize LLM prompt caching hit rate to reduce API costs and improve latency. Analyzes prompt structure, identifies cacheable vs non-cacheable content, and recommends restructur... |
+| [`prompt-caching-strategy`](./skills/04-engineering-and-workflow/prompt-caching-strategy) | Bundled | Optimize LLM prompt caching hit rate to reduce API costs and improve latency. |
 | [`prompt-optimizer`](./skills/04-engineering-and-workflow/prompt-optimizer) | Bundled | Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and rationale — adv... |
 | [`prototype`](./skills/04-engineering-and-workflow/prototype) | Bundled | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
 | [`python-patterns`](./skills/04-engineering-and-workflow/python-patterns) | Bundled | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications. Use when writing or reviewing Python code... |
@@ -512,13 +513,13 @@ If a user gives you this repository to install or replicate their environment:
 | [`redis-patterns`](./skills/04-engineering-and-workflow/redis-patterns) | Bundled | Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications. Use when adding caching, a d... |
 | [`regex-vs-llm-structured-text`](./skills/04-engineering-and-workflow/regex-vs-llm-structured-text) | Bundled | Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ cheaply, a confide... |
 | [`release`](./skills/04-engineering-and-workflow/release) | Bundled | Fully automate a release with version-bump and childhood. |
-| [`replica-architect`](./skills/04-engineering-and-workflow/replica-architect) | Bundled | Plans the stack, database schema and API for an app clone, from the recon map replica-recon wrote. Picks boring, managed tech, turns the inferred data model into real SQL with i... |
-| [`replica-backend`](./skills/04-engineering-and-workflow/replica-backend) | Bundled | Builds the backend of an app clone: auth, database migrations and access rules, payments with Stripe, email, background jobs and third-party integrations through official APIs o... |
-| [`replica-deploy`](./skills/04-engineering-and-workflow/replica-deploy) | Bundled | Ships an app clone live on the user's own domain: a preflight gate (tests green, parity must-haves done, rebrand sweep clean, listing linted, legal pages up), production databas... |
-| [`replica-diff`](./skills/04-engineering-and-workflow/replica-diff) | Bundled | Compares an app clone against the original: a feature parity score from the feature matrix (weighted by must, should, could) with the missing list in build order, plus a screens... |
-| [`replica-entrepreneur`](./skills/04-engineering-and-workflow/replica-entrepreneur) | Bundled | Researches the app being cloned and reads what its real users say in public reviews (App Store, Google Play, G2, Capterra, Trustpilot, Reddit, Hacker News, its own feature-reque... |
-| [`replica-recon`](./skills/04-engineering-and-workflow/replica-recon) | Bundled | Reverse-engineers any app into a recon map: screen inventory, user flows, component list, inferred data model and a feature matrix, from public pages, screenshots, app store lis... |
-| [`replica-test`](./skills/04-engineering-and-workflow/replica-test) | Bundled | Clicks through every flow of an app clone and tests it for bugs: a test plan generated from the recon flows with happy paths and edge cases, Playwright end-to-end tests where po... |
+| [`replica-architect`](./skills/04-engineering-and-workflow/replica-architect) | Bundled | Plans the stack, database schema and API for an app clone, from the recon |
+| [`replica-backend`](./skills/04-engineering-and-workflow/replica-backend) | Bundled | Builds the backend of an app clone: auth, database migrations and access |
+| [`replica-deploy`](./skills/04-engineering-and-workflow/replica-deploy) | Bundled | Ships an app clone live on the user's own domain: a preflight gate (tests |
+| [`replica-diff`](./skills/04-engineering-and-workflow/replica-diff) | Bundled | Compares an app clone against the original: a feature parity score from the |
+| [`replica-entrepreneur`](./skills/04-engineering-and-workflow/replica-entrepreneur) | Bundled | Researches the app being cloned and reads what its real users say in public |
+| [`replica-recon`](./skills/04-engineering-and-workflow/replica-recon) | Bundled | Reverse-engineers any app into a recon map: screen inventory, user flows, |
+| [`replica-test`](./skills/04-engineering-and-workflow/replica-test) | Bundled | Clicks through every flow of an app clone and tests it for bugs: a test plan |
 | [`repo-scan`](./skills/04-engineering-and-workflow/repo-scan) | Bundled | Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan must be installed before running its cross-stack source-code as... |
 | [`request-progress`](./skills/04-engineering-and-workflow/request-progress) | Bundled | Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub f... |
 | [`requesting-code-review`](./skills/04-engineering-and-workflow/requesting-code-review) | Bundled | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
@@ -582,7 +583,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`token-card`](./skills/04-engineering-and-workflow/token-card) | Bundled | Render a token-usage stat card from local Claude Code, Codex, Gemini CLI, and OpenCode session logs and commit it into the repository as a file. Use when someone wants a current... |
 | [`triage`](./skills/04-engineering-and-workflow/triage) | Bundled | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs. |
 | [`typescript-patterns`](./skills/04-engineering-and-workflow/typescript-patterns) | Bundled | TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications. Covers strict compiler configuration, type design, narrowing, disc... |
-| [`ultracave`](./skills/04-engineering-and-workflow/ultracave) | Bundled | Caveman at maximum compression: fragments, one word when one word is enough, each fact once. Invoke only with /ultracave or /caveman ultra. Stays on until "stop caveman" or "nor... |
+| [`ultracave`](./skills/04-engineering-and-workflow/ultracave) | Bundled | Caveman at maximum compression: fragments, one word when one word is enough, |
 | [`uncloud`](./skills/04-engineering-and-workflow/uncloud) | Bundled | Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspecting l... |
 | [`unified-memory`](./skills/04-engineering-and-workflow/unified-memory) | Bundled | Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memory Vault. Use when an agent must save... |
 | [`unified-notifications-ops`](./skills/04-engineering-and-workflow/unified-notifications-ops) | Bundled | Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing,... |
@@ -627,72 +628,72 @@ If a user gives you this repository to install or replicate their environment:
 | [`config-health`](./skills/05-seo-and-marketing/config-health) | Bundled | Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gaps at startup, with an optional per-tool mode. Complements de... |
 | [`content-engine`](./skills/05-seo-and-marketing/content-engine) | Bundled | Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scr... |
 | [`content-hash-cache-pattern`](./skills/05-seo-and-marketing/content-hash-cache-pattern) | Bundled | Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation. Use when repeated file processing is s... |
-| [`founder-board`](./skills/05-seo-and-marketing/founder-board) | Bundled | Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers lens (from Alex Hor... |
-| [`founder-cfo`](./skills/05-seo-and-marketing/founder-cfo) | Bundled | Your CFO. Builds the unit economics of a business before money is spent: what one unit earns after its direct costs, the real profit margin at the planned volume, the break-even... |
-| [`founder-competitors`](./skills/05-seo-and-marketing/founder-competitors) | Bundled | Maps every competitor and the gap they leave. Finds the direct competitors, indirect ones and the substitutes a buyer would use instead, from public sources only, and records wh... |
-| [`founder-consumer`](./skills/05-seo-and-marketing/founder-consumer) | Bundled | The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age, buying behaviour... |
-| [`founder-launch`](./skills/05-seo-and-marketing/founder-launch) | Bundled | Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world test first (a waitlist, a pre-sale or a pop-up with a real price, so real buyers confirm what the... |
-| [`founder-marketing`](./skills/05-seo-and-marketing/founder-marketing) | Bundled | Your marketing director. Turns the buyer panel and the competitor map into positioning, the channels the target customer actually uses, a 30-day launch campaign with dated posts... |
-| [`founder-offer`](./skills/05-seo-and-marketing/founder-offer) | Bundled | Builds an offer too good to refuse. Lists every problem the buyer hits on the way to the result they want, turns each into a solution, trims to what is cheap to deliver and valu... |
-| [`founder-ops`](./skills/05-seo-and-marketing/founder-ops) | Bundled | Your operations manager. Works out how the business actually runs on day one: suppliers and what they cost, who works when, the step-by-step routines for opening, serving or shi... |
-| [`founder-plan`](./skills/05-seo-and-marketing/founder-plan) | Bundled | Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's numbers, marketin... |
-| [`founder-pricing`](./skills/05-seo-and-marketing/founder-pricing) | Bundled | Finds the price buyers will actually pay. Reads the consumer panel's four price answers per buyer into a Van Westendorp price-sensitivity range (too cheap, a bargain, getting ex... |
+| [`founder-board`](./skills/05-seo-and-marketing/founder-board) | Bundled | Your board of directors. Puts a business idea in front of a three-member board, |
+| [`founder-cfo`](./skills/05-seo-and-marketing/founder-cfo) | Bundled | Your CFO. Builds the unit economics of a business before money is spent: what |
+| [`founder-competitors`](./skills/05-seo-and-marketing/founder-competitors) | Bundled | Maps every competitor and the gap they leave. Finds the direct competitors, |
+| [`founder-consumer`](./skills/05-seo-and-marketing/founder-consumer) | Bundled | The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick |
+| [`founder-launch`](./skills/05-seo-and-marketing/founder-launch) | Bundled | Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world |
+| [`founder-marketing`](./skills/05-seo-and-marketing/founder-marketing) | Bundled | Your marketing director. Turns the buyer panel and the competitor map into |
+| [`founder-offer`](./skills/05-seo-and-marketing/founder-offer) | Bundled | Builds an offer too good to refuse. Lists every problem the buyer hits on the way |
+| [`founder-ops`](./skills/05-seo-and-marketing/founder-ops) | Bundled | Your operations manager. Works out how the business actually runs on day one: |
+| [`founder-plan`](./skills/05-seo-and-marketing/founder-plan) | Bundled | Your business planner. Compiles everything the other founder skills wrote (the |
+| [`founder-pricing`](./skills/05-seo-and-marketing/founder-pricing) | Bundled | Finds the price buyers will actually pay. Reads the consumer panel's four price |
 | [`growth-log`](./skills/05-seo-and-marketing/growth-log) | Bundled | Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style event narration,... |
-| [`ig-audit`](./skills/05-seo-and-marketing/ig-audit) | Bundled | Post-mortem on what the user has already posted - which reels actually worked, why, and what to stop making. Use when the user pastes their Instagram insights or past posts and... |
-| [`ig-caption`](./skills/05-seo-and-marketing/ig-caption) | Bundled | Write the Instagram caption - the line that survives the "... more" cut, the body, the single ask, the search terms and the three hashtags - and lint it before it goes out. Use... |
-| [`ig-carousel`](./skills/05-seo-and-marketing/ig-carousel) | Bundled | Build an Instagram carousel - the cover that earns the swipe, slide-by-slide copy, and the 1080x1350 files to upload. Use when the user says "carousel", "slides", "swipe post",... |
-| [`ig-comment`](./skills/05-seo-and-marketing/ig-comment) | Bundled | Write comments on other people's Instagram posts and reels that read as a person with an opinion, not a bot. Use when the user pastes a post or a reel and wants a comment, says... |
-| [`ig-dm`](./skills/05-seo-and-marketing/ig-dm) | Bundled | Write Instagram DMs that get replies - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. Use when the user says "DM this... |
-| [`ig-human`](./skills/05-seo-and-marketing/ig-human) | Bundled | Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out.... |
-| [`ig-plan`](./skills/05-seo-and-marketing/ig-plan) | Bundled | Build the week on Instagram - what to post, which format, when, and who to engage with. Use when the user says "plan my week", "what should I post", "content calendar", "I have... |
-| [`ig-profile`](./skills/05-seo-and-marketing/ig-profile) | Bundled | Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. Use when the user... |
-| [`ig-reel`](./skills/05-seo-and-marketing/ig-reel) | Bundled | Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and scored before... |
-| [`ig-reply`](./skills/05-seo-and-marketing/ig-reply) | Bundled | Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. Use when the user pastes their comments, says "re... |
-| [`ig-repurpose`](./skills/05-seo-and-marketing/ig-repurpose) | Bundled | Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of reels and carousels. Use when the user says "repurpose this", "... |
-| [`ig-story`](./skills/05-seo-and-marketing/ig-story) | Bundled | Write the day's Instagram Stories - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. Use when the user says "stories", "what... |
-| [`ig-viral`](./skills/05-seo-and-marketing/ig-viral) | Bundled | Go and find the reels that are actually working right now in the user's niche, rank them by how far each beat its own account, name the hook formula each one used, and turn that... |
+| [`ig-audit`](./skills/05-seo-and-marketing/ig-audit) | Bundled | Post-mortem on what the user has already posted - which reels actually |
+| [`ig-caption`](./skills/05-seo-and-marketing/ig-caption) | Bundled | Write the Instagram caption - the line that survives the "... more" cut, the |
+| [`ig-carousel`](./skills/05-seo-and-marketing/ig-carousel) | Bundled | Build an Instagram carousel - the cover that earns the swipe, slide-by-slide |
+| [`ig-comment`](./skills/05-seo-and-marketing/ig-comment) | Bundled | Write comments on other people's Instagram posts and reels that read as a |
+| [`ig-dm`](./skills/05-seo-and-marketing/ig-dm) | Bundled | Write Instagram DMs that get replies - the keyword delivery, the first |
+| [`ig-human`](./skills/05-seo-and-marketing/ig-human) | Bundled | Strip the machine fingerprint out of any draft - em dashes, AI slop words, |
+| [`ig-plan`](./skills/05-seo-and-marketing/ig-plan) | Bundled | Build the week on Instagram - what to post, which format, when, and who to |
+| [`ig-profile`](./skills/05-seo-and-marketing/ig-profile) | Bundled | Score an Instagram profile out of 100 against a 12-part rubric and rewrite |
+| [`ig-reel`](./skills/05-seo-and-marketing/ig-reel) | Bundled | Write an Instagram Reel from a raw idea - hook options off 26 formulas, the |
+| [`ig-reply`](./skills/05-seo-and-marketing/ig-reply) | Bundled | Handle the comments under the user's own reels and posts - draft replies to |
+| [`ig-repurpose`](./skills/05-seo-and-marketing/ig-repurpose) | Bundled | Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog |
+| [`ig-story`](./skills/05-seo-and-marketing/ig-story) | Bundled | Write the day's Instagram Stories - the frame-by-frame sequence, which |
+| [`ig-viral`](./skills/05-seo-and-marketing/ig-viral) | Bundled | Go and find the reels that are actually working right now in the user's |
 | [`keyword-clustering`](./skills/05-seo-and-marketing/keyword-clustering) | Bundled | Cluster keywords by intent and map them to existing or proposed pages. |
 | [`keyword-research`](./skills/05-seo-and-marketing/keyword-research) | Bundled | Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms. |
 | [`link-prospecting`](./skills/05-seo-and-marketing/link-prospecting) | Bundled | Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals. |
 | [`local-seo`](./skills/05-seo-and-marketing/local-seo) | Bundled | Audit a Google Business Profile, compare it to local competitors, and map Maps visibility around a location. |
 | [`marketing-campaign`](./skills/05-seo-and-marketing/marketing-campaign) | Bundled | End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, social posts, ad copy... |
 | [`network-config-validation`](./skills/05-seo-and-marketing/network-config-validation) | Bundled | Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-s... |
-| [`replica-launch`](./skills/05-seo-and-marketing/replica-launch) | Bundled | Writes the launch for an app clone: the landing page built on the positioning angle, pricing set against the original's public pricing and its users' complaints, and the App Sto... |
+| [`replica-launch`](./skills/05-seo-and-marketing/replica-launch) | Bundled | Writes the launch for an app clone: the landing page built on the |
 | [`seo`](./skills/05-seo-and-marketing/seo) | Bundled | Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy. Use when the user wants better se... |
-| [`seo-agentic`](./skills/05-seo-and-marketing/seo-agentic) | Bundled | Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traff... |
+| [`seo-agentic`](./skills/05-seo-and-marketing/seo-agentic) | Bundled | Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, |
 | [`seo-audit`](./skills/05-seo-and-marketing/seo-audit) | Bundled | Audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes most likely to grow organic traffic that converts. |
 | [`seo-backlinks`](./skills/05-seo-and-marketing/seo-backlinks) | Bundled | Analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. Use only when links or referring domains are the requested focus. |
 | [`seo-bing`](./skills/05-seo-and-marketing/seo-bing) | Bundled | Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link data, and IndexNow URL submission first-... |
-| [`seo-cluster`](./skills/05-seo-and-marketing/seo-cluster) | Bundled | Cluster keywords by SERP overlap and design hub-and-spoke content architecture with internal links. Use for planning; `/seo cluster execute` then writes the posts with claude-bl... |
+| [`seo-cluster`](./skills/05-seo-and-marketing/seo-cluster) | Bundled | Cluster keywords by SERP overlap and design hub-and-spoke content architecture |
 | [`seo-coach`](./skills/05-seo-and-marketing/seo-coach) | Bundled | Enter a friendly OpenSEO coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and MCP data effectively. |
-| [`seo-competitor-pages`](./skills/05-seo-and-marketing/seo-competitor-pages) | Bundled | Generate SEO-optimized competitor comparison and alternatives pages. Covers "X vs Y" layouts, "alternatives to X" pages, feature matrices, schema markup, and conversion optimiza... |
-| [`seo-content`](./skills/05-seo-and-marketing/seo-content) | Bundled | Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI citation readiness, plus last-mile draft cleanup (AI-typical phrasing and invisible Unicode watermar... |
-| [`seo-content-brief`](./skills/05-seo-and-marketing/seo-content-brief) | Bundled | Generate competitive SEO content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. Supports both new page briefs and... |
-| [`seo-dataforseo`](./skills/05-seo-and-marketing/seo-dataforseo) | Bundled | Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analys... |
-| [`seo-drift`](./skills/05-seo-and-marketing/seo-drift) | Bundled | SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, and track regressions over time. Git for SEO: baseline, diff, and track changes to your on-page... |
-| [`seo-ecommerce`](./skills/05-seo-and-marketing/seo-ecommerce) | Bundled | Analyze ecommerce SEO across product pages, product schema, Shopping visibility, marketplace signals, and keyword gaps. Use only for stores, catalogs, or product listings. |
-| [`seo-firecrawl`](./skills/05-seo-and-marketing/seo-firecrawl) | Bundled | Full-site crawling, scraping, and site mapping via Firecrawl MCP. Use when user says "crawl site", "map site", "full crawl", "find all pages", "broken links", "site structure",... |
-| [`seo-flow`](./skills/05-seo-and-marketing/seo-flow) | Bundled | FLOW framework integration: evidence-led SEO using the Find → Leverage → Optimize → Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base (41 prompts, CC BY... |
-| [`seo-geo`](./skills/05-seo-and-marketing/seo-geo) | Bundled | Audit and improve content for AI Overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. Use when the user asks... |
-| [`seo-google`](./skills/05-seo-and-marketing/seo-google) | Bundled | Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), PageSpeed Insights v5, CrUX field data with 25-week history, Indexing API v3, and GA4 organic traff... |
-| [`seo-hreflang`](./skills/05-seo-and-marketing/seo-hreflang) | Bundled | Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use w... |
+| [`seo-competitor-pages`](./skills/05-seo-and-marketing/seo-competitor-pages) | Bundled | Generate SEO-optimized competitor comparison and alternatives pages. Covers |
+| [`seo-content`](./skills/05-seo-and-marketing/seo-content) | Bundled | Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI |
+| [`seo-content-brief`](./skills/05-seo-and-marketing/seo-content-brief) | Bundled | Generate competitive SEO content briefs with per-section word counts, |
+| [`seo-dataforseo`](./skills/05-seo-and-marketing/seo-dataforseo) | Bundled | Live SEO data via DataForSEO MCP server: SERP analysis, keyword research |
+| [`seo-drift`](./skills/05-seo-and-marketing/seo-drift) | Bundled | SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, |
+| [`seo-ecommerce`](./skills/05-seo-and-marketing/seo-ecommerce) | Bundled | Analyze ecommerce SEO across product pages, product schema, Shopping |
+| [`seo-firecrawl`](./skills/05-seo-and-marketing/seo-firecrawl) | Bundled | Full-site crawling, scraping, and site mapping via Firecrawl MCP. |
+| [`seo-flow`](./skills/05-seo-and-marketing/seo-flow) | Bundled | FLOW framework integration: evidence-led SEO using the Find → Leverage → |
+| [`seo-geo`](./skills/05-seo-and-marketing/seo-geo) | Bundled | Audit and improve content for AI Overviews and answer engines, including |
+| [`seo-google`](./skills/05-seo-and-marketing/seo-google) | Bundled | Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), |
+| [`seo-hreflang`](./skills/05-seo-and-marketing/seo-hreflang) | Bundled | Hreflang and international SEO audit, validation, and generation. Detects |
 | [`seo-image-gen`](./skills/05-seo-and-marketing/seo-image-gen) | Bundled | AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanobanana-mcp. Requires... |
-| [`seo-images`](./skills/05-seo-and-marketing/seo-images) | Bundled | Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, CLS prevention, image SERP rankings (via DataForSEO),... |
-| [`seo-local`](./skills/05-seo-and-marketing/seo-local) | Bundled | Audit local SEO, including Google Business Profile, NAP consistency, citations, reviews, local schema, location pages, and multi-location structure. Use when the user asks about... |
-| [`seo-maps`](./skills/05-seo-and-marketing/seo-maps) | Bundled | Maps intelligence for local SEO: geo-grid rank tracking, GBP profile auditing via API, review intelligence across Google/Tripadvisor/Trustpilot, cross-platform NAP verification,... |
+| [`seo-images`](./skills/05-seo-and-marketing/seo-images) | Bundled | Image optimization analysis for SEO and performance. Checks alt text, file |
+| [`seo-local`](./skills/05-seo-and-marketing/seo-local) | Bundled | Audit local SEO, including Google Business Profile, NAP consistency, |
+| [`seo-maps`](./skills/05-seo-and-marketing/seo-maps) | Bundled | Maps intelligence for local SEO: geo-grid rank tracking, GBP profile |
 | [`seo-matomo`](./skills/05-seo-and-marketing/seo-matomo) | Bundled | Matomo Reporting API extension. Self-hosted or Matomo Cloud analytics as a GA4 alternative or complement. Organic traffic, landing pages, device / country breakdowns, referrers,... |
-| [`seo-page`](./skills/05-seo-and-marketing/seo-page) | Bundled | Analyze one supplied URL across on-page, content, technical metadata, schema, images, and performance. Use only for a single-page review. |
-| [`seo-plan`](./skills/05-seo-and-marketing/seo-plan) | Bundled | Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says "SEO pla... |
+| [`seo-page`](./skills/05-seo-and-marketing/seo-page) | Bundled | Analyze one supplied URL across on-page, content, technical metadata, schema, |
+| [`seo-plan`](./skills/05-seo-and-marketing/seo-plan) | Bundled | Strategic SEO planning for new or existing websites. Industry-specific |
 | [`seo-posthog`](./skills/05-seo-and-marketing/seo-posthog) | Bundled | PostHog MCP extension. PostHog analytics as a GA4 alternative or complement. Organic traffic, landing pages, device / country breakdowns, referrers, via the PostHog MCP server.... |
-| [`seo-programmatic`](./skills/05-seo-and-marketing/seo-programmatic) | Bundled | Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automation, thin content safeguard... |
+| [`seo-programmatic`](./skills/05-seo-and-marketing/seo-programmatic) | Bundled | Programmatic SEO planning and analysis for pages generated at scale from data |
 | [`seo-project-setup`](./skills/05-seo-and-marketing/seo-project-setup) | Bundled | Populate a project's shared OpenSEO context — site scope, goals, positioning, competitors, key pages, and preferences — plus MCP checks and Search Console intake. |
-| [`seo-publish`](./skills/05-seo-and-marketing/seo-publish) | Bundled | Last step for a blog article that already exists as a Markdown or MDX file: run this plugin's pre-publish SEO and MDX checks, place the file in the user's Git-backed site (Next.... |
+| [`seo-publish`](./skills/05-seo-and-marketing/seo-publish) | Bundled | Last step for a blog article that already exists as a Markdown or MDX file: |
 | [`seo-report`](./skills/05-seo-and-marketing/seo-report) | Bundled | Write and save an OpenSEO report as one self-contained HTML page. Use when a skill has finished its research, and whenever the user asks for a report, check-in, or summary, or n... |
-| [`seo-schema`](./skills/05-seo-and-marketing/seo-schema) | Bundled | Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested. |
+| [`seo-schema`](./skills/05-seo-and-marketing/seo-schema) | Bundled | Detect, validate, or generate Schema.org JSON-LD for a supplied page or |
 | [`seo-shopify`](./skills/05-seo-and-marketing/seo-shopify) | Bundled | Uncapped, sitemap-complete crawl of a Shopify storefront using the merchant's Crawler Access signature from a project-local .shopify-env, feeding the standard seo-audit pipeline... |
-| [`seo-sitemap`](./skills/05-seo-and-marketing/seo-sitemap) | Bundled | Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "generate sitemap", "sitemap iss... |
-| [`seo-sxo`](./skills/05-seo-and-marketing/seo-sxo) | Bundled | Diagnose search-experience and intent mismatches using SERP page types, user stories, and persona scoring. Use when ranking problems appear intent- or layout-driven. |
-| [`seo-technical`](./skills/05-seo-and-marketing/seo-technical) | Bundled | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, rendering, structured data, and IndexNow. Use when the user asks for a technical... |
+| [`seo-sitemap`](./skills/05-seo-and-marketing/seo-sitemap) | Bundled | Analyze existing XML sitemaps or generate new ones with industry templates. |
+| [`seo-sxo`](./skills/05-seo-and-marketing/seo-sxo) | Bundled | Diagnose search-experience and intent mismatches using SERP page types, user |
+| [`seo-technical`](./skills/05-seo-and-marketing/seo-technical) | Bundled | Audit technical SEO across crawlability, indexability, security, URLs, mobile, |
 | [`seo-unlighthouse`](./skills/05-seo-and-marketing/seo-unlighthouse) | Bundled | Multi-page Lighthouse audit via the MIT-licensed Unlighthouse CLI. Free-tier alternative to running PageSpeed against every URL on a site, no API quota burn, runs locally. |
 | [`setup-openseo`](./skills/05-seo-and-marketing/setup-openseo) | Bundled | Set up OpenSEO in the current AI agent. Use when a user pastes the OpenSEO installation prompt or asks to connect its plugin, MCP, and skills. |
 | [`social-graph-ranker`](./skills/05-seo-and-marketing/social-graph-ranker) | Bundled | Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wants the reusable graph-ranking engine... |
@@ -847,7 +848,7 @@ If a user gives you this repository to install or replicate their environment:
 
 | Skill | Mode | Description |
 |---|---|---|
-| [`agent-reach`](./skills/08-research-and-data/agent-reach) | Bundled | 只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；... |
+| [`agent-reach`](./skills/08-research-and-data/agent-reach) | Bundled | 只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 |
 | [`aweshell-cli`](./skills/08-research-and-data/aweshell-cli) | Bundled | AWESHELL CLI 运维助手 — 内网穿透、文件托管、项目部署 |
 | [`book-to-skill`](./skills/08-research-and-data/book-to-skill) | Bundled | Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill searc... |
 | [`career-ops`](./skills/08-research-and-data/career-ops) | Bundled | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV... |
@@ -856,7 +857,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`database-migrations`](./skills/08-research-and-data/database-migrations) | Bundled | Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflo... |
 | [`deep-research`](./skills/08-research-and-data/deep-research) | Bundled | Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings with inli... |
 | [`exa-search`](./skills/08-research-and-data/exa-search) | Bundled | Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with... |
-| [`glasser`](./skills/08-research-and-data/glasser) | Bundled | Use this whenever a task needs external or paid data, or the user mentions Glasser. Always check it before writing a scraper, fetching structured data with a generic web fetch,... |
+| [`glasser`](./skills/08-research-and-data/glasser) | Bundled | version: 0.1.167 |
 | [`just-scrape`](./skills/08-research-and-data/just-scrape) | Bundled | Search, scrape, crawl, extract structured data, and monitor web pages via the ScrapeGraph AI CLI. Use when the user asks to search the web, scrape a webpage, grab content from a... |
 | [`last30days`](./skills/08-research-and-data/last30days) | Bundled | Research the last 30 days; doctor diagnoses broken sources. |
 | [`market-research`](./skills/08-research-and-data/market-research) | Bundled | Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants... |
