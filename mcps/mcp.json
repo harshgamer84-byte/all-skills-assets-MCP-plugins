@@ -10,7 +10,9 @@
     },
     "supabase": {
       "command": "mcp-server-supabase",
-      "args": ["--read-only"],
+      "args": [
+        "--read-only"
+      ],
       "env": {
         "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}"
       }
@@ -25,6 +27,22 @@
       "env": {
         "INWORLD_API_KEY": "${INWORLD_API_KEY}"
       }
+    },
+    "blender": {
+      "command": "mcp-for-blender",
+      "args": []
+    },
+    "earshot": {
+      "command": "earshot",
+      "args": [
+        "mcp"
+      ]
+    },
+    "rea": {
+      "command": "rea-agents",
+      "args": [
+        "mcp"
+      ]
     }
   }
 }

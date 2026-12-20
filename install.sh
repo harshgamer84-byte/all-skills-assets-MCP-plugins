@@ -40,6 +40,14 @@ if [ -d "$REPO_DIR/assets/lemo-opuscar-library" ] && [ ! -d "$HOME/lemo-opuscar"
   echo "==> Installed Lemo-Opuscar 99 film styles library to ~/lemo-opuscar"
 fi
 
+# Install Agency Agents (283 specialist personas)
+if [ -d "$REPO_DIR/assets/agency-agents" ]; then
+  mkdir -p "$HOME/.claude/agents" "$HOME/.gemini/agents"
+  cp -r "$REPO_DIR/assets/agency-agents/"*.md "$HOME/.claude/agents/" 2>/dev/null || true
+  cp -r "$REPO_DIR/assets/agency-agents/"*.md "$HOME/.gemini/agents/" 2>/dev/null || true
+  echo "==> Installed Agency Agents personas to ~/.claude/agents and ~/.gemini/agents"
+fi
+
 # Install MCP config template (non-destructive)
 if [ -f "$REPO_DIR/mcps/mcp.json" ]; then
   if [ -f "$HOME/.mcp.json" ]; then
@@ -65,7 +73,9 @@ if [ "$MODE" = "--all" ]; then
       skillui \
       @agentrhq/webcmd \
       @glasser-ai/cli \
-      @aweray/aweshell-cli || true
+      @aweray/aweshell-cli \
+      rea-agents || true
+    npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli || true
   else
     echo "WARN: npm not found; skipping Node.js CLI installs."
   fi
@@ -77,6 +87,8 @@ if [ "$MODE" = "--all" ]; then
       graphifyy \
       headroom-ai \
       skillspector \
+      mcp-for-blender \
+      "earshot @ git+https://github.com/Leonxlnx/earshot" \
       "git+https://github.com/virgiliojr94/book-to-skill.git[pdf,epub,docx,html,rtf]" \
       "git+https://github.com/Panniantong/Agent-Reach.git" || true
   else

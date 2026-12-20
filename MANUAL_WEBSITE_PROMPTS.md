@@ -49,11 +49,17 @@
 | **OpenSEO** | https://openseo.so | Connect a DataForSEO API key (pay-as-you-go) or use hosted `openseo.so` for live keyword/backlink/rank data. |
 | **Google Workspace CLI (`gws`)** | https://github.com/googleworkspace/cli | Run `gws auth login` (or use your AI harness's built-in Google Drive / Gmail plugins if already connected). |
 | **Stock Footage (`stock-footage`)** | Pexels / Pixabay (optional) | 12+ public sources (NASA, Wikimedia, Archive.org, LOC, Mixkit) work with zero keys; optionally set `PEXELS_API_KEY` / `PIXABAY_API_KEY` for extra results. |
+| **Higgsfield MCP / CLI** | https://higgsfield.ai/mcp | Hosted remote MCP URL is `https://mcp.higgsfield.ai/mcp` (connect in Claude Desktop/Web via Connectors & sign in with OAuth — requires a Higgsfield plan/credits). For Claude Code/terminal, run `higgsfield auth login` after installing `@higgsfield/cli`. |
+| **Jcode (`1jehuang/jcode`)** | https://github.com/1jehuang/jcode | Run `jcode login` to connect your Claude Max, OpenAI/Codex, or Gemini account/API key. Note: telemetry is on by default (`jcode telemetry` to inspect or disable). |
+| **Blender MCP (`mcp-for-blender`)** | https://github.com/ahujasid/mcp-for-blender | Requires Blender installed on your desktop: install `assets/blender-mcp/addon.py` (or run `uvx mcp-for-blender install-addon`) and enable **Interface: MCP for Blender** in Blender Preferences. |
+| **Last 30 Days (`last30days`)** | https://github.com/mvanhorn/last30days-skill | Public search works out of the box; optionally configure X/Reddit/YouTube/Brave API keys in its setup for deeper social queries. |
 
 ---
 
 ## 4. Desktop / GPU-Only Tools Mentioned in Reference Videos (Install on Your Own PC, Not Headless VMs)
 
+- **Craft Anything Desktop (`storytold/craft-anything`)** — Prebuilt Linux x86_64 GUI binary requires X11/Wayland; headless `craft-anything-cli` + MCP can be built from source with `cargo build --release -p craft-anything-cli` (Rust ≥ 1.97).
+- **Blender Desktop (`blender.org`)** — Required locally to connect with `mcp-for-blender` (`assets/blender-mcp/addon.py`).
 - **HeyGem (`duixcom/Duix-Avatar`)** — Requires Windows/Ubuntu with NVIDIA GPU (RTX 4070+), 32 GB RAM, ~130 GB disk, and Docker Desktop.
 - **ComfyUI (`Comfy-Org/ComfyUI`)** — Download Comfy Desktop at https://www.comfy.org/download (requires 8 GB+ VRAM GPU or Apple Silicon).
 - **Handy (`cjpais/Handy`)** — Offline push-to-talk dictation desktop app (`brew install --cask handy` / `winget install cjpais.Handy` / https://handy.computer/).
@@ -61,3 +67,4 @@
 - **HeyNock (`heynock.com`)** — macOS (Apple Silicon) / Windows Beta desktop overlay app.
 - **CodeBanana** — Hosted SaaS team workspace web platform.
 - **OpenCut (`OpenCut-app/OpenCut`)** — Open-source CapCut browser/desktop alternative (try online at https://opencut.app).
+

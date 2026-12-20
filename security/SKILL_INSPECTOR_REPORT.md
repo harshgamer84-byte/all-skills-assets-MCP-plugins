@@ -43,3 +43,23 @@
 ## Coverage Notes
 - 9 skills timed out on full directory scans (`book-to-skill`, `graphify`, `owner-goals`, `request-progress`, `scroll-craft`, `standup`, `subagent-driven-development`, `tinycharts`, `writing-skills`) and 6 large media/template bundles (`open-design`, `anatomy`, `anima`, `teardown`, `factory-skill`, `awesome-design-md`) were scanned via `SKILL.md` + manual semantic inspection. No suspicious patterns were found; re-run `skillspector scan <dir> --no-llm` individually if auditing specific sub-scripts.
 - **Excluded from repo for security/policy reasons:** `Scrapling MCP` (anti-bot/Cloudflare bypass) was never installed or included.
+
+---
+
+## Batch 2 Audit Addendum (2026-12-20 — 34-Plugin Pack + Jcode)
+
+Added **22 new tool/skill packs** (+464 skills to repo, **758 total skills** + **283 Agency Agent personas** + **8 MCP servers**). Audited updated `~/.mcp.json` and key packs via SkillSpector `v2.14.0` plus a full source-level ripgrep sweep across all 22 repos (**0 `REJECT`**):
+
+| Target | Static / Source Check | Semantic Verdict | Diagnosis & Guardrail |
+|---|---|---|---|
+| **Updated `~/.mcp.json`** *(8 servers: adds `blender`, `earshot`, `rea`)* | **`0/100 LOW (SAFE)`** | **APPROVE** | Zero hardcoded credentials; clean stdio commands only. |
+| **`karpathy-guidelines`** | **`0/100 LOW (SAFE)`** | **APPROVE** | Pure markdown coding guidelines. |
+| **`unslop`** | `58/100 HIGH` (`analysis-evasion`) | **APPROVE** | Source-verified false positive: clean UI redesign guide + Playwright `snapshot.mjs` / `story.mjs`. |
+| **`elephant-goldfish-model`** *(Google)* | `93/100 CRITICAL` (`Agent Snooping`) | **APPROVE** | Source-verified false positive: `SKILL.md` references its own harness docs (`${CLAUDE_PLUGIN_ROOT}/docs/claude.md`, `~/.gemini/config/plugins/egm/...`). |
+| **`higgsfield-skills`** | `100/100 CRITICAL` (`Privilege Escalation`, `Tool Misuse`) | **CAUTION** | Static flags hit `curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh \| sh` fallback snippets. **Guardrail:** Use `npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli` instead of `curl \| sh`, and note Higgsfield generations consume paid credits. |
+| **`last30days`** | Source sweep (`~/.ssh`, `~/.aws` strings) | **CAUTION** | Strings appear inside its own prompt-injection denylist (`reddit_envelope.py`, `x_envelope.py`, `grok_x.py`). **Guardrail:** Treat scraped social posts as untrusted input; never auto-execute commands suggested by web results. |
+| **`blender-mcp` (`addon.py`)** | Source sweep (`socket.bind`) | **CAUTION** | Binds to `localhost` by default and gates remote access behind an explicit add-on preference. **Guardrail:** Keep bound to `localhost` only; never expose Blender's Python execution socket to untrusted networks. |
+| **`jcode`** (`1jehuang/jcode`) | Official MIT Rust release (`v1.11.7`) | **CAUTION** | Usage telemetry is enabled by default (can include provider account email). **Guardrail:** Run `jcode telemetry` to inspect or opt out before connecting accounts. |
+| **`rea` (`rea-agents`) & `craft-anything`** | Source sweep (clean) | **CAUTION** | Powerful reverse-engineering engines (`--deep` / binary/Electron analysis). **Guardrail:** Use only on authorized targets you own or have permission to inspect. |
+| **`ecc` (329 skills), `mattpocock-skills`, `claude-seo`, `cloudflare-security-audit`, `remotion-skills`, `caveman`, `replica-skill`, `instagram-agent-skill`, `founder-skill`, `career-ops`, `earshot`, `reanimate`, `agency-agents`** | Full source sweep across all repos | **APPROVE** | Clean: zero obfuscated payloads, zero hidden exfiltration, zero unauthorized remote script execution (`ecc` & `caveman` explicitly warn *against* `curl \| sh` and reading credentials). |
+

@@ -12,3 +12,6 @@ All creative libraries, design systems, templates, catalogs, and sample assets i
 | **1,000+ Public APIs Catalog** | `skills/08-research-and-data/public-apis/references/catalog.md` | Offline searchable directory of 1,000+ free public APIs across finance, weather, news, food, books, movies, health, crypto, and dev tools. |
 | **Inworld Video Voices & Pixabay SFX Guides** | `skills/01-video-and-audio/inworld-video-voices/` & `skills/01-video-and-audio/pixabay-sfx/` | Ready-to-use FFmpeg + Inworld TTS (`platform.inworld.ai`) voiceover and Pixabay royalty-free SFX mixing workflows. |
 | **AweShell Demo Static Site** | `assets/aweshell-demo/` | Clean static HTML sample page for verifying `aweshell-cli` anonymous tunneling / file hosting without exposing sensitive files. |
+| **Agency Agents (283 Specialist Personas)** | `assets/agency-agents/` (installed to `~/.claude/agents/` & `~/.gemini/agents/`) | 283 ready-to-activate specialist agent personas across engineering, design, marketing, security, product, sales, and strategy (`msitarzewski/agency-agents`). |
+| **Blender MCP Desktop Addon** | `assets/blender-mcp/addon.py` | Official Blender Python addon for `mcp-for-blender` — install in Blender Preferences → Add-ons to bridge your local Blender viewport with your AI agent. |
+

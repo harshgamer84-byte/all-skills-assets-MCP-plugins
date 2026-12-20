@@ -15,6 +15,10 @@ A clean, secret-free template is provided in [`mcps/mcp.json`](./mcp.json).
 | **Vercel MCP** | `https://mcp.vercel.com` (HTTP) + `vercel` CLI | Vercel OAuth | Deploys projects, inspects preview/production builds, and reads deployment logs directly from chat. |
 | **Inworld MCP** | `@inworld/cli` (`inworld-mcp`) | `INWORLD_API_KEY` or `inworld login` | Speech synthesis (499 voices across 33 languages), voice cloning, voice design, STT transcription, and Inworld docs search. |
 | **SkillSpector MCP** | `skillspector` (`skillspector mcp`) | None (static mode) | NVIDIA SkillSpector security scanner exposed as MCP tools to audit skills before installing them. |
+| **Blender MCP** | `mcp-for-blender` (`mcp-for-blender`) | None (needs Blender desktop addon) | Lets your AI control Blender directly to create, modify, and render 3D scenes from prompts (`assets/blender-mcp/addon.py`). |
+| **Earshot MCP** | `earshot` (`earshot mcp`) | None (CPU-only) | Generates 922 procedural & modeled sound effects in code and critiques/measures audio files for videos, apps, and games. |
+| **REA MCP** | `rea-agents` (`rea-agents mcp`) | None | Reverse-engineering MCP server & CLI for analyzing web bundles, Electron/JS apps, binaries, and native UIs. |
+| **Higgsfield MCP** | `https://mcp.higgsfield.ai/mcp` (HTTP) + `@higgsfield/cli` | Higgsfield OAuth (paid credits) | Generates AI images and video clips across 35+ models (Soul, Cinema Studio, Flux, Kling, Veo). Use `@higgsfield/cli` for Claude Code/Codex. |
 
 ---
 
@@ -27,10 +31,12 @@ npm install -g \
   @playwright/mcp \
   @supabase/mcp-server-supabase \
   @inworld/cli \
-  vercel
+  vercel \
+  rea-agents
+npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli
 
-# Python MCP server (NVIDIA SkillSpector)
-pip install skillspector
+# Python MCP servers
+pip install skillspector mcp-for-blender "earshot @ git+https://github.com/Leonxlnx/earshot"
 ```
 
 ## Step 2: Configure Your AI Client
@@ -51,12 +57,17 @@ claude mcp add supabase -- mcp-server-supabase --read-only
 claude mcp add --transport http vercel https://mcp.vercel.com
 claude mcp add inworld -- inworld-mcp
 claude mcp add skillspector -- skillspector mcp
+claude mcp add blender -- mcp-for-blender
+claude mcp add earshot -- earshot mcp
+claude mcp add rea -- rea-agents mcp
+# Higgsfield: for Claude Desktop/Web add https://mcp.higgsfield.ai/mcp in Connectors;
+# for Claude Code, Higgsfield recommends `higgsfield auth login` + bundled `higgsfield-*` skills.
 ```
 
 ### Option C — Antigravity
 - **Chrome DevTools MCP** is available directly as a built-in plugin (`chrome-devtools-plugin`).
-- For hosted OAuth MCP servers (Supabase, Vercel, Notion, Canva, etc.), connect them from the **Plugins** page.
-- CLI-backed tools (`inworld`, `skillspector`, `vercel`) can also be called directly from the terminal without needing an MCP wrapper.
+- For hosted OAuth MCP servers (Supabase, Vercel, Notion, Canva, Higgsfield, etc.), connect them from the **Plugins** page or client Connectors UI.
+- CLI-backed tools (`inworld`, `skillspector`, `vercel`, `earshot`, `rea-agents`, `higgsfield`) can also be called directly from the terminal without needing an MCP wrapper.
 
 ---
 
@@ -67,4 +78,8 @@ claude mcp add skillspector -- skillspector mcp
 - **Supabase:** *"Inspect my Supabase tables and write a migration for the `orders` table."*
 - **Vercel:** *"Deploy this project to Vercel and verify the production build logs."*
 - **Inworld:** *"Synthesize a 30-second energetic narration using Inworld voice `Dennis` and save to `assets/audio/vo.mp3`."*
+- **Earshot:** *"Generate 3 gravel footstep sound effects with `earshot make` and measure their LUFS loudness."*
+- **Blender MCP:** *"Build a low-poly studio lighting scene in Blender and render a 1080p preview."*
+- **REA:** *"Analyze this Electron/web bundle and generate a reconstruction ledger with `rea-agents`."*
 - **SkillSpector:** *"Scan `./some-new-skill` with SkillSpector before installing it."*
+

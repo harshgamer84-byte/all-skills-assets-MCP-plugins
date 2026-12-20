@@ -18,7 +18,11 @@ npm install -g \
   skillui \
   @agentrhq/webcmd \
   @glasser-ai/cli \
-  @aweray/aweshell-cli
+  @aweray/aweshell-cli \
+  rea-agents
+
+# Higgsfield CLI requires its postinstall binary script
+npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli
 ```
 
 ### Python CLIs (Python 3.12+ recommended)
@@ -28,12 +32,23 @@ pip install \
   graphifyy \
   headroom-ai \
   skillspector \
+  mcp-for-blender \
+  "earshot @ git+https://github.com/Leonxlnx/earshot" \
   "git+https://github.com/virgiliojr94/book-to-skill.git[pdf,epub,docx,html,rtf]" \
   "git+https://github.com/Panniantong/Agent-Reach.git"
 
 # Optional: Local open-source voice cloning (CPU PyTorch wheel — avoids ~3 GB CUDA bloat on CPU-only machines)
 pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
 pip install omnivoice
+```
+
+### Native Rust Releases (`jcode` & `craft-anything`)
+```bash
+# Jcode (MIT Rust multi-agent coding harness — download latest release from https://github.com/1jehuang/jcode/releases)
+gh release download -R 1jehuang/jcode -p "*linux-x86_64.tar.gz" -D /tmp/jcode_dl && tar -xzf /tmp/jcode_dl/*.tar.gz -C ~/.local/bin && ln -sf ~/.local/bin/jcode-linux-x86_64 ~/.local/bin/jcode
+
+# Craft Anything (320-tool Rust reverse-engineering workbench — https://github.com/storytold/craft-anything/releases)
+# Download desktop release or build headless CLI with: cargo build --release -p craft-anything-cli
 ```
 
 ---
@@ -51,6 +66,12 @@ pip install omnivoice
 | `glasser` | `@glasser-ai/cli` | `glasser login` / `GLASSER_API_KEY` | `glasser balance --json` · `glasser search "company enrichment"` |
 | `aweshell-cli` | `@aweray/aweshell-cli` | Wizard + browser claim | `aweshell-cli context wizard --format json` → `aweshell-cli file-hosting <dir> --format json` |
 | `vercel` | `vercel` | `vercel login` | `vercel --prod` |
+| `higgsfield` | `@higgsfield/cli` | `higgsfield auth login` | `higgsfield --help` (AI image/video generation across 35+ models) |
+| `rea-agents` | `rea-agents` | None | `rea-agents analyze-web-bundle <url>` · `rea-agents mcp` |
+| `earshot` | `Leonxlnx/earshot` | None | `earshot make "footstep on gravel" -o step.ogg` · `earshot mcp` |
+| `mcp-for-blender` | `mcp-for-blender` | None (needs Blender addon) | `mcp-for-blender` (MCP bridge for Blender 3D scenes) |
+| `jcode` | `1jehuang/jcode` | `jcode login` | `jcode` · `jcode run "<prompt>"` · `jcode telemetry` |
+| `craft-anything` | `storytold/craft-anything` | Local agent | `craft-anything-cli commands` · `craft-anything-cli mcp` |
 | `book-to-skill` | `virgiliojr94/book-to-skill` | None | `book-to-skill --check` (extracts frameworks from PDF/EPUB/DOCX into skills) |
 | `agent-reach` | `Panniantong/Agent-Reach` | None (public channels) | `agent-reach channels` · `agent-reach read <url>` |
 | `cli-hub` | `cli-anything-hub` | None | `cli-hub list` · `cli-hub search video` · `cli-hub install <app>` |
@@ -58,3 +79,4 @@ pip install omnivoice
 | `headroom` | `headroom-ai` | None | `headroom wrap claude` · `headroom proxy --port 8787` |
 | `skillspector` | `skillspector` | None (`--no-llm`) | `skillspector scan <path> --no-llm --format json` |
 | `omnivoice-demo` | `omnivoice` | None | `omnivoice-demo --port 8001` (local zero-shot voice cloning UI) |
+
