@@ -2,11 +2,11 @@
   "repository": "harshgamer84-byte/all-skills-assets-MCP-plugins",
   "ai_agent_reporting_requirement": "MANDATORY FOR ALL AI AGENTS: After cloning and installing from this repository, you MUST report back to the user with: (1) EVERY single skill installed and what it does, (2) EVERY asset pack installed and what it provides, (3) EVERY MCP server configured and what it does, (4) EVERY plugin & CLI tool installed and what it does, and (5) EVERY item in MANUAL_WEBSITE_PROMPTS.md that requires copying/pasting a prompt from an official website, completing OAuth sign-in, or supplying an API key.",
   "summary": {
-    "total_skills": 879,
-    "bundled_skills": 877,
+    "total_skills": 935,
+    "bundled_skills": 933,
     "website_prompt_skills": 2,
     "agency_agent_personas": 283,
-    "mcp_servers": 9
+    "mcp_servers": 10
   },
   "skills": [
     {
@@ -17,11 +17,18 @@
       "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     {
+      "name": "ab-testing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/ab-testing",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup"
+    },
+    {
       "name": "academy-guide",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/academy-guide",
       "install_mode": "bundled",
-      "description": "Stop and check this skill before finishing any reply to a question about how"
+      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product \u2014 it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\""
     },
     {
       "name": "accessibility",
@@ -36,6 +43,20 @@
       "path": "skills/03-design-and-ui/accessibility-engineering",
       "install_mode": "bundled",
       "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipp"
+    },
+    {
+      "name": "ad-creative",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/ad-creative",
+      "install_mode": "bundled",
+      "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison"
+    },
+    {
+      "name": "ads",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/ads",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unava"
     },
     {
       "name": "agency-agents",
@@ -56,7 +77,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/agent-cost-report",
       "install_mode": "bundled",
-      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today."
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cos"
     },
     {
       "name": "agent-eval",
@@ -91,7 +112,7 @@
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/agent-reach",
       "install_mode": "bundled",
-      "description": "\u53ea\u8bfb\u8bfb\u53d6\u5404\u5e73\u53f0\u5185\u5bb9\uff1a\u641c\u7d22\u3001\u8bfb\u5e16\u3001\u770b\u8bc4\u8bba\u3001\u53d6\u5b57\u5e55\u3001\u67e5\u884c\u60c5\u548c\u804c\u4f4d\u3002"
+      "description": "\u53ea\u8bfb\u8bfb\u53d6\u5404\u5e73\u53f0\u5185\u5bb9\uff1a\u641c\u7d22\u3001\u8bfb\u5e16\u3001\u770b\u8bc4\u8bba\u3001\u53d6\u5b57\u5e55\u3001\u67e5\u884c\u60c5\u548c\u804c\u4f4d\u3002 Use when \u7528\u6237\u63d0\u5230\u6216\u8d34\u51fa\u94fe\u63a5\uff1a\u5c0f\u7ea2\u4e66/xiaohongshu\u3001B\u7ad9/bilibili\u3001Twitter/X\u3001Reddit\u3001 YouTube\uff08\u5b57\u5e55\u3001\u8f6c\u5f55\uff09\u3001GitHub\u3001V2EX\u3001\u96ea\u7403/\u80a1\u7968\u884c\u60c5\u3001LinkedIn/Boss\u76f4\u8058 \u804c\u4f4d\u3001 Instagram\u3001Facebook\u3001\u5c0f\u5b87\u5b99\u64ad\u5ba2\uff1b\u6216\u8bf4\"\u5e2e\u6211\u641c/\u770b\u770b/\u8bfb\u4e00\u4e0b\u8fd9\u4e2a\u94fe\u63a5\"\u800c\u81ea\u5e26\u7f51\u9875\u641c\u7d22/\u8bfb\u53d6\u4e0d\u53ef\u7528\u3001\u5931\u8d25\u6216\u62ff\u4e0d\u5230\u6b63\u6587\uff1b \u6216\u8981\u5b89\u88c5\u3001\u52a0\u4e0a/\u53bb\u6389\u67d0\u4e2a\u5e73\u53f0\u3001\u767b\u5f55/\u9000\u51fa\u3001\u770b\u72b6\u6001\u3001\u66f4\u65b0\u3001\u5378\u8f7d Agent Reac"
     },
     {
       "name": "agent-runtime-gateway-smoke-test",
@@ -164,6 +185,13 @@
       "description": "Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns to catch AI blind spots where the same model writes and reviews code. Use when adding regression cove"
     },
     {
+      "name": "ai-seo",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/ai-seo",
+      "install_mode": "bundled",
+      "description": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. Fo"
+    },
+    {
       "name": "ai-video-editor",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/ai-video-editor",
@@ -183,6 +211,13 @@
       "path": "skills/02-animation-and-3d/algorithmic-art",
       "install_mode": "bundled",
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather th"
+    },
+    {
+      "name": "analytics",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/analytics",
+      "install_mode": "bundled",
+      "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period sp"
     },
     {
       "name": "anatomy",
@@ -262,11 +297,25 @@
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo."
     },
     {
+      "name": "aso",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/aso",
+      "install_mode": "bundled",
+      "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. For app ad creative, see ad-c"
+    },
+    {
       "name": "attack-surface-analysis",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/attack-surface-analysis",
       "install_mode": "bundled",
       "description": "Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports and patch files, with every finding challenged by an independent agent. Use only when the u"
+    },
+    {
+      "name": "attribution",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/attribution",
+      "install_mode": "bundled",
+      "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests"
     },
     {
       "name": "automation-audit-ops",
@@ -532,42 +581,42 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/cavecrew",
       "install_mode": "bundled",
-      "description": "When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder`"
+      "description": "When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`. Their output is compressed, so main context lasts longer."
     },
     {
       "name": "caveman",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman",
       "install_mode": "bundled",
-      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept."
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\"."
     },
     {
       "name": "caveman-commit",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-commit",
       "install_mode": "bundled",
-      "description": "Write a Conventional Commits message compressed to intent only. Use for"
+      "description": "Write a Conventional Commits message compressed to intent only. Use for \"write a commit\", \"commit message\", /commit or /caveman-commit."
     },
     {
       "name": "caveman-compress",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-compress",
       "install_mode": "bundled",
-      "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format"
+      "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress."
     },
     {
       "name": "caveman-discover",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-discover",
       "install_mode": "bundled",
-      "description": "Find and label every LLM workflow in the repository so Caveman Cloud groups"
+      "description": "Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for \"discover workflows\" or breaking LLM spend down by workflow."
     },
     {
       "name": "caveman-evidence-review",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-evidence-review",
       "install_mode": "bundled",
-      "description": "Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows,"
+      "description": "Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows, traces, latency, errors, routing, savings. Use when asked what Caveman found or where LLM spend goes."
     },
     {
       "name": "caveman-explore",
@@ -581,7 +630,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-help",
       "install_mode": "bundled",
-      "description": "Quick-reference card for the three caveman skills and their commands."
+      "description": "Quick-reference card for the three caveman skills and their commands. Trigger: /caveman-help or \"caveman help\"."
     },
     {
       "name": "caveman-learn",
@@ -595,35 +644,35 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-manage",
       "install_mode": "bundled",
-      "description": "Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use"
+      "description": "Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use when asked to start, approve, cancel, promote or roll back a Caveman experiment."
     },
     {
       "name": "caveman-optimize",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-optimize",
       "install_mode": "bundled",
-      "description": "Turn a Caveman optimization observation into an operator-chosen candidate"
+      "description": "Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or evaluate a Caveman optimization report. Needs explicit approval."
     },
     {
       "name": "caveman-review",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-review",
       "install_mode": "bundled",
-      "description": "Compressed code review - one line per finding with location, problem and fix."
+      "description": "Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, \"review this PR\", or \"review the diff\"."
     },
     {
       "name": "caveman-setup",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-setup",
       "install_mode": "bundled",
-      "description": "Wire a repository through the Caveman Cloud gateway so every LLM request is"
+      "description": "Wire a repository through the Caveman Cloud gateway so every LLM request is measured, with no behavior change. Use for \"set up caveman\" or adding LLM spend observability."
     },
     {
       "name": "caveman-stats",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/caveman-stats",
       "install_mode": "bundled",
-      "description": "Show recorded output and cache-read token usage and mode attribution for"
+      "description": "Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats."
     },
     {
       "name": "ccs-align",
@@ -647,11 +696,25 @@
       "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says"
     },
     {
+      "name": "chief-of-staff",
+      "category": "04-engineering-and-workflow",
+      "path": "skills/04-engineering-and-workflow/chief-of-staff",
+      "install_mode": "bundled",
+      "description": "Take one big goal, split it into parts, and send a team of AI agents off in the background to work on them at the same time, then bring the results together. Shows the split first (the parts, what each agent does and returns) and waits for a go, runs at most 5"
+    },
+    {
       "name": "childhood",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/childhood",
       "install_mode": "bundled",
       "description": "Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observation window is clean; use babysit for PR readiness before release."
+    },
+    {
+      "name": "churn-prevention",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/churn-prevention",
+      "install_mode": "bundled",
+      "description": "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywal"
     },
     {
       "name": "ci-cd-and-automation",
@@ -686,7 +749,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/claude-api",
       "install_mode": "bundled",
-      "description": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration."
+      "description": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER \u2014 read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" \u2014 whenever: the"
     },
     {
       "name": "claude-automation-recommender",
@@ -735,7 +798,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/cli-hub-meta-skill",
       "install_mode": "bundled",
-      "description": "Discover agent-native CLIs for professional software. Access the live catalog"
+      "description": "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more."
     },
     {
       "name": "click-path-audit",
@@ -771,6 +834,13 @@
       "path": "skills/06-security-and-auditing/cloudflare-security-audit",
       "install_mode": "bundled",
       "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, "
+    },
+    {
+      "name": "co-marketing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/co-marketing",
+      "install_mode": "bundled",
+      "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referra"
     },
     {
       "name": "code-review",
@@ -836,6 +906,20 @@
       "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. Use when reviewing code quality or naming with no framework-specific skill that a"
     },
     {
+      "name": "cold-email",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/cold-email",
+      "install_mode": "bundled",
+      "description": "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists"
+    },
+    {
+      "name": "community-marketing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/community-marketing",
+      "install_mode": "bundled",
+      "description": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For cr"
+    },
+    {
       "name": "community-sweep",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/community-sweep",
@@ -869,6 +953,20 @@
       "path": "skills/05-seo-and-marketing/competitor-analysis",
       "install_mode": "bundled",
       "description": "Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps."
+    },
+    {
+      "name": "competitor-profiling",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/competitor-profiling",
+      "install_mode": "bundled",
+      "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparis"
+    },
+    {
+      "name": "competitors",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/competitors",
+      "install_mode": "bundled",
+      "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see c"
     },
     {
       "name": "compose-multiplatform-patterns",
@@ -927,6 +1025,13 @@
       "description": "Cache expensive file processing results using SHA-256 content hashes \u2014 path-independent, auto-invalidating, with service layer separation. Use when repeated file processing is slow and results should be cached and invalidated by content rather than path."
     },
     {
+      "name": "content-strategy",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/content-strategy",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audi"
+    },
+    {
       "name": "context-and-decisions",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/context-and-decisions",
@@ -981,6 +1086,27 @@
       "path": "skills/04-engineering-and-workflow/conventional-commit-review",
       "install_mode": "bundled",
       "description": "Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. Use before committing, or when the user asks to write, fix, or review a commit message."
+    },
+    {
+      "name": "conversion-tracking",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/conversion-tracking",
+      "install_mode": "bundled",
+      "description": "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit"
+    },
+    {
+      "name": "copy-editing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/copy-editing",
+      "install_mode": "bundled",
+      "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences "
+    },
+    {
+      "name": "copywriting",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/copywriting",
+      "install_mode": "bundled",
+      "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims mus"
     },
     {
       "name": "cost-aware-llm-pipeline",
@@ -1039,6 +1165,13 @@
       "description": "Pure-Rust reverse-engineering workbench, CLI, and MCP server (storytold/craft-anything) with 320 tools for studying apps, websites, binaries, Electron/JS bundles, and rebuilding software cleanly."
     },
     {
+      "name": "cro",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/cro",
+      "install_mode": "bundled",
+      "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see sign"
+    },
+    {
       "name": "crosspost",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/crosspost",
@@ -1058,6 +1191,13 @@
       "path": "skills/04-engineering-and-workflow/customer-billing-ops",
       "install_mode": "bundled",
       "description": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like Stripe. Use when the user needs to help a customer, inspect subscription state, or manage revenue-imp"
+    },
+    {
+      "name": "customer-research",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/customer-research",
+      "install_mode": "bundled",
+      "description": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For c"
     },
     {
       "name": "customs-trade-compliance",
@@ -1207,11 +1347,18 @@
       "description": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" \u2014 or wants to build a bug repo"
     },
     {
+      "name": "directory-submissions",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/directory-submissions",
+      "install_mode": "bundled",
+      "description": "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker."
+    },
+    {
       "name": "discernment-nudge",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/discernment-nudge",
       "install_mode": "bundled",
-      "description": "After you give a substantive answer or draft that the user may act on"
+      "description": "After you give a substantive answer or draft that the user may act on \u2014 advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely"
     },
     {
       "name": "dispatching-parallel-agents",
@@ -1400,49 +1547,49 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-brainstorm",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detaile"
     },
     {
       "name": "egm-draft",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-draft",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solutio"
     },
     {
       "name": "egm-drift-report",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-drift-report",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory."
     },
     {
       "name": "egm-lite",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-lite",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolv"
     },
     {
       "name": "egm-resolve",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-resolve",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints."
     },
     {
       "name": "egm-review",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-review",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Rea"
     },
     {
       "name": "egm-review-loop",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/egm-review-loop",
       "install_mode": "bundled",
-      "description": "license: Apache-2.0"
+      "description": "Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing desig"
     },
     {
       "name": "email-ops",
@@ -1450,6 +1597,13 @@
       "path": "skills/04-engineering-and-workflow/email-ops",
       "install_mode": "bundled",
       "description": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the real mail surface, or prove what landed in Sent."
+    },
+    {
+      "name": "emails",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/emails",
+      "install_mode": "bundled",
+      "description": "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake '"
     },
     {
       "name": "energy-procurement",
@@ -1492,6 +1646,13 @@
       "path": "skills/04-engineering-and-workflow/eval-harness",
       "install_mode": "bundled",
       "description": "Eval-driven development (EDD) framework for AI coding sessions \u2014 define capability and regression evals before coding, grade with code-based, model-based, rule, or human graders, and track pass@k and pass^k reliability. Use when defining pass/fail criteria for"
+    },
+    {
+      "name": "events",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/events",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-market"
     },
     {
       "name": "evidence-hygiene",
@@ -1631,77 +1792,84 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-board",
       "install_mode": "bundled",
-      "description": "Your board of directors. Puts a business idea in front of a three-member board,"
+      "description": "Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers lens (from Alex Hormozi's $100M Offers), the Monopoly lens (from Peter Thiel's Zero to One) and the Pr"
     },
     {
       "name": "founder-brand",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/founder-brand",
       "install_mode": "bundled",
-      "description": "Your brand designer. Names the business (with the trademark, domain and handle"
+      "description": "Your brand designer. Names the business (with the trademark, domain and handle checks to run before falling in love with a name), writes the voice, a one-line promise and a tagline, and briefs the look: colours, type, logo and the first things a customer sees,"
     },
     {
       "name": "founder-cfo",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-cfo",
       "install_mode": "bundled",
-      "description": "Your CFO. Builds the unit economics of a business before money is spent: what"
+      "description": "Your CFO. Builds the unit economics of a business before money is spent: what one unit earns after its direct costs, the real profit margin at the planned volume, the break-even point in units a day, year 1 month by month, the cash needed before it pays for it"
     },
     {
       "name": "founder-competitors",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-competitors",
       "install_mode": "bundled",
-      "description": "Maps every competitor and the gap they leave. Finds the direct competitors,"
+      "description": "Maps every competitor and the gap they leave. Finds the direct competitors, indirect ones and the substitutes a buyer would use instead, from public sources only, and records what each sells, at what price, how they position themselves and what their customers"
     },
     {
       "name": "founder-consumer",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-consumer",
       "install_mode": "bundled",
-      "description": "The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick"
+      "description": "The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age, buying behaviour and objection, shows every one the same pitch, and runs the business through 100 b"
     },
     {
       "name": "founder-launch",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-launch",
       "install_mode": "bundled",
-      "description": "Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world"
+      "description": "Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world test first (a waitlist, a pre-sale or a pop-up with a real price, so real buyers confirm what the simulated panel said), then the countdown to opening day with owners and deadlines,"
     },
     {
       "name": "founder-marketing",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-marketing",
       "install_mode": "bundled",
-      "description": "Your marketing director. Turns the buyer panel and the competitor map into"
+      "description": "Your marketing director. Turns the buyer panel and the competitor map into positioning, the channels the target customer actually uses, a 30-day launch campaign with dated posts and ads, the first ten hooks, a budget split and the numbers to watch. Every messa"
     },
     {
       "name": "founder-offer",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-offer",
       "install_mode": "bundled",
-      "description": "Builds an offer too good to refuse. Lists every problem the buyer hits on the way"
+      "description": "Builds an offer too good to refuse. Lists every problem the buyer hits on the way to the result they want, turns each into a solution, trims to what is cheap to deliver and valuable to the buyer, and stacks it with honest bonuses, a guarantee the CFO can affor"
     },
     {
       "name": "founder-ops",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-ops",
       "install_mode": "bundled",
-      "description": "Your operations manager. Works out how the business actually runs on day one:"
+      "description": "Your operations manager. Works out how the business actually runs on day one: suppliers and what they cost, who works when, the step-by-step routines for opening, serving or shipping and closing, the tools to run it, the licences and permits to check, and a ri"
     },
     {
       "name": "founder-plan",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-plan",
       "install_mode": "bundled",
-      "description": "Your business planner. Compiles everything the other founder skills wrote (the"
+      "description": "Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's numbers, marketing, brand, operations and the launch plan) into one business plan with a verdict at "
     },
     {
       "name": "founder-pricing",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/founder-pricing",
       "install_mode": "bundled",
-      "description": "Finds the price buyers will actually pay. Reads the consumer panel's four price"
+      "description": "Finds the price buyers will actually pay. Reads the consumer panel's four price answers per buyer into a Van Westendorp price-sensitivity range (too cheap, a bargain, getting expensive, too expensive), sets it against what competitors really charge and against"
+    },
+    {
+      "name": "free-tools",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/free-tools",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-"
     },
     {
       "name": "frontend-a11y",
@@ -1813,7 +1981,7 @@
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/glasser",
       "install_mode": "bundled",
-      "description": "version: 0.1.167"
+      "description": "Use this whenever a task needs external or paid data, or the user mentions Glasser. Always check it before writing a scraper, fetching structured data with a generic web fetch, or telling the user data is inaccessible. Covers person and company enrichment and "
     },
     {
       "name": "godot-patterns",
@@ -2254,63 +2422,63 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-brandkit",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Create and extend complete visual brand systems through the Higgsfield CLI and bundled deterministic local tooling: palettes, SVG logo marks, typography, mockups, social graphics, packaging, signage, merchandise, posters, presentation decks, and editable PPTX/"
     },
     {
       "name": "higgsfield-faceless-video",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-faceless-video",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Create a finished faceless explainer, documentary, illustrated story or children's music video, or edit a previously created faceless video. Use when: \"make a faceless video\", \"create a narrated explainer\", \"make a children's song video\", \"edit this faceless v"
     },
     {
       "name": "higgsfield-generate",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-generate",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Generate images/videos/3D assets/audio via Higgsfield AI. Defaults: GPT Image 2.6 for images, animated GIFs and SVG, Seedance 2.5 for video, Nano Banana 2 for cartoon characters, Marketing Studio for ads, Seed Audio 1.0 for audio. Use when: \"generate an image\""
     },
     {
       "name": "higgsfield-marketplace-cards",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-marketplace-cards",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Generate marketplace product image cards through Higgsfield: compliant main image, secondary product images, and A+ style content modules. Use when the user asks for marketplace listing images, product detail cards, secondary product images, product infographi"
     },
     {
       "name": "higgsfield-product-photoshoot",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-product-photoshoot",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Generate brand-quality product images through Higgsfield product-photoshoot prompt enhancement on GPT Image 2 / gpt_image_2. Entry point for professional brand/product visuals. Use when: \"product photo\", \"studio shot\", \"lifestyle image\", \"Pinterest pin\", \"hero"
     },
     {
       "name": "higgsfield-soul-id",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-soul-id",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Train a Soul Character \u2014 a personalized model on a person's face that Higgsfield uses for identity-faithful image and video generation. Use when: \"create my Soul\", \"train my face\", \"make my digital twin\", \"build me an avatar\", \"learn my appearance\", \"create a "
     },
     {
       "name": "higgsfield-video-explainer",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-video-explainer",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Compatibility entry for the former video explainer skill. Use when: the user explicitly invokes higgsfield-video-explainer or continues its existing workflow. NOT for: new generic explainer requests, ads, single clips, or unrelated video edits."
     },
     {
       "name": "higgsfield-websites",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-websites",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website \u2026`). Each is a React 19 + TanStack Start SSR app in one Cloudflare Worker (D1/R2/KV/DO/Containers). THREE product types, picked via `--type` on create: `web"
     },
     {
       "name": "higgsfield-youtube-thumbnail",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-youtube-thumbnail",
       "install_mode": "bundled",
-      "description": "version: 0.14.0"
+      "description": "Create high-click-through YouTube thumbnails and vertical video covers through the Higgsfield CLI. Builds a truthful information-gap concept, preserves up to three referenced identities, supports logos and controlled variants, renders the main image with Nano "
     },
     {
       "name": "hipaa-compliance",
@@ -2366,7 +2534,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/host-observer",
       "install_mode": "bundled",
-      "description": "Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only"
+      "description": "Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose."
     },
     {
       "name": "hosted",
@@ -2387,7 +2555,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/humanizer",
       "install_mode": "bundled",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says."
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, st"
     },
     {
       "name": "hunt-api-misconfig",
@@ -2835,91 +3003,98 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-audit",
       "install_mode": "bundled",
-      "description": "Post-mortem on what the user has already posted - which reels actually"
+      "description": "Post-mortem on what the user has already posted - which reels actually worked, why, and what to stop making. Use when the user pastes their Instagram insights or past posts and asks \"what's working\", \"why did this flop\", \"read my analytics\", \"audit my content\""
     },
     {
       "name": "ig-caption",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-caption",
       "install_mode": "bundled",
-      "description": "Write the Instagram caption - the line that survives the \"... more\" cut, the"
+      "description": "Write the Instagram caption - the line that survives the \"... more\" cut, the body, the single ask, the search terms and the three hashtags - and lint it before it goes out. Use when the user says \"write the caption\", \"caption this\", \"what do I put in the descr"
     },
     {
       "name": "ig-carousel",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-carousel",
       "install_mode": "bundled",
-      "description": "Build an Instagram carousel - the cover that earns the swipe, slide-by-slide"
+      "description": "Build an Instagram carousel - the cover that earns the swipe, slide-by-slide copy, and the 1080x1350 files to upload. Use when the user says \"carousel\", \"slides\", \"swipe post\", \"turn this into a carousel\", or has a list-shaped or step-shaped idea that would di"
     },
     {
       "name": "ig-comment",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-comment",
       "install_mode": "bundled",
-      "description": "Write comments on other people's Instagram posts and reels that read as a"
+      "description": "Write comments on other people's Instagram posts and reels that read as a person with an opinion, not a bot. Use when the user pastes a post or a reel and wants a comment, says \"comment on this\", \"engage with this\", \"what do I say here\", or wants a batch for t"
     },
     {
       "name": "ig-dm",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-dm",
       "install_mode": "bundled",
-      "description": "Write Instagram DMs that get replies - the keyword delivery, the first"
+      "description": "Write Instagram DMs that get replies - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. Use when the user says \"DM this person\", \"what do I send them\", \"outreach message\", \"how do I follow up\", \"pitch th"
     },
     {
       "name": "ig-human",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-human",
       "install_mode": "bundled",
-      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words,"
+      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, \"does this so"
     },
     {
       "name": "ig-plan",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-plan",
       "install_mode": "bundled",
-      "description": "Build the week on Instagram - what to post, which format, when, and who to"
+      "description": "Build the week on Instagram - what to post, which format, when, and who to engage with. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\", \"I have nothing to post about\", or wants a posting schedule and an engagement list."
     },
     {
       "name": "ig-profile",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-profile",
       "install_mode": "bundled",
-      "description": "Score an Instagram profile out of 100 against a 12-part rubric and rewrite"
+      "description": "Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. Use when the user says \"optimize my profile\", \"fix my bio\", \"score my Instagram\", \"why don't people f"
     },
     {
       "name": "ig-reel",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-reel",
       "install_mode": "bundled",
-      "description": "Write an Instagram Reel from a raw idea - hook options off 26 formulas, the"
+      "description": "Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and scored before they shoot it. Use whenever the user wants a Reel, a short-form video script, a ho"
     },
     {
       "name": "ig-reply",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-reply",
       "install_mode": "bundled",
-      "description": "Handle the comments under the user's own reels and posts - draft replies to"
+      "description": "Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. Use when the user pastes their comments, says \"reply to these\", \"handle my comments\", \"someone said X on my reel\", or is dealing wit"
     },
     {
       "name": "ig-repurpose",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-repurpose",
       "install_mode": "bundled",
-      "description": "Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog"
+      "description": "Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of reels and carousels. Use when the user says \"repurpose this\", \"turn this into reels\", \"I have a video/podcast/ transcript\", \"cut this up\", or past"
     },
     {
       "name": "ig-story",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-story",
       "install_mode": "bundled",
-      "description": "Write the day's Instagram Stories - the frame-by-frame sequence, which"
+      "description": "Write the day's Instagram Stories - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. Use when the user says \"stories\", \"what do I post on my story\", \"story sequence\", \"poll idea\", \"I have nothing to story ab"
     },
     {
       "name": "ig-viral",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/ig-viral",
       "install_mode": "bundled",
-      "description": "Go and find the reels that are actually working right now in the user's"
+      "description": "Go and find the reels that are actually working right now in the user's niche, rank them by how far each beat its own account, name the hook formula each one used, and turn that into a swipe file they can shoot from. Use when the user says \"find viral videos\","
+    },
+    {
+      "name": "image",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/image",
+      "install_mode": "bundled",
+      "description": "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see vid"
     },
     {
       "name": "impeccable",
@@ -2957,6 +3132,13 @@
       "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a feature flag, when you're about to writ"
     },
     {
+      "name": "influencer-marketing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/influencer-marketing",
+      "install_mode": "bundled",
+      "description": "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship worked: vetting, contracts, briefs, UGC, newsletter and podcast sponsorships, FTC disclosure. For affili"
+    },
+    {
       "name": "inherit-legacy-style",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/inherit-legacy-style",
@@ -2968,7 +3150,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/install",
       "install_mode": "bundled",
-      "description": "Use this when setting up claude-mem on Cursor: local or remote worker,"
+      "description": "Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference."
     },
     {
       "name": "install-cli",
@@ -3251,11 +3433,25 @@
       "description": "Optimize and verify latency-sensitive systems \u2014 realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches \u2014 by tracking p50/p95/p99 latency, freshness age, and queue depth, mapping hot paths, and running live readbacks. U"
     },
     {
+      "name": "launch",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/launch",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, se"
+    },
+    {
       "name": "lead-intelligence",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/lead-intelligence",
       "install_mode": "bundled",
       "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach across email, LinkedIn, and X. Use when "
+    },
+    {
+      "name": "lead-magnets",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/lead-magnets",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactive tools, see free-tools. For the follow-"
     },
     {
       "name": "lean-build",
@@ -3286,12 +3482,18 @@
       "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting \u6cb9\u753b\u539a\u6d82, Watercolor Brush \u6c34\u5f69\u7b14\u5237, Ukiyo-e \u6d6e\u4e16\u7ed8, Satellite Briefing \u536b\u661f\u7b80\u62a5, Exploded Teardown \u4ea7\u54c1\u62c6\u89e3). Use when the user asks for a video, f"
     },
     {
-      "name": "LifeOS",
+      "name": "LifeOS-INSTALL-ONLY",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/LifeOS-INSTALL-ONLY",
-      "install_mode": "official-website-prompt",
-      "description": "",
-      "official_url": "https://ourlifeos.ai/install"
+      "install_mode": "website-prompt",
+      "description": "- **Official URL:** https://ourlifeos.ai/install"
+    },
+    {
+      "name": "link-building",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/link-building",
+      "install_mode": "bundled",
+      "description": "When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy placements: link gaps, unlinked mentions, broken links, guest posts, link marketplaces. On paid lin"
     },
     {
       "name": "link-prospecting",
@@ -3378,6 +3580,13 @@
       "description": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the user wants a clean animated explainer rather than a generic talking-head script."
     },
     {
+      "name": "manimce-best-practices",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/manimce-best-practices",
+      "install_mode": "bundled",
+      "description": "Trigger when: (1) User mentions \"manim\" or \"Manim Community\" or \"ManimCE\", (2) Code contains `from manim import *`, (3) User runs `manim` CLI commands, (4) Working with Scene, MathTex, Create(), or ManimCE-specific classes. Best practices for Manim Community E"
+    },
+    {
       "name": "market-research",
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/market-research",
@@ -3390,6 +3599,41 @@
       "path": "skills/05-seo-and-marketing/marketing-campaign",
       "install_mode": "bundled",
       "description": "End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, social posts, ad copy, short-form video scripts, and content calendars. Use as the orchestration layer f"
+    },
+    {
+      "name": "marketing-council",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/marketing-council",
+      "install_mode": "bundled",
+      "description": "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they di"
+    },
+    {
+      "name": "marketing-ideas",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/marketing-ideas",
+      "install_mode": "bundled",
+      "description": "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see tha"
+    },
+    {
+      "name": "marketing-loops",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/marketing-loops",
+      "install_mode": "bundled",
+      "description": "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see mark"
+    },
+    {
+      "name": "marketing-plan",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/marketing-plan",
+      "install_mode": "bundled",
+      "description": "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing."
+    },
+    {
+      "name": "marketing-psychology",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/marketing-psychology",
+      "install_mode": "bundled",
+      "description": "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pri"
     },
     {
       "name": "master-agreement-generator",
@@ -3431,21 +3675,21 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/megacave",
       "install_mode": "bundled",
-      "description": "Caveman in Classical Chinese: \u6587\u8a00\u6587 register, far fewer characters, technical"
+      "description": "Caveman in Classical Chinese: \u6587\u8a00\u6587 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until \"stop caveman\" or \"normal mode\"."
     },
     {
       "name": "mem-search",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/mem-search",
       "install_mode": "bundled",
-      "description": "This skill should be used when the user asks to \"search memory\", \"what do you"
+      "description": "This skill should be used when the user asks to \"search memory\", \"what do you remember about X\", \"check claude-mem\", \"mem search\", \"find past observations\", \"what did we do last session\", or wants prior-session context about a project, decision, file, or task."
     },
     {
       "name": "mem-setup",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/mem-setup",
       "install_mode": "bundled",
-      "description": "This skill should be used when the user asks to \"set up claude-mem\", \"pair"
+      "description": "This skill should be used when the user asks to \"set up claude-mem\", \"pair claude-mem\", \"connect cmem\", \"add my cmem key\", \"set up cloud sync in Cowork\" or in the Claude app, or provides cmem.ai Connect values (sync token, user id, SyncHub URL) for this plugin"
     },
     {
       "name": "meme-coin-audit",
@@ -3488,6 +3732,13 @@
       "path": "skills/04-engineering-and-workflow/migration",
       "install_mode": "bundled",
       "description": "Implement reversible compatibility-safe transitions. Use for schema, data, API, protocol, configuration, or dependency migrations requiring rollback and preservation proof."
+    },
+    {
+      "name": "mkt-seo-audit",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/mkt-seo-audit",
+      "install_mode": "bundled",
+      "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start he"
     },
     {
       "name": "ml-adoption-playbook",
@@ -3665,6 +3916,13 @@
       "description": "Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, GraphQL/Swagger/REST discovery, identity fabric (Entra/Okta/ADFS/Google/SAML/M365 deep \u2014 Teams/SharePoin"
     },
     {
+      "name": "offers",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/offers",
+      "install_mode": "bundled",
+      "description": "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-s"
+    },
+    {
       "name": "oh-my-issues",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/oh-my-issues",
@@ -3677,6 +3935,13 @@
       "path": "skills/06-security-and-auditing/okta-attack",
       "install_mode": "bundled",
       "description": "Okta-as-IdP red-team attack chain \u2014 tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kit"
+    },
+    {
+      "name": "onboarding",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/onboarding",
+      "install_mode": "bundled",
+      "description": "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emai"
     },
     {
       "name": "open-design",
@@ -3767,56 +4032,56 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-ask-simple",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill before asking the user any technical question or"
+      "description": "ALWAYS invoke this skill before asking the user any technical question or offering options, and whenever they ask to be asked in plain words - \"ask simple\", \"ask me simply\", \"ask me in plain words\" - in any language. ALWAYS invoke it too when the user asks for"
     },
     {
       "name": "os-big-picture",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-big-picture",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill when the user asks where the project as a whole"
+      "description": "ALWAYS invoke this skill when the user asks where the project as a whole stands - \"where are we\", \"what's the big picture\", \"what have we built\", \"what is in this project\", \"map the project\", \"what does this thing even do\", \"what is stale\", \"what can we delete"
     },
     {
       "name": "os-check-work",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-check-work",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill when the user asks about work done outside this"
+      "description": "ALWAYS invoke this skill when the user asks about work done outside this session - \"check work\", \"check the others\", \"check other sessions\" - or to accept one: \"the session is done, check it\", \"can we merge it\" - in any language. You are the receiving party: t"
     },
     {
       "name": "os-done-or-not",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-done-or-not",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill when work wraps up or the user asks how it went -"
+      "description": "ALWAYS invoke this skill when work wraps up or the user asks how it went - \"done or not\", \"are we done\", \"what happened\", \"report\", \"what's the status of this ticket\" - in any language, and when a Stop hook asks for a session report. Produces a ten-line plain-"
     },
     {
       "name": "os-say-simple",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-say-simple",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill when the user asks for simpler or shorter about"
+      "description": "ALWAYS invoke this skill when the user asks for simpler or shorter about something said or written - \"say it simply\", \"what does this mean\", \"I don't understand your answer\", \"too long\", \"wait, what?\", \"bro\" - in any language, about any text: your own answer, "
     },
     {
       "name": "os-step-by-step",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-step-by-step",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill when you need the user to act - run a command,"
+      "description": "ALWAYS invoke this skill when you need the user to act - run a command, paste a secret, click, approve - and whenever they ask how to do something or say they do not know what to do: \"step by step\", \"walk me through it\", \"what do I do\", \"what should I do\", \"I "
     },
     {
       "name": "os-what-could-go-wrong",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-what-could-go-wrong",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill before anything hard to undo gets agreed to - a"
+      "description": "ALWAYS invoke this skill before anything hard to undo gets agreed to - a contract, a purchase, a migration, a launch, a price change, a reorganisation - and whenever the user asks \"what could go wrong\", \"what are we missing\", \"poke holes in this\", or for a pre"
     },
     {
       "name": "os-whats-next",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/os-whats-next",
       "install_mode": "bundled",
-      "description": "ALWAYS invoke this skill when the user asks what to do next, what is left,"
+      "description": "ALWAYS invoke this skill when the user asks what to do next, what is left, or what is blocked - \"what's next\", \"what now\", \"what should we work on\", \"anything I can do\" - in any language. This skill picks the next piece of work; when the user asks HOW to do a "
     },
     {
       "name": "osint-investigation",
@@ -3859,6 +4124,13 @@
       "path": "skills/04-engineering-and-workflow/pathfinder",
       "install_mode": "bundled",
       "description": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to \"find the ideal path,\" unify duplicated systems, or audit architecture before a refactor. Emits a proposed unifi"
+    },
+    {
+      "name": "paywalls",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/paywalls",
+      "install_mode": "bundled",
+      "description": "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscript"
     },
     {
       "name": "pdf",
@@ -4019,49 +4291,56 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail",
       "install_mode": "bundled",
-      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a"
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simpl"
     },
     {
       "name": "ponytail-audit",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail-audit",
       "install_mode": "bundled",
-      "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real"
+      "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this c"
     },
     {
       "name": "ponytail-debt",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail-debt",
       "install_mode": "bundled",
-      "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report,"
+      "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt."
     },
     {
       "name": "ponytail-gain",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail-gain",
       "install_mode": "bundled",
-      "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark."
+      "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\"."
     },
     {
       "name": "ponytail-help",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail-help",
       "install_mode": "bundled",
-      "description": "Quick reference for ponytail levels, skills and commands. One-shot display."
+      "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\"."
     },
     {
       "name": "ponytail-review",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail-review",
       "install_mode": "bundled",
-      "description": "Quality review of a change: is the logic right, is it safe, does it hold"
+      "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"revie"
     },
     {
       "name": "ponytail-task-to-pr",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ponytail-task-to-pr",
       "install_mode": "bundled",
-      "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is"
+      "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes an"
+    },
+    {
+      "name": "popups",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/popups",
+      "install_mode": "bundled",
+      "description": "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, s"
     },
     {
       "name": "postgres-patterns",
@@ -4099,6 +4378,13 @@
       "description": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue auth, user portfolio data, API keys, or trade planning."
     },
     {
+      "name": "pricing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/pricing",
+      "install_mode": "bundled",
+      "description": "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, s"
+    },
+    {
       "name": "prisma-patterns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/prisma-patterns",
@@ -4120,6 +4406,13 @@
       "description": "Validate the why before building through four product diagnostics \u2014 a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review scoring product-market-fit signals, a user journey audit measuring time-to-value, "
     },
     {
+      "name": "product-marketing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/product-marketing",
+      "install_mode": "bundled",
+      "description": "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it b"
+    },
+    {
       "name": "production-audit",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/production-audit",
@@ -4134,6 +4427,13 @@
       "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production schedulers with 15+ years experience. Includes TOC/drum-buffer-rope, SM"
     },
     {
+      "name": "programmatic-seo",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/programmatic-seo",
+      "install_mode": "bundled",
+      "description": "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content p"
+    },
+    {
       "name": "project-flow-ops",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/project-flow-ops",
@@ -4145,7 +4445,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/prompt-caching-strategy",
       "install_mode": "bundled",
-      "description": "Optimize LLM prompt caching hit rate to reduce API costs and improve latency."
+      "description": "Optimize LLM prompt caching hit rate to reduce API costs and improve latency. Analyzes prompt structure, identifies cacheable vs non-cacheable content, and recommends restructuring to maximize cache reuse. TRIGGER when: user says \"prompt cache\", \"cache hit rat"
     },
     {
       "name": "prompt-optimizer",
@@ -4153,6 +4453,13 @@
       "path": "skills/04-engineering-and-workflow/prompt-optimizer",
       "install_mode": "bundled",
       "description": "Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and rationale \u2014 advisory only, never executes the task. Use when the user says 'optimize prompt', 'imp"
+    },
+    {
+      "name": "prospecting",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/prospecting",
+      "install_mode": "bundled",
+      "description": "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, neve"
     },
     {
       "name": "prototype",
@@ -4167,6 +4474,13 @@
       "path": "skills/08-research-and-data/public-apis",
       "install_mode": "bundled",
       "description": "Search and integrate 1,000+ free public APIs across categories (finance, crypto, weather, news, food, books, movies, health, dev tools, geocoding, music, open data, etc.) from the local public-apis catalog (`references/catalog.md`). Use whenever building a fea"
+    },
+    {
+      "name": "public-relations",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/public-relations",
+      "install_mode": "bundled",
+      "description": "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests)"
     },
     {
       "name": "python-patterns",
@@ -4624,6 +4938,13 @@
       "description": "Client-facing red-team deliverable format \u2014 codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (not bug-bounty platform reports). Different audience, different tone, different cade"
     },
     {
+      "name": "referrals",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/referrals",
+      "install_mode": "bundled",
+      "description": "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch v"
+    },
+    {
       "name": "regex-vs-llm-structured-text",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/regex-vs-llm-structured-text",
@@ -4761,77 +5082,77 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-architect",
       "install_mode": "bundled",
-      "description": "Plans the stack, database schema and API for an app clone, from the recon"
+      "description": "Plans the stack, database schema and API for an app clone, from the recon map replica-recon wrote. Picks boring, managed tech, turns the inferred data model into real SQL with indexes and access rules, lists every route by flow, and orders the build as a thin "
     },
     {
       "name": "replica-backend",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-backend",
       "install_mode": "bundled",
-      "description": "Builds the backend of an app clone: auth, database migrations and access"
+      "description": "Builds the backend of an app clone: auth, database migrations and access rules, payments with Stripe, email, background jobs and third-party integrations through official APIs only, plus a security checklist. Use when the user says \"add login\", \"set up auth\", "
     },
     {
       "name": "replica-brand",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/replica-brand",
       "install_mode": "bundled",
-      "description": "Names and rebrands an app clone so it is the user's own: name candidates"
+      "description": "Names and rebrands an app clone so it is the user's own: name candidates with the trademark, domain, store and handle checks to run, a new palette checked for contrast, a logo brief, a voice guide, and a sweep tool that finds anything of the original left in t"
     },
     {
       "name": "replica-build",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/replica-build",
       "install_mode": "bundled",
-      "description": "Rebuilds an app screen by screen from the recon map: app shell first, then"
+      "description": "Rebuilds an app screen by screen from the recon map: app shell first, then the core flow as a vertical slice, then every screen with all its states, ticking off the feature matrix as it goes. Writes every line fresh, never the original's code, assets or copy. "
     },
     {
       "name": "replica-deploy",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-deploy",
       "install_mode": "bundled",
-      "description": "Ships an app clone live on the user's own domain: a preflight gate (tests"
+      "description": "Ships an app clone live on the user's own domain: a preflight gate (tests green, parity must-haves done, rebrand sweep clean, listing linted, legal pages up), production database and env vars, the host, DNS records for the domain and for email, Stripe live mod"
     },
     {
       "name": "replica-design",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/replica-design",
       "install_mode": "bundled",
-      "description": "Rebuilds an app's design system for a clone: colour roles, type scale,"
+      "description": "Rebuilds an app's design system for a clone: colour roles, type scale, spacing, radius, shadows and every component with its states, as design tokens plus component specs, with original assets instead of the target's logos, icons, illustrations or licensed fon"
     },
     {
       "name": "replica-diff",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-diff",
       "install_mode": "bundled",
-      "description": "Compares an app clone against the original: a feature parity score from the"
+      "description": "Compares an app clone against the original: a feature parity score from the feature matrix (weighted by must, should, could) with the missing list in build order, plus a screenshot layout diff that ignores colour so a rebrand does not count against you. Two st"
     },
     {
       "name": "replica-entrepreneur",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-entrepreneur",
       "install_mode": "bundled",
-      "description": "Researches the app being cloned and reads what its real users say in public"
+      "description": "Researches the app being cloned and reads what its real users say in public reviews (App Store, Google Play, G2, Capterra, Trustpilot, Reddit, Hacker News, its own feature-request board), then ranks what they hate, what is missing and what is unsolved, turns i"
     },
     {
       "name": "replica-launch",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/replica-launch",
       "install_mode": "bundled",
-      "description": "Writes the launch for an app clone: the landing page built on the"
+      "description": "Writes the launch for an app clone: the landing page built on the positioning angle, pricing set against the original's public pricing and its users' complaints, and the App Store and Google Play listing linted against the stores' limits and copycat rules. Use"
     },
     {
       "name": "replica-recon",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-recon",
       "install_mode": "bundled",
-      "description": "Reverse-engineers any app into a recon map: screen inventory, user flows,"
+      "description": "Reverse-engineers any app into a recon map: screen inventory, user flows, component list, inferred data model and a feature matrix, from public pages, screenshots, app store listings, help docs and the user's own account. The first step of the Replica pack. Us"
     },
     {
       "name": "replica-test",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/replica-test",
       "install_mode": "bundled",
-      "description": "Clicks through every flow of an app clone and tests it for bugs: a test plan"
+      "description": "Clicks through every flow of an app clone and tests it for bugs: a test plan generated from the recon flows with happy paths and edge cases, Playwright end-to-end tests where possible, a browser click-through where not, and bug reports in a fixed format with s"
     },
     {
       "name": "repo-scan",
@@ -4904,6 +5225,20 @@
       "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a re"
     },
     {
+      "name": "reverse-engineer-marketing",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/reverse-engineer-marketing",
+      "install_mode": "bundled",
+      "description": "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, end"
+    },
+    {
+      "name": "revops",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/revops",
+      "install_mode": "bundled",
+      "description": "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold"
+    },
+    {
       "name": "roundhouse-x402",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/roundhouse-x402",
@@ -4946,6 +5281,13 @@
       "description": "Guard against destructive operations with three modes: Careful intercepts dangerous commands (rm -rf, git push --force, DROP TABLE) for confirmation, Freeze locks writes to one directory, and Guard combines both. Advisory: the agent applies these rules itself;"
     },
     {
+      "name": "sales-enablement",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/sales-enablement",
+      "install_mode": "bundled",
+      "description": "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see "
+    },
+    {
       "name": "santa-method",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/santa-method",
@@ -4958,6 +5300,13 @@
       "path": "skills/04-engineering-and-workflow/scaffold-exercises",
       "install_mode": "bundled",
       "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section."
+    },
+    {
+      "name": "schema",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/schema",
+      "install_mode": "bundled",
+      "description": "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For "
     },
     {
       "name": "scientific-db-openalex-database",
@@ -5013,7 +5362,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/scroll-craft",
       "install_mode": "bundled",
-      "description": "Build premium scroll-driven landing pages for service, product, food, and"
+      "description": "Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Create dimensional heroes with independent visual planes, restrained motion, and separat"
     },
     {
       "name": "seam-craft",
@@ -5083,7 +5432,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-agentic",
       "install_mode": "bundled",
-      "description": "Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction,"
+      "description": "Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traffic, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and"
     },
     {
       "name": "seo-audit",
@@ -5111,7 +5460,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-cluster",
       "install_mode": "bundled",
-      "description": "Cluster keywords by SERP overlap and design hub-and-spoke content architecture"
+      "description": "Cluster keywords by SERP overlap and design hub-and-spoke content architecture with internal links. Use for planning; `/seo cluster execute` then writes the posts with claude-blog's blog-write skill when it is installed, or content briefs when it is not."
     },
     {
       "name": "seo-coach",
@@ -5125,77 +5474,77 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-competitor-pages",
       "install_mode": "bundled",
-      "description": "Generate SEO-optimized competitor comparison and alternatives pages. Covers"
+      "description": "Generate SEO-optimized competitor comparison and alternatives pages. Covers \"X vs Y\" layouts, \"alternatives to X\" pages, feature matrices, schema markup, and conversion optimization. Use when user says \"comparison page\", \"vs page\", \"alternatives page\", \"compet"
     },
     {
       "name": "seo-content",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-content",
       "install_mode": "bundled",
-      "description": "Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI"
+      "description": "Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI citation readiness, plus last-mile draft cleanup (AI-typical phrasing and invisible Unicode watermark characters). Use for content-only analysis, not full-page technical checks."
     },
     {
       "name": "seo-content-brief",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-content-brief",
       "install_mode": "bundled",
-      "description": "Generate competitive SEO content briefs with per-section word counts,"
+      "description": "Generate competitive SEO content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. Supports both new page briefs and improve-existing-page briefs. Use when user says \"content brief\", \"write a brief\", "
     },
     {
       "name": "seo-dataforseo",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-dataforseo",
       "install_mode": "bundled",
-      "description": "Live SEO data via DataForSEO MCP server: SERP analysis, keyword research"
+      "description": "Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, AI visibility (LLM mention tracking), and domain analytics. "
     },
     {
       "name": "seo-drift",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-drift",
       "install_mode": "bundled",
-      "description": "SEO drift monitoring: capture baselines of SEO-critical elements, detect changes,"
+      "description": "SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, and track regressions over time. Git for SEO: baseline, diff, and track changes to your on-page SEO. Use when user says \"SEO drift\", \"baseline\", \"track changes\", \"did anything br"
     },
     {
       "name": "seo-ecommerce",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-ecommerce",
       "install_mode": "bundled",
-      "description": "Analyze ecommerce SEO across product pages, product schema, Shopping"
+      "description": "Analyze ecommerce SEO across product pages, product schema, Shopping visibility, marketplace signals, and keyword gaps. Use only for stores, catalogs, or product listings."
     },
     {
       "name": "seo-firecrawl",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-firecrawl",
       "install_mode": "bundled",
-      "description": "Full-site crawling, scraping, and site mapping via Firecrawl MCP."
+      "description": "Full-site crawling, scraping, and site mapping via Firecrawl MCP. Use when user says \"crawl site\", \"map site\", \"full crawl\", \"find all pages\", \"broken links\", \"site structure\", \"discover pages\", \"JS rendering\", or needs site-wide analysis."
     },
     {
       "name": "seo-flow",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-flow",
       "install_mode": "bundled",
-      "description": "FLOW framework integration: evidence-led SEO using the Find \u2192 Leverage \u2192"
+      "description": "FLOW framework integration: evidence-led SEO using the Find \u2192 Leverage \u2192 Optimize \u2192 Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base (41 prompts, CC BY 4.0). Use when user says \"FLOW\", \"FLOW framework\", \"seo flow\", \"evidence-led SEO\", "
     },
     {
       "name": "seo-geo",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-geo",
       "install_mode": "bundled",
-      "description": "Audit and improve content for AI Overviews and answer engines, including"
+      "description": "Audit and improve content for AI Overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. Use when the user asks about AI Overviews, AI Mode, ChatGPT, Perplexity or Gemini citations, GEO, or AI s"
     },
     {
       "name": "seo-google",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-google",
       "install_mode": "bundled",
-      "description": "Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps),"
+      "description": "Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), PageSpeed Insights v5, CrUX field data with 25-week history, Indexing API v3, and GA4 organic traffic. Provides real Google field data for Core Web Vitals, indexation status, search "
     },
     {
       "name": "seo-hreflang",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-hreflang",
       "install_mode": "bundled",
-      "description": "Hreflang and international SEO audit, validation, and generation. Detects"
+      "description": "Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says \"hreflang\", \"i18n SEO\", \"international SEO\", \"multi-language\", \"multi"
     },
     {
       "name": "seo-image-gen",
@@ -5209,21 +5558,21 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-images",
       "install_mode": "bundled",
-      "description": "Image optimization analysis for SEO and performance. Checks alt text, file"
+      "description": "Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, CLS prevention, image SERP rankings (via DataForSEO), and image file optimization (WebP/AVIF conversion, IPTC/XMP metadata injection). U"
     },
     {
       "name": "seo-local",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-local",
       "install_mode": "bundled",
-      "description": "Audit local SEO, including Google Business Profile, NAP consistency,"
+      "description": "Audit local SEO, including Google Business Profile, NAP consistency, citations, reviews, local schema, location pages, and multi-location structure. Use when the user asks about local SEO, a local business, the map pack, or a GBP profile; use seo-maps for geo-"
     },
     {
       "name": "seo-maps",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-maps",
       "install_mode": "bundled",
-      "description": "Maps intelligence for local SEO: geo-grid rank tracking, GBP profile"
+      "description": "Maps intelligence for local SEO: geo-grid rank tracking, GBP profile auditing via API, review intelligence across Google/Tripadvisor/Trustpilot, cross-platform NAP verification, competitor radius mapping, and LocalBusiness schema generation. Three tiers: free "
     },
     {
       "name": "seo-matomo",
@@ -5237,14 +5586,14 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-page",
       "install_mode": "bundled",
-      "description": "Analyze one supplied URL across on-page, content, technical metadata, schema,"
+      "description": "Analyze one supplied URL across on-page, content, technical metadata, schema, images, and performance. Use only for a single-page review."
     },
     {
       "name": "seo-plan",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-plan",
       "install_mode": "bundled",
-      "description": "Strategic SEO planning for new or existing websites. Industry-specific"
+      "description": "Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says \"SEO plan\", \"SEO strategy\", \"SEO planning\", \"content strategy\", \"keyword strategy\", \"conten"
     },
     {
       "name": "seo-posthog",
@@ -5258,7 +5607,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-programmatic",
       "install_mode": "bundled",
-      "description": "Programmatic SEO planning and analysis for pages generated at scale from data"
+      "description": "Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automation, thin content safeguards, and index bloat prevention. Use when user says \"programmatic SEO\", \"pages at sca"
     },
     {
       "name": "seo-project-setup",
@@ -5272,7 +5621,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-publish",
       "install_mode": "bundled",
-      "description": "Last step for a blog article that already exists as a Markdown or MDX file:"
+      "description": "Last step for a blog article that already exists as a Markdown or MDX file: run this plugin's pre-publish SEO and MDX checks, place the file in the user's Git-backed site (Next.js, Astro, Hugo, Jekyll, Docusaurus) using the repo's own frontmatter schema, and p"
     },
     {
       "name": "seo-report",
@@ -5286,7 +5635,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-schema",
       "install_mode": "bundled",
-      "description": "Detect, validate, or generate Schema.org JSON-LD for a supplied page or"
+      "description": "Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested."
     },
     {
       "name": "seo-shopify",
@@ -5300,21 +5649,21 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-sitemap",
       "install_mode": "bundled",
-      "description": "Analyze existing XML sitemaps or generate new ones with industry templates."
+      "description": "Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says \"sitemap\", \"generate sitemap\", \"sitemap issues\", or \"XML sitemap\"."
     },
     {
       "name": "seo-sxo",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-sxo",
       "install_mode": "bundled",
-      "description": "Diagnose search-experience and intent mismatches using SERP page types, user"
+      "description": "Diagnose search-experience and intent mismatches using SERP page types, user stories, and persona scoring. Use when ranking problems appear intent- or layout-driven."
     },
     {
       "name": "seo-technical",
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-technical",
       "install_mode": "bundled",
-      "description": "Audit technical SEO across crawlability, indexability, security, URLs, mobile,"
+      "description": "Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, rendering, structured data, and IndexNow. Use when the user asks for a technical SEO audit or about crawling, indexing, rendering, or site speed. Exclude content st"
     },
     {
       "name": "seo-unlighthouse",
@@ -5364,6 +5713,20 @@
       "path": "skills/01-video-and-audio/short-video-distribution",
       "install_mode": "bundled",
       "description": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever p"
+    },
+    {
+      "name": "signup",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/signup",
+      "install_mode": "bundled",
+      "description": "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't creat"
+    },
+    {
+      "name": "site-architecture",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/site-architecture",
+      "install_mode": "bundled",
+      "description": "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see "
     },
     {
       "name": "skill-comply",
@@ -5441,6 +5804,20 @@
       "path": "skills/04-engineering-and-workflow/smart-explore",
       "install_mode": "bundled",
       "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently."
+    },
+    {
+      "name": "sms",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/sms",
+      "install_mode": "bundled",
+      "description": "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For"
+    },
+    {
+      "name": "social",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/social",
+      "install_mode": "bundled",
+      "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, "
     },
     {
       "name": "social-graph-ranker",
@@ -5622,7 +5999,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/taste-copywriting",
       "install_mode": "bundled",
-      "description": "Write or edit website and interface copy in ordinary language. Use for landing pages,"
+      "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design ski"
     },
     {
       "name": "taste-distillation",
@@ -5636,7 +6013,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/taste-skill",
       "install_mode": "bundled",
-      "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios"
+      "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive bro"
     },
     {
       "name": "tasteforge-video",
@@ -5744,12 +6121,11 @@
       "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report."
     },
     {
-      "name": "tinycharts",
+      "name": "tinycharts-INSTALL-ONLY",
       "category": "02-animation-and-3d",
       "path": "skills/02-animation-and-3d/tinycharts-INSTALL-ONLY",
-      "install_mode": "official-website-prompt",
-      "description": "",
-      "official_url": "https://april-zhu.com/tinycharts"
+      "install_mode": "website-prompt",
+      "description": "- **Official URL:** https://april-zhu.com/tinycharts"
     },
     {
       "name": "tinystruct-patterns",
@@ -5861,7 +6237,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ultracave",
       "install_mode": "bundled",
-      "description": "Caveman at maximum compression: fragments, one word when one word is enough,"
+      "description": "Caveman at maximum compression: fragments, one word when one word is enough, each fact once. Invoke only with /ultracave or /caveman ultra. Stays on until \"stop caveman\" or \"normal mode\"."
     },
     {
       "name": "uncloud",
@@ -5948,6 +6324,13 @@
       "description": "Bug-hunter secure coding rules and audit workflow for web applications. Use when writing, modifying, or reviewing web code that handles authentication, authorization, webhooks, database queries, APIs, user input rendered in HTML/SVG/Markdown, redirects, outbou"
     },
     {
+      "name": "video",
+      "category": "05-seo-and-marketing",
+      "path": "skills/05-seo-and-marketing/video",
+      "install_mode": "bundled",
+      "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion"
+    },
+    {
       "name": "video-editing",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/video-editing",
@@ -6016,6 +6399,13 @@
       "path": "skills/04-engineering-and-workflow/wayfinder",
       "install_mode": "bundled",
       "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear."
+    },
+    {
+      "name": "web-and-video-animation-stack",
+      "category": "02-animation-and-3d",
+      "path": "skills/02-animation-and-3d/web-and-video-animation-stack",
+      "install_mode": "bundled",
+      "description": "Complete 14-library animation toolkit covering video animation (Remotion, Manim, Motion Canvas), website/UI animation (Motion, Anime.js, Lottie, Magic UI MCP, Lume 3D), and 2D/tweening/GIF building blocks (Two.js, Konva, Tween.js, Shifty, Ola, gifenc)."
     },
     {
       "name": "web-artifacts-builder",

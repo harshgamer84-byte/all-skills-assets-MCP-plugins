@@ -79,3 +79,16 @@ Added **22 new tool/skill packs** (+464 skills to repo, **758 total skills** + *
 | **`nextlevelbuilder/ui-ux-pro-max-skill`** *(7 UI/UX skills)* | Source sweep (clean markdown/CSV design data) | **APPROVE** | Clean UI/UX design & styling skills. |
 | **`blader/humanizer`** & **`Leonxlnx/taste-skill`** *(3 skills)* | `humanizer` `0/100 LOW (SAFE)` + source sweep | **APPROVE** | Clean writing humanizer and visual/copywriting taste guidelines. |
 | **`elementalsouls/Claude-BugHunter`** *(88 security testing skills)* | Authorized bug-bounty / red-team methodology | **CAUTION** | Offensive security & vulnerability-hunting playbooks (API/cloud/APK/VPN testing). **Guardrail:** Use strictly on systems you own or explicit authorized bug-bounty scopes. |
+
+---
+
+## Batch 4 Audit Addendum (2026-12-21 — `7kBE9YUsnnU` + `Qq2DQ4hrG5g`: 56 Skills + `magicui` MCP + Manim & 12 JS Animation Libraries)
+
+| Target | Static / Source Check | Semantic Verdict | Diagnosis & Guardrail |
+|---|---|---|---|
+| **Updated `~/.mcp.json`** *(10 servers: adds `magicui` pinned to `@magicuidesign/mcp@2.1.2`)* | SkillSpector initially flagged `7/100 LOW` (`MEDIUM / MCP Rug Pull` on unpinned `@latest`) → **hardened by pinning `@2.1.2`** | **APPROVE** | Zero hardcoded credentials; pinning `@magicuidesign/mcp@2.1.2` removes unpinned `@latest` supply-chain drift. |
+| **`psabbagh/chief-of-staff-skill`** *(`chief-of-staff`)* | SkillSpector `0/100 LOW` (`0` issues) + `rg` source sweep clean | **APPROVE** | Clean personal executive-assistant / chief-of-staff markdown workflow. |
+| **`coreyhaines31/marketingskills`** *(53 skills including `marketing-psychology`, `copywriting`, `pricing`, `cro`, `mkt-seo-audit`)* | `marketing-psychology` `0/100 LOW (SAFE)` + full `rg` source sweep across all 53 skills clean (only benign JS `RegExp.prototype.exec()` in analytics form snippets) | **APPROVE** | Clean marketing, CRO, copywriting, analytics, and behavioral-psychology skill suite. |
+| **`manimce-best-practices`** + **Manim Community `v0.22.1`** | SkillSpector `0/100 LOW` (`0` issues) + official PyPI `manim` in isolated `~/venvs/manim` | **APPROVE** | Clean Manim Community animation engine and best-practices skill. |
+| **`web-and-video-animation-stack`** + **`~/animation-toolkit`** *(12 JS animation libraries)* | SkillSpector `7/100 LOW (SAFE)` (flagged `@latest` mention in `npx shadcn@latest` example) + official npm packages | **APPROVE** | Clean local reference skill and pre-installed web/video animation libraries (`@motion-canvas/core`, `@motion-canvas/2d`, `motion`, `animejs`, `lottie-web`, `lume`, `two.js`, `konva`, `@tweenjs/tween.js`, `shifty`, `ola`, `gifenc`). |
+

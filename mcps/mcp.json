@@ -49,6 +49,13 @@
       "args": [
         "mcp"
       ]
+    },
+    "magicui": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@magicuidesign/mcp@2.1.2"
+      ]
     }
   }
 }

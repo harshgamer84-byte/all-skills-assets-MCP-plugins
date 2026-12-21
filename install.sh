@@ -75,8 +75,15 @@ if [ "$MODE" = "--all" ]; then
       @glasser-ai/cli \
       @aweray/aweshell-cli \
       rea-agents \
-      ffmpeg-skill || true
+      ffmpeg-skill \
+      @magicuidesign/mcp@2.1.2 || true
     npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli || true
+    # Pre-install 12 JS/web animation libraries into ~/animation-toolkit if not already present
+    if [ ! -d "$HOME/animation-toolkit/node_modules" ]; then
+      mkdir -p "$HOME/animation-toolkit"
+      npm --prefix "$HOME/animation-toolkit" install \
+        @motion-canvas/core @motion-canvas/2d motion animejs lottie-web lume two.js konva @tweenjs/tween.js shifty ola gifenc || true
+    fi
   else
     echo "WARN: npm not found; skipping Node.js CLI installs."
   fi

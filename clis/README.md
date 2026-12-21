@@ -20,10 +20,15 @@ npm install -g \
   @glasser-ai/cli \
   @aweray/aweshell-cli \
   rea-agents \
-  ffmpeg-skill
+  ffmpeg-skill \
+  @magicuidesign/mcp@2.1.2
 
 # Higgsfield CLI requires its postinstall binary script
 npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli
+
+# Web & Video JS Animation Toolkit (12 libraries in ~/animation-toolkit)
+mkdir -p ~/animation-toolkit && npm --prefix ~/animation-toolkit install \
+  @motion-canvas/core @motion-canvas/2d motion animejs lottie-web lume two.js konva @tweenjs/tween.js shifty ola gifenc
 ```
 
 ### Python CLIs (Python 3.12+ recommended)
@@ -37,6 +42,9 @@ pip install \
   "earshot @ git+https://github.com/Leonxlnx/earshot" \
   "git+https://github.com/virgiliojr94/book-to-skill.git[pdf,epub,docx,html,rtf]" \
   "git+https://github.com/Panniantong/Agent-Reach.git"
+
+# Manim Community (math & explainer animations; requires libcairo2-dev libpango1.0-dev pkg-config on Linux)
+python3 -m venv ~/venvs/manim && ~/venvs/manim/bin/pip install manim && ln -sf ~/venvs/manim/bin/manim ~/.local/bin/manim
 
 # Optional: Local open-source voice cloning (CPU PyTorch wheel — avoids ~3 GB CUDA bloat on CPU-only machines)
 pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
@@ -80,7 +88,9 @@ gh release download -R 1jehuang/jcode -p "*linux-x86_64.tar.gz" -D /tmp/jcode_dl
 | `headroom` | `headroom-ai` | None | `headroom wrap claude` · `headroom proxy --port 8787` |
 | `skillspector` | `skillspector` | None (`--no-llm`) | `skillspector scan <path> --no-llm --format json` |
 | `omnivoice-demo` | `omnivoice` | None | `omnivoice-demo --port 8001` (local zero-shot voice cloning UI) |
-
 | `OpenMontage` | `OpenMontageInc/OpenMontage` | Optional `.env` keys | `cd ~/OpenMontage && make preflight` · `make demo` (12 video pipelines, 141 built-in skills) |
 | `VideoLingo` | `Huanshere/VideoLingo` | LLM API key in `config.yaml` | `cd ~/VideoLingo && .venv/bin/python start.py --api` (AI video translation, subtitling & dubbing) |
 | `ffmpeg-skill` | `ffmpeg-skill` | None (local FFmpeg) | `ffmpeg-skill doctor --json` · `ffmpeg-skill mcp` (41 local FFmpeg editing tools) |
+| `manim` | `ManimCommunity/manim` (`v0.22.1`) | None (Cairo/Pango + FFmpeg) | `manim -pqm scene.py SceneName` (programmatic math & technical explainer videos) |
+| `magicui` MCP | `@magicuidesign/mcp` (`v2.1.2`) | None | `npx -y @magicuidesign/mcp@2.1.2` (animated React/Tailwind component catalog MCP) |
+| `~/animation-toolkit` | 12 JS animation libraries | None | `@motion-canvas/core`, `@motion-canvas/2d`, `motion`, `animejs`, `lottie-web`, `lume`, `two.js`, `konva`, `@tweenjs/tween.js`, `shifty`, `ola`, `gifenc` |
