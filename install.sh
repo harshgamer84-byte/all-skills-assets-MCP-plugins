@@ -74,7 +74,8 @@ if [ "$MODE" = "--all" ]; then
       @agentrhq/webcmd \
       @glasser-ai/cli \
       @aweray/aweshell-cli \
-      rea-agents || true
+      rea-agents \
+      ffmpeg-skill || true
     npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli || true
   else
     echo "WARN: npm not found; skipping Node.js CLI installs."

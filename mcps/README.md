@@ -18,6 +18,7 @@ A clean, secret-free template is provided in [`mcps/mcp.json`](./mcp.json).
 | **Blender MCP** | `mcp-for-blender` (`mcp-for-blender`) | None (needs Blender desktop addon) | Lets your AI control Blender directly to create, modify, and render 3D scenes from prompts (`assets/blender-mcp/addon.py`). |
 | **Earshot MCP** | `earshot` (`earshot mcp`) | None (CPU-only) | Generates 922 procedural & modeled sound effects in code and critiques/measures audio files for videos, apps, and games. |
 | **REA MCP** | `rea-agents` (`rea-agents mcp`) | None | Reverse-engineering MCP server & CLI for analyzing web bundles, Electron/JS apps, binaries, and native UIs. |
+| **FFmpeg Skill MCP** | `ffmpeg-skill` (`ffmpeg-skill mcp`) | None (local FFmpeg) | 41 local FFmpeg video editing tools (cuts, captions, audiograms, aspect ratios, LUFS loudness verification) — no cloud or API keys. |
 | **Higgsfield MCP** | `https://mcp.higgsfield.ai/mcp` (HTTP) + `@higgsfield/cli` | Higgsfield OAuth (paid credits) | Generates AI images and video clips across 35+ models (Soul, Cinema Studio, Flux, Kling, Veo). Use `@higgsfield/cli` for Claude Code/Codex. |
 
 ---
@@ -32,7 +33,8 @@ npm install -g \
   @supabase/mcp-server-supabase \
   @inworld/cli \
   vercel \
-  rea-agents
+  rea-agents \
+  ffmpeg-skill
 npm install -g --allow-scripts=@higgsfield/cli @higgsfield/cli
 
 # Python MCP servers
@@ -60,6 +62,7 @@ claude mcp add skillspector -- skillspector mcp
 claude mcp add blender -- mcp-for-blender
 claude mcp add earshot -- earshot mcp
 claude mcp add rea -- rea-agents mcp
+claude mcp add ffmpeg-skill -- ffmpeg-skill mcp
 # Higgsfield: for Claude Desktop/Web add https://mcp.higgsfield.ai/mcp in Connectors;
 # for Claude Code, Higgsfield recommends `higgsfield auth login` + bundled `higgsfield-*` skills.
 ```

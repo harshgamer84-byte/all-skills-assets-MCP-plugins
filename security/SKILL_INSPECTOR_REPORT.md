@@ -66,3 +66,16 @@ Added **22 new tool/skill packs** (+464 skills to repo, **758 total skills** + *
 | **`watch`** *(`bradautomates/claude-video` v0.3.2)* | Source sweep (MIT, clean Python + `yt-dlp` + `ffmpeg`) | **APPROVE** | Clean local frame/caption extractor; optionally uses `GEMINI_API_KEY` or `GROQ_API_KEY`/`OPENAI_API_KEY` from `~/.config/watch/.env` when explicitly configured. |
 | **`openmontage`** *(`OpenMontageInc/OpenMontage`, AGPL-3.0)* | SkillSpector `0/100 LOW` + source sweep of `tools/` | **APPROVE** | Clean zero-key video studio (`~/OpenMontage`, Piper TTS + Remotion + HyperFrames); note `remotion-composer` npm deps have standard upstream audit advisories and optional cloud API keys go in `~/OpenMontage/.env` (never committed). |
 | **`videolingo`** *(`Huanshere/VideoLingo` v3.2.0, Apache-2.0)* | SkillSpector `0/100 LOW` + source sweep of `core/` | **APPROVE** | Clean local subtitle/translation/dubbing studio (`~/VideoLingo/.venv`, CPU PyTorch + Qwen3-ASR + Demucs + managed FFmpeg); configure LLM/TTS keys in `~/VideoLingo/config.yaml` (never committed). |
+
+---
+
+## Batch 3 Audit Addendum (2026-12-21 — `bvaJrjJJYjU` 6 New Packs: 118 Skills + `ffmpeg-skill` MCP)
+
+| Target | Static / Source Check | Semantic Verdict | Diagnosis & Guardrail |
+|---|---|---|---|
+| **Updated `~/.mcp.json`** *(9 servers: adds `ffmpeg-skill`)* | **`0/100 LOW (SAFE)`** | **APPROVE** | Zero hardcoded credentials; clean local stdio commands only. |
+| **`anthropics/skills`** *(19 official Anthropic skills: `docx`, `xlsx`, `pptx`, `pdf`, `skill-creator`, `canvas-design`, `mcp-builder`, etc.)* | Official Anthropic repo + source sweep | **APPROVE** | Clean official document, design, and skill-authoring toolkit. |
+| **`kajisho5/ffmpeg-skill`** *(CLI + MCP + skill)* | SkillSpector `25/100 MEDIUM` on `SKILL.md` + source sweep | **APPROVE** | Clean MIT local FFmpeg editor (41 tools, zero cloud/API keys); medium score comes from FFmpeg CLI command instructions. |
+| **`nextlevelbuilder/ui-ux-pro-max-skill`** *(7 UI/UX skills)* | Source sweep (clean markdown/CSV design data) | **APPROVE** | Clean UI/UX design & styling skills. |
+| **`blader/humanizer`** & **`Leonxlnx/taste-skill`** *(3 skills)* | `humanizer` `0/100 LOW (SAFE)` + source sweep | **APPROVE** | Clean writing humanizer and visual/copywriting taste guidelines. |
+| **`elementalsouls/Claude-BugHunter`** *(88 security testing skills)* | Authorized bug-bounty / red-team methodology | **CAUTION** | Offensive security & vulnerability-hunting playbooks (API/cloud/APK/VPN testing). **Guardrail:** Use strictly on systems you own or explicit authorized bug-bounty scopes. |

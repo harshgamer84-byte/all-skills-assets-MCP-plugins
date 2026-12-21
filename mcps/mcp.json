@@ -43,6 +43,12 @@
       "args": [
         "mcp"
       ]
+    },
+    "ffmpeg-skill": {
+      "command": "ffmpeg-skill",
+      "args": [
+        "mcp"
+      ]
     }
   }
 }

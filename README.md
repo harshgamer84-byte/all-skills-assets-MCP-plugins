@@ -1,6 +1,6 @@
 # All Skills, Assets, MCPs & Plugins
 
-> **Complete, cleanly categorized AI agent toolkit** — **761 skills** (759 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **8 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, etc.), security audit, and strict onboarding instructions for AI agents.
+> **Complete, cleanly categorized AI agent toolkit** — **879 skills** (877 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **9 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `ffmpeg-skill`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, etc.), security audit, and strict onboarding instructions for AI agents.
 
 ## 🤖 FOR AI AGENTS CLONING THIS REPOSITORY (READ FIRST)
 
@@ -23,14 +23,14 @@ If a user gives you this repository to install or replicate their environment:
 |---|---|
 | [`AGENTS.md`](./AGENTS.md) | Mandatory installation & itemized reporting protocol for all AI agents |
 | [`CLAUDE.md`](./CLAUDE.md) | Pointer for Claude Code / Antigravity / Cursor / Codex |
-| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 761 skills with paths, modes, and descriptions |
+| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 879 skills with paths, modes, and descriptions |
 | [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md) | Items requiring official website prompts, consent gates, OAuth logins, desktop apps, or API keys |
 | [`install.sh`](./install.sh) | One-command installer (`--skills-only` or `--all`) |
-| [`skills/`](./skills/) | 759 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
+| [`skills/`](./skills/) | 877 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
 | [`assets/`](./assets/) & [`assets/README.md`](./assets/README.md) | Lemo-Opuscar 99-style cinema library (`~/lemo-opuscar`), 283 Agency Agents personas, Blender MCP addon, AweShell demo |
-| [`mcps/`](./mcps/) & [`mcps/README.md`](./mcps/README.md) | Secret-free `~/.mcp.json` template (`context7`, `playwright`, `supabase`, `vercel`, `inworld`, `blender`, `earshot`, `rea`) + remote MCP guides (`higgsfield`) |
+| [`mcps/`](./mcps/) & [`mcps/README.md`](./mcps/README.md) | Secret-free `~/.mcp.json` template (`context7`, `playwright`, `supabase`, `vercel`, `inworld`, `blender`, `earshot`, `rea`, `ffmpeg-skill`) + remote MCP guides (`higgsfield`) |
 | [`plugins/`](./plugins/) & [`plugins/README.md`](./plugins/README.md) | Claude Code / agent plugin marketplaces & installation commands |
-| [`clis/`](./clis/) & [`clis/README.md`](./clis/README.md) | Global Node.js, Python & Rust CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `gws`, `skillspector`, `omnivoice`, `OpenMontage`, `VideoLingo`, etc.) |
+| [`clis/`](./clis/) & [`clis/README.md`](./clis/README.md) | Global Node.js, Python & Rust CLIs (`jcode`, `earshot`, `ffmpeg-skill`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `gws`, `skillspector`, `omnivoice`, `OpenMontage`, `VideoLingo`, etc.) |
 | [`security/SKILL_INSPECTOR_REPORT.md`](./security/SKILL_INSPECTOR_REPORT.md) | NVIDIA SkillSpector (`v2.14.0`) + source-aware semantic audit of all installed skills & MCPs |
 
 ---
@@ -39,22 +39,22 @@ If a user gives you this repository to install or replicate their environment:
 
 | Category | Count | Folder |
 |---|---:|---|
-| 01. Video & Audio Production | 59 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
-| 02. Animation, Motion & 3D | 11 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
-| 03. Design Systems & UI/UX | 40 | [`skills/03-design-and-ui/`](./skills/03-design-and-ui/) |
-| 04. Engineering, Coding & Agent Workflows | 420 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
-| 05. SEO, Content & Marketing | 80 | [`skills/05-seo-and-marketing/`](./skills/05-seo-and-marketing/) |
-| 06. Security & Auditing | 31 | [`skills/06-security-and-auditing/`](./skills/06-security-and-auditing/) |
+| 01. Video & Audio Production | 60 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
+| 02. Animation, Motion & 3D | 12 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
+| 03. Design Systems & UI/UX | 55 | [`skills/03-design-and-ui/`](./skills/03-design-and-ui/) |
+| 04. Engineering, Coding & Agent Workflows | 431 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
+| 05. SEO, Content & Marketing | 82 | [`skills/05-seo-and-marketing/`](./skills/05-seo-and-marketing/) |
+| 06. Security & Auditing | 119 | [`skills/06-security-and-auditing/`](./skills/06-security-and-auditing/) |
 | 07. Google Workspace (`gws`) | 95 | [`skills/07-google-workspace/`](./skills/07-google-workspace/) |
 | 08. Research, Scraping & Data | 25 | [`skills/08-research-and-data/`](./skills/08-research-and-data/) |
-| **Total** | **761** | — |
+| **Total** | **879** | — |
 
 ---
 
 ## 📖 Complete Skill Catalog
 
 <details>
-<summary><strong>01. Video & Audio Production (59 skills)</strong></summary>
+<summary><strong>01. Video & Audio Production (60 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -67,6 +67,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`cut-the-curve`](./skills/01-video-and-audio/cut-the-curve) | Bundled | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — wat... |
 | [`earshot`](./skills/01-video-and-audio/earshot) | Bundled | Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hovers, typing, success,... |
 | [`faceless-shorts`](./skills/01-video-and-audio/faceless-shorts) | Bundled | Make narrated faceless YouTube Shorts / TikToks / Reels fully in code on the user's computer, with a free local AI voice and word-synced captions, $0. Six styles - Deep Dive 3D... |
+| [`ffmpeg-skill`](./skills/01-video-and-audio/ffmpeg-skill) | Bundled | Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks. Use whenever the... |
 | [`find-footage`](./skills/01-video-and-audio/find-footage) | Bundled | Search the user''s own videos and photos by meaning, 100% local with Reelary on Mac or Windows. Finds a shot by describing it (exact start and end times), photos by what is in t... |
 | [`higgsfield-brandkit`](./skills/01-video-and-audio/higgsfield-brandkit) | Bundled | version: 0.14.0 |
 | [`higgsfield-faceless-video`](./skills/01-video-and-audio/higgsfield-faceless-video) | Bundled | version: 0.14.0 |
@@ -121,10 +122,11 @@ If a user gives you this repository to install or replicate their environment:
 </details>
 
 <details>
-<summary><strong>02. Animation, Motion & 3D (11 skills)</strong></summary>
+<summary><strong>02. Animation, Motion & 3D (12 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
+| [`algorithmic-art`](./skills/02-animation-and-3d/algorithmic-art) | Bundled | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithm... |
 | [`anatomy`](./skills/02-animation-and-3d/anatomy) | Bundled | Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plot... |
 | [`anima`](./skills/02-animation-and-3d/anima) | Bundled | Create crafted, accurate visualizations of anatomy, neurobiology, pharmacology, drugs, cells, and molecular biology. Show real biological structures and make their mechanisms vi... |
 | [`blender-motion-state-inspection`](./skills/02-animation-and-3d/blender-motion-state-inspection) | Bundled | Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough. |
@@ -140,18 +142,24 @@ If a user gives you this repository to install or replicate their environment:
 </details>
 
 <details>
-<summary><strong>03. Design Systems & UI/UX (40 skills)</strong></summary>
+<summary><strong>03. Design Systems & UI/UX (55 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
+| [`academy-guide`](./skills/03-design-and-ui/academy-guide) | Bundled | Stop and check this skill before finishing any reply to a question about how |
 | [`accessibility`](./skills/03-design-and-ui/accessibility) | Bundled | Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management,... |
 | [`accessibility-engineering`](./skills/03-design-and-ui/accessibility-engineering) | Bundled | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, t... |
 | [`api-connector-builder`](./skills/03-design-and-ui/api-connector-builder) | Bundled | Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integration without inventing a second archite... |
 | [`api-design`](./skills/03-design-and-ui/api-design) | Bundled | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing o... |
 | [`awesome-design-md`](./skills/03-design-and-ui/awesome-design-md) | Bundled | Access 134 real-world brand design systems (`DESIGN.md` files for Apple, Spotify, Airbnb, Nike, Tesla, Linear, Stripe, Vercel, Notion, Figma, etc.) from VoltAgent/awesome-design... |
+| [`banner-design`](./skills/03-design-and-ui/banner-design) | Bundled | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, cr... |
+| [`brand`](./skills/03-design-and-ui/brand) | Bundled | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style g... |
 | [`brand-discovery`](./skills/03-design-and-ui/brand-discovery) | Bundled | Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tension) using ladder... |
+| [`brand-guidelines`](./skills/03-design-and-ui/brand-guidelines) | Bundled | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidel... |
+| [`canvas-design`](./skills/03-design-and-ui/canvas-design) | Bundled | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other s... |
 | [`codebase-design`](./skills/03-design-and-ui/codebase-design) | Bundled | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make cod... |
 | [`dashboard-builder`](./skills/03-design-and-ui/dashboard-builder) | Bundled | Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a working dashboard instead of a vanity... |
+| [`design`](./skills/03-design-and-ui/design) | Bundled | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 del... |
 | [`design-is`](./skills/03-design-and-ui/design-is) | Bundled | Audit a design against Dieter Rams' ten "Good design is..." principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use... |
 | [`design-system`](./skills/03-design-and-ui/design-system) | Bundled | Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows) into design-tokens.json and CSS cus... |
 | [`dmux-workflows`](./skills/03-design-and-ui/dmux-workflows) | Bundled | Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when... |
@@ -159,6 +167,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`figma`](./skills/03-design-and-ui/figma) | Bundled | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and conn... |
 | [`founder-brand`](./skills/03-design-and-ui/founder-brand) | Bundled | Your brand designer. Names the business (with the trademark, domain and handle |
 | [`frontend-a11y`](./skills/03-design-and-ui/frontend-a11y) | Bundled | Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support. Use when building... |
+| [`frontend-design`](./skills/03-design-and-ui/frontend-design) | Bundled | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't... |
 | [`frontend-design-direction`](./skills/03-design-and-ui/frontend-design-direction) | Bundled | Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools,... |
 | [`frontend-patterns`](./skills/03-design-and-ui/frontend-patterns) | Bundled | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js components,... |
 | [`frontend-slides`](./skills/03-design-and-ui/frontend-slides) | Bundled | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or... |
@@ -170,6 +179,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`lean-build`](./skills/03-design-and-ui/lean-build) | Bundled | Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, and an explicit stop condition matter. |
 | [`liquid-glass-design`](./skills/03-design-and-ui/liquid-glass-design) | Bundled | iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit. Use when building iOS 26 Liquid Gla... |
 | [`loop-design-check`](./skills/03-design-and-ui/loop-design-check) | Bundled | Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to completion. Covers machine-decidable goal... |
+| [`mcp-builder`](./skills/03-design-and-ui/mcp-builder) | Bundled | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP serve... |
 | [`nuxt4-patterns`](./skills/03-design-and-ui/nuxt4-patterns) | Bundled | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. Use when building or reviewing a Nux... |
 | [`open-design`](./skills/03-design-and-ui/open-design) | Bundled | Local-first open-source alternative to Claude Design (`nexu-io/open-design`) with 150+ brand design systems (`design-systems/`) and 115+ design templates (`design-templates/`) f... |
 | [`orch-build-mvp`](./skills/03-design-and-ui/orch-build-mvp) | Bundled | Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generat... |
@@ -177,18 +187,25 @@ If a user gives you this repository to install or replicate their environment:
 | [`replica-build`](./skills/03-design-and-ui/replica-build) | Bundled | Rebuilds an app screen by screen from the recon map: app shell first, then |
 | [`replica-design`](./skills/03-design-and-ui/replica-design) | Bundled | Rebuilds an app's design system for a clone: colour roles, type scale, |
 | [`scroll-craft`](./skills/03-design-and-ui/scroll-craft) | Bundled | Build premium scroll-driven landing pages for service, product, food, and |
+| [`slides`](./skills/03-design-and-ui/slides) | Bundled | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
 | [`swiftui-patterns`](./skills/03-design-and-ui/swiftui-patterns) | Bundled | SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices. Use when buildi... |
+| [`taste-copywriting`](./skills/03-design-and-ui/taste-copywriting) | Bundled | Write or edit website and interface copy in ordinary language. Use for landing pages, |
+| [`taste-skill`](./skills/03-design-and-ui/taste-skill) | Bundled | Design, build or critique distinctive websites, landing pages, product pages, portfolios |
 | [`team-builder`](./skills/03-design-and-ui/team-builder) | Bundled | Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domains, has the user select up to five, di... |
 | [`ui-canvas`](./skills/03-design-and-ui/ui-canvas) | Bundled | Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, t... |
 | [`ui-demo`](./skills/03-design-and-ui/ui-demo) | Bundled | Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM vi... |
+| [`ui-styling`](./skills/03-design-and-ui/ui-styling) | Bundled | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use w... |
 | [`ui-to-vue`](./skills/03-design-and-ui/ui-to-vue) | Bundled | Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus, or Ant Design Vue. |
+| [`ui-ux-pro-max`](./skills/03-design-and-ui/ui-ux-pro-max) | Bundled | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design... |
+| [`uipro-design-system`](./skills/03-design-and-ui/uipro-design-system) | Bundled | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs,... |
 | [`unslop`](./skills/03-design-and-ui/unslop) | Bundled | Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout,... |
+| [`web-artifacts-builder`](./skills/03-design-and-ui/web-artifacts-builder) | Bundled | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifact... |
 | [`wowerpoint`](./skills/03-design-and-ui/wowerpoint) | Bundled | Turn one document into a kawaii NotebookLM slide deck. Use for "wowerpoint this", "make a deck about <file>", "turn this report into slides", or any request to render a single d... |
 
 </details>
 
 <details>
-<summary><strong>04. Engineering, Coding & Agent Workflows (420 skills)</strong></summary>
+<summary><strong>04. Engineering, Coding & Agent Workflows (431 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -250,6 +267,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`ci-cd-and-automation`](./skills/04-engineering-and-workflow/ci-cd-and-automation) | Bundled | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or es... |
 | [`cisco-ios-patterns`](./skills/04-engineering-and-workflow/cisco-ios-patterns) | Bundled | Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification. Use when reading... |
 | [`ck`](./skills/04-engineering-and-workflow/ck) | Bundled | Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list, forget, and v1-to-v2 migrate, plus a... |
+| [`claude-api`](./skills/04-engineering-and-workflow/claude-api) | Bundled | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. |
 | [`claude-automation-recommender`](./skills/04-engineering-and-workflow/claude-automation-recommender) | Bundled | Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize t... |
 | [`claude-handoff`](./skills/04-engineering-and-workflow/claude-handoff) | Bundled | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
 | [`cli-anything`](./skills/04-engineering-and-workflow/cli-anything) | Bundled | Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodol... |
@@ -300,15 +318,18 @@ If a user gives you this repository to install or replicate their environment:
 | [`devfleet`](./skills/04-engineering-and-workflow/devfleet) | Bundled | Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when... |
 | [`diagnosing-bugs`](./skills/04-engineering-and-workflow/diagnosing-bugs) | Bundled | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
 | [`diagnosing-superpowers`](./skills/04-engineering-and-workflow/diagnosing-superpowers) | Bundled | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, "it took too... |
+| [`discernment-nudge`](./skills/04-engineering-and-workflow/discernment-nudge) | Bundled | After you give a substantive answer or draft that the user may act on |
 | [`dispatching-parallel-agents`](./skills/04-engineering-and-workflow/dispatching-parallel-agents) | Bundled | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
 | [`django-celery`](./skills/04-engineering-and-workflow/django-celery) | Bundled | Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled... |
 | [`django-patterns`](./skills/04-engineering-and-workflow/django-patterns) | Bundled | Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps. Use when building or reviewing Django... |
 | [`django-tdd`](./skills/04-engineering-and-workflow/django-tdd) | Bundled | Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs. Use when writing Django or DRF tests with... |
 | [`django-verification`](./skills/04-engineering-and-workflow/django-verification) | Bundled | Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security scans, settings... |
+| [`doc-coauthoring`](./skills/04-engineering-and-workflow/doc-coauthoring) | Bundled | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar struc... |
 | [`docker-patterns`](./skills/04-engineering-and-workflow/docker-patterns) | Bundled | Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use when cr... |
 | [`docs-governance`](./skills/04-engineering-and-workflow/docs-governance) | Bundled | Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes, and evidence reference... |
 | [`documentation-and-adrs`](./skills/04-engineering-and-workflow/documentation-and-adrs) | Bundled | Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decision (ADR) or the r... |
 | [`documentation-lookup`](./skills/04-engineering-and-workflow/documentation-lookup) | Bundled | Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a frame... |
+| [`docx`](./skills/04-engineering-and-workflow/docx) | Bundled | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word... |
 | [`domain-modeling`](./skills/04-engineering-and-workflow/domain-modeling) | Bundled | Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR. |
 | [`dotnet-patterns`](./skills/04-engineering-and-workflow/dotnet-patterns) | Bundled | Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. Use when writing or revie... |
 | [`doubt-driven-development`](./skills/04-engineering-and-workflow/doubt-driven-development) | Bundled | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-test... |
@@ -470,6 +491,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`owner-goals`](./skills/04-engineering-and-workflow/owner-goals) | Bundled | Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and... |
 | [`parallel-execution-optimizer`](./skills/04-engineering-and-workflow/parallel-execution-optimizer) | Bundled | Speed up a task by turning it into a dependency graph of parallel lanes with a lane matrix, batched reads and checks, write surfaces isolated by file, worktree, branch, or servi... |
 | [`pathfinder`](./skills/04-engineering-and-workflow/pathfinder) | Bundled | Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to "find the ideal path," unify... |
+| [`pdf`](./skills/04-engineering-and-workflow/pdf) | Bundled | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, spl... |
 | [`perfect-docs`](./skills/04-engineering-and-workflow/perfect-docs) | Bundled | The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example ch... |
 | [`performance-optimization`](./skills/04-engineering-and-workflow/performance-optimization) | Bundled | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core... |
 | [`perl-patterns`](./skills/04-engineering-and-workflow/perl-patterns) | Bundled | Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use when writing or reviewing modern Perl 5.36+ code. |
@@ -486,6 +508,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`ponytail-help`](./skills/04-engineering-and-workflow/ponytail-help) | Bundled | Quick reference for ponytail levels, skills and commands. One-shot display. |
 | [`ponytail-review`](./skills/04-engineering-and-workflow/ponytail-review) | Bundled | Quality review of a change: is the logic right, is it safe, does it hold |
 | [`ponytail-task-to-pr`](./skills/04-engineering-and-workflow/ponytail-task-to-pr) | Bundled | Turns a task into a GitHub PR, then reviews and fixes it until nothing is |
+| [`pptx`](./skills/04-engineering-and-workflow/pptx) | Bundled | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, pa... |
 | [`pr`](./skills/04-engineering-and-workflow/pr) | Bundled | Use when writing a PR body. |
 | [`prediction-market-risk-review`](./skills/04-engineering-and-workflow/prediction-market-risk-review) | Bundled | Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue au... |
 | [`prisma-patterns`](./skills/04-engineering-and-workflow/prisma-patterns) | Bundled | Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records, $trans... |
@@ -544,10 +567,12 @@ If a user gives you this repository to install or replicate their environment:
 | [`setup-ts-deep-modules`](./skills/04-engineering-and-workflow/setup-ts-deep-modules) | Bundled | Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-... |
 | [`shipping-and-launch`](./skills/04-engineering-and-workflow/shipping-and-launch) | Bundled | Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, whe... |
 | [`skill-comply`](./skills/04-engineering-and-workflow/skill-comply) | Bundled | Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequenc... |
+| [`skill-creator`](./skills/04-engineering-and-workflow/skill-creator) | Bundled | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, ru... |
 | [`skill-distill`](./skills/04-engineering-and-workflow/skill-distill) | Bundled | Turn a good coding-agent session (Claude Code, Codex, omp) into a skill that lets a chosen open-weight model in a chosen harness reproduce the same task, by looping: write the s... |
 | [`skill-host-compat`](./skills/04-engineering-and-workflow/skill-host-compat) | Bundled | Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR. |
 | [`skill-scout`](./skills/04-engineering-and-workflow/skill-scout) | Bundled | Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants to create, build, fork, or find a skill for a workflow. |
 | [`skill-stocktake`](./skills/04-engineering-and-workflow/skill-stocktake) | Bundled | Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation. |
+| [`slack-gif-creator`](./skills/04-engineering-and-workflow/slack-gif-creator) | Bundled | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for... |
 | [`smart-explore`](./skills/04-engineering-and-workflow/smart-explore) | Bundled | Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a... |
 | [`software-factory`](./skills/04-engineering-and-workflow/software-factory) | Bundled | Shared language for designing a software factory: the tasks it runs and the services it plugs into. |
 | [`source-driven-development`](./skills/04-engineering-and-workflow/source-driven-development) | Bundled | Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want autho... |
@@ -576,6 +601,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`terraform-patterns`](./skills/04-engineering-and-workflow/terraform-patterns) | Bundled | Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use when writing or revi... |
 | [`test-collaboration`](./skills/04-engineering-and-workflow/test-collaboration) | Bundled | Inventory and govern a project's test assets. Connect requirements, business rules, risks, bugs, and cross-boundary contracts to stable TEST-IDs and executable evidence in the r... |
 | [`test-driven-development`](./skills/04-engineering-and-workflow/test-driven-development) | Bundled | Use when implementing any feature or bugfix, before writing implementation code |
+| [`theme-factory`](./skills/04-engineering-and-workflow/theme-factory) | Bundled | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can... |
 | [`timeline-report`](./skills/04-engineering-and-workflow/timeline-report) | Bundled | Generate a "Journey Into [Project]" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project h... |
 | [`tinystruct-patterns`](./skills/04-engineering-and-workflow/tinystruct-patterns) | Bundled | Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinystruct — including generating the bin/... |
 | [`to-questionnaire`](./skills/04-engineering-and-workflow/to-questionnaire) | Bundled | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
@@ -601,6 +627,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`vue-patterns`](./skills/04-engineering-and-workflow/vue-patterns) | Bundled | Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nuxt SSR patterns. Activates for Vue, Nu... |
 | [`wait-what`](./skills/04-engineering-and-workflow/wait-what) | Bundled | Stop. That last message did not land: re-pitch it. |
 | [`wayfinder`](./skills/04-engineering-and-workflow/wayfinder) | Bundled | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the d... |
+| [`webapp-testing`](./skills/04-engineering-and-workflow/webapp-testing) | Bundled | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots... |
 | [`weekly-digests`](./skills/04-engineering-and-workflow/weekly-digests) | Bundled | Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week... |
 | [`what-the`](./skills/04-engineering-and-workflow/what-the) | Bundled | What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when. |
 | [`windows-desktop-e2e`](./skills/04-engineering-and-workflow/windows-desktop-e2e) | Bundled | E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. Use when writing E2E tests for a Windows native desktop app... |
@@ -611,12 +638,13 @@ If a user gives you this repository to install or replicate their environment:
 | [`writing-shape`](./skills/04-engineering-and-workflow/writing-shape) | Bundled | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 | [`writing-skills`](./skills/04-engineering-and-workflow/writing-skills) | Bundled | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
 | [`x-api`](./skills/04-engineering-and-workflow/x-api) | Bundled | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Us... |
+| [`xlsx`](./skills/04-engineering-and-workflow/xlsx) | Bundled | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx,... |
 | [`yoruba-localization-testing`](./skills/04-engineering-and-workflow/yoruba-localization-testing) | Bundled | Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility. |
 
 </details>
 
 <details>
-<summary><strong>05. SEO, Content & Marketing (80 skills)</strong></summary>
+<summary><strong>05. SEO, Content & Marketing (82 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -641,6 +669,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`founder-plan`](./skills/05-seo-and-marketing/founder-plan) | Bundled | Your business planner. Compiles everything the other founder skills wrote (the |
 | [`founder-pricing`](./skills/05-seo-and-marketing/founder-pricing) | Bundled | Finds the price buyers will actually pay. Reads the consumer panel's four price |
 | [`growth-log`](./skills/05-seo-and-marketing/growth-log) | Bundled | Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style event narration,... |
+| [`humanizer`](./skills/05-seo-and-marketing/humanizer) | Bundled | Rewrite AI-sounding text so it reads like the writer without changing what it says. |
 | [`ig-audit`](./skills/05-seo-and-marketing/ig-audit) | Bundled | Post-mortem on what the user has already posted - which reels actually |
 | [`ig-caption`](./skills/05-seo-and-marketing/ig-caption) | Bundled | Write the Instagram caption - the line that survives the "... more" cut, the |
 | [`ig-carousel`](./skills/05-seo-and-marketing/ig-carousel) | Bundled | Build an Instagram carousel - the cover that earns the swipe, slide-by-slide |
@@ -654,6 +683,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`ig-repurpose`](./skills/05-seo-and-marketing/ig-repurpose) | Bundled | Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog |
 | [`ig-story`](./skills/05-seo-and-marketing/ig-story) | Bundled | Write the day's Instagram Stories - the frame-by-frame sequence, which |
 | [`ig-viral`](./skills/05-seo-and-marketing/ig-viral) | Bundled | Go and find the reels that are actually working right now in the user's |
+| [`internal-comms`](./skills/05-seo-and-marketing/internal-comms) | Bundled | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write so... |
 | [`keyword-clustering`](./skills/05-seo-and-marketing/keyword-clustering) | Bundled | Cluster keywords by intent and map them to existing or proposed pages. |
 | [`keyword-research`](./skills/05-seo-and-marketing/keyword-research) | Bundled | Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms. |
 | [`link-prospecting`](./skills/05-seo-and-marketing/link-prospecting) | Bundled | Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals. |
@@ -704,40 +734,128 @@ If a user gives you this repository to install or replicate their environment:
 </details>
 
 <details>
-<summary><strong>06. Security & Auditing (31 skills)</strong></summary>
+<summary><strong>06. Security & Auditing (119 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
 | [`agent-architecture-audit`](./skills/06-security-and-auditing/agent-architecture-audit) | Bundled | Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipline failures, hidden repair loops, an... |
 | [`agent-security-hardening`](./skills/06-security-and-auditing/agent-security-hardening) | Bundled | Security hardening guidance for AI agent frameworks that process untrusted content, invoke tools, write workspace files, manage runtime identifiers, or handle credentials. Use w... |
+| [`apk-redteam-pipeline`](./skills/06-security-and-auditing/apk-redteam-pipeline) | Bundled | End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert e... |
 | [`attack-surface-analysis`](./skills/06-security-and-auditing/attack-surface-analysis) | Bundled | Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports and patc... |
 | [`automation-audit-ops`](./skills/06-security-and-auditing/automation-audit-ops) | Bundled | Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken,... |
+| [`bb-local-toolkit`](./skills/06-security-and-auditing/bb-local-toolkit) | Bundled | Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, trufflehog). Covers recon, pre-hunt re... |
+| [`bb-methodology`](./skills/06-security-and-auditing/bb-methodology) | Bundled | Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear... |
+| [`bug-bounty`](./skills/06-security-and-auditing/bug-bounty) | Bundled | Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset discovery, fingerp... |
+| [`bugcrowd-reporting`](./skills/06-security-and-auditing/bugcrowd-reporting) | Bundled | Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT default... |
+| [`bughunter-grill-me`](./skills/06-security-and-auditing/bughunter-grill-me) | Bundled | Engagement-intake interrogation — grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal... |
 | [`ci-review`](./skills/06-security-and-auditing/ci-review) | Bundled | The scan that the plugin's GitHub Action runs. |
 | [`claude-security`](./skills/06-security-and-auditing/claude-security) | Bundled | Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), triage existing findings... |
 | [`click-path-audit`](./skills/06-security-and-auditing/click-path-audit) | Bundled | Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel each other out, produce wrong final st... |
+| [`cloud-iam-deep`](./skills/06-security-and-auditing/cloud-iam-deep) | Bundled | Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam... |
 | [`cloudflare-security-audit`](./skills/06-security-and-auditing/cloudflare-security-audit) | Bundled | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research,... |
 | [`craft-anything`](./skills/06-security-and-auditing/craft-anything) | Bundled | Pure-Rust reverse-engineering workbench, CLI, and MCP server (storytold/craft-anything) with 320 tools for studying apps, websites, binaries, Electron/JS bundles, and rebuilding... |
 | [`defi-amm-security`](./skills/06-security-and-auditing/defi-amm-security) | Bundled | Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donation or inflation attacks, oracle manipulation, slippage, ad... |
 | [`django-security`](./skills/06-security-and-auditing/django-security) | Bundled | Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations. Use when reviewin... |
 | [`ecc-tools-cost-audit`](./skills/06-security-and-auditing/ecc-tools-cost-audit) | Bundled | Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model leakage, duplicate jobs, or GitHub App cost spi... |
+| [`enterprise-vpn-attack`](./skills/06-security-and-auditing/enterprise-vpn-attack) | Bundled | External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti... |
+| [`evidence-hygiene`](./skills/06-security-and-auditing/evidence-hygiene) | Bundled | Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools work... |
+| [`exploit-completion`](./skills/06-security-and-auditing/exploit-completion) | Bundled | Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload but never confirmed... |
+| [`exploit-research`](./skills/06-security-and-auditing/exploit-research) | Bundled | Turn vulnerability-scanner and CVE output into a scoped, working proof — the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have N... |
 | [`hosted`](./skills/06-security-and-auditing/hosted) | Bundled | Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (also to fix it), check on a project, or say how to add this rep... |
+| [`hunt-api-misconfig`](./skills/06-security-and-auditing/hunt-api-misconfig) | Bundled | Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/accou... |
+| [`hunt-aspnet`](./skills/06-security-and-auditing/hunt-aspnet) | Bundled | Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.a... |
+| [`hunt-ato`](./skills/06-security-and-auditing/hunt-ato) | Bundled | Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer... |
+| [`hunt-auth-bypass`](./skills/06-security-and-auditing/hunt-auth-bypass) | Bundled | Hunting skill for auth bypass vulnerabilities. Built from 12 public disclosures (5 cited report URLs) across SAML XSW / parser-differential (GitHub Enterprise CVE-2025-25291/252... |
+| [`hunt-brute-force`](./skills/06-security-and-auditing/hunt-brute-force) | Bundled | Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via error-s... |
+| [`hunt-business-logic`](./skills/06-security-and-auditing/hunt-business-logic) | Bundled | Hunting skill for business logic vulnerabilities. Built from 25 cited public bug bounty reports. Covers coupon-race-stacking (Instacart, Stripe, Reverb), negative-quantity-in-ca... |
+| [`hunt-cache-poison`](./skills/06-security-and-auditing/hunt-cache-poison) | Bundled | Hunting skill for cache poison vulnerabilities. Built from 8 cited public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS cache, reflected→... |
+| [`hunt-captcha-bypass`](./skills/06-security-and-auditing/hunt-captcha-bypass) | Bundled | Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge... |
+| [`hunt-cicd`](./skills/06-security-and-auditing/hunt-cicd) | Bundled | Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abu... |
+| [`hunt-clickjacking`](./skills/06-security-and-auditing/hunt-clickjacking) | Bundled | Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cann... |
+| [`hunt-cloud-misconfig`](./skills/06-security-and-auditing/hunt-cloud-misconfig) | Bundled | Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), permissive bucket policies (PutObjectAcl public-write), exposed CloudFront origin... |
+| [`hunt-cors`](./skills/06-security-and-auditing/hunt-cors) | Bundled | Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gat... |
+| [`hunt-crypto`](./skills/06-security-and-auditing/hunt-crypto) | Bundled | Hunt non-JWT application cryptography flaws that pay — ECB cut-and-paste block forgery, CBC padding-oracle token decrypt/forge, length-extension against homemade H(secret‖msg) M... |
+| [`hunt-csrf`](./skills/06-security-and-auditing/hunt-csrf) | Bundled | Hunting skill for csrf vulnerabilities. Built from 18 cited public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424),... |
+| [`hunt-deserialization`](./skills/06-security-and-auditing/hunt-deserialization) | Bundled | Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell. RCE vi... |
+| [`hunt-dispatch`](./skills/06-security-and-auditing/hunt-dispatch) | Bundled | Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack skills, and loads the Red Team or WAPT skill set. Use when /hunt has just recei... |
+| [`hunt-dom`](./skills/06-security-and-auditing/hunt-dom) | Bundled | Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept re... |
+| [`hunt-exceptional-conditions`](./skills/06-security-and-auditing/hunt-exceptional-conditions) | Bundled | Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak inte... |
+| [`hunt-file-upload`](./skills/06-security-and-auditing/hunt-file-upload) | Bundled | Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if... |
+| [`hunt-fintech-graphql`](./skills/06-security-and-auditing/hunt-fintech-graphql) | Bundled | Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR, decimal-precisi... |
+| [`hunt-forgot-password`](./skills/06-security-and-auditing/hunt-forgot-password) | Bundled | Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token... |
+| [`hunt-graphql`](./skills/06-security-and-auditing/hunt-graphql) | Bundled | Hunting skill for graphql vulnerabilities. Built from 26 cited public bug bounty reports across IDOR via node() / GID, mutation IDOR including AI/LLM features, cross-tenant IDOR... |
+| [`hunt-grpc`](./skills/06-security-and-auditing/hunt-grpc) | Bundled | Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HT... |
+| [`hunt-host-header`](./skills/06-security-and-auditing/hunt-host-header) | Bundled | Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud metadata/inte... |
+| [`hunt-html-injection`](./skills/06-security-and-auditing/hunt-html-injection) | Bundled | Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily J... |
+| [`hunt-http-smuggling`](./skills/06-security-and-auditing/hunt-http-smuggling) | Bundled | Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end server disagree on where one request ends and the next begins (Content-Length vs Tr... |
+| [`hunt-idor`](./skills/06-security-and-auditing/hunt-idor) | Bundled | Hunting skill for idor vulnerabilities. Built from 39 cited public bug bounty reports. Use when hunting idor on any target. |
+| [`hunt-jwt-crypto`](./skills/06-security-and-auditing/hunt-jwt-crypto) | Bundled | Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing... |
+| [`hunt-k8s`](./skills/06-security-and-auditing/hunt-k8s) | Bundled | Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC... |
+| [`hunt-laravel`](./skills/06-security-and-auditing/hunt-laravel) | Bundled | Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignitio... |
+| [`hunt-ldap`](./skills/06-security-and-auditing/hunt-ldap) | Bundled | Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP sp... |
+| [`hunt-lfi`](./skills/06-security-and-auditing/hunt-lfi) | Bundled | Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed), php:// / data:... |
+| [`hunt-llm-ai`](./skills/06-security-and-auditing/hunt-llm-ai) | Bundled | Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10).... |
+| [`hunt-mfa-bypass`](./skills/06-security-and-auditing/hunt-mfa-bypass) | Bundled | Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via dire... |
+| [`hunt-misc`](./skills/06-security-and-auditing/hunt-misc) | Bundled | Hunting skill for misc vulnerabilities. Built from public bug bounty reports. Use when hunting misc on any target. |
+| [`hunt-nextjs`](./skills/06-security-and-auditing/hunt-nextjs) | Bundled | Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF... |
+| [`hunt-nodejs`](./skills/06-security-and-auditing/hunt-nodejs) | Bundled | Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engi... |
+| [`hunt-nosqli`](./skills/06-security-and-auditing/hunt-nosqli) | Bundled | Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/M... |
+| [`hunt-ntlm-info`](./skills/06-security-and-auditing/hunt-ntlm-info) | Bundled | Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal DNS forest, comp... |
+| [`hunt-oauth`](./skills/06-security-and-auditing/hunt-oauth) | Bundled | Hunting skill for oauth vulnerabilities. Built from 22 cited public bug bounty reports. Use when hunting oauth on any target. |
+| [`hunt-open-redirect`](./skills/06-security-and-auditing/hunt-open-redirect) | Bundled | Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header i... |
+| [`hunt-race-condition`](./skills/06-security-and-auditing/hunt-race-condition) | Bundled | Hunting skill for race condition vulnerabilities. Built from 10 cited public bug bounty reports including modern HTTP/2 single-packet attack cases (James Kettle DEF CON 2023 "Sm... |
+| [`hunt-rag-vector`](./skills/06-security-and-auditing/hunt-rag-vector) | Bundled | Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and use... |
+| [`hunt-rce`](./skills/06-security-and-auditing/hunt-rce) | Bundled | Hunting skill for rce vulnerabilities. Built from 87 cited public bug bounty reports. Use when hunting rce on any target. |
+| [`hunt-saml`](./skills/06-security-and-auditing/hunt-saml) | Bundled | Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin... |
+| [`hunt-session`](./skills/06-security-and-auditing/hunt-session) | Bundled | Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-e... |
+| [`hunt-shadow-api`](./skills/06-security-and-auditing/hunt-shadow-api) | Bundled | Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdoma... |
+| [`hunt-sharepoint`](./skills/06-security-and-auditing/hunt-sharepoint) | Bundled | Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass (Authenticati... |
+| [`hunt-source-leak`](./skills/06-security-and-auditing/hunt-source-leak) | Bundled | Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure,... |
+| [`hunt-spa-api`](./skills/06-security-and-auditing/hunt-spa-api) | Bundled | Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web pl... |
+| [`hunt-springboot`](./skills/06-security-and-auditing/hunt-springboot) | Bundled | Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE, J... |
+| [`hunt-sqli`](./skills/06-security-and-auditing/hunt-sqli) | Bundled | Hunting skill for sqli vulnerabilities. Built from 29 cited public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM C... |
+| [`hunt-ssrf`](./skills/06-security-and-auditing/hunt-ssrf) | Bundled | Hunting skill for ssrf vulnerabilities. Built from 34 cited public bug bounty reports including AWS metadata SSRF (HackerOne $25k Analytics PDF, Shopify Exchange $25k, Capital O... |
+| [`hunt-ssti`](./skills/06-security-and-auditing/hunt-ssti) | Bundled | Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker (Java), ERB (Rails), Spring, Velocity, Mako, Thymeleaf, Smarty. Detection pro... |
+| [`hunt-subdomain`](./skills/06-security-and-auditing/hunt-subdomain) | Bundled | Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Microsoft Azure DevOps `cloudapp.azure.com` regional-pool re-issue (1-click OAuth A... |
+| [`hunt-tls-network`](./skills/06-security-and-auditing/hunt-tls-network) | Bundled | Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC (email spoofing),... |
+| [`hunt-websocket`](./skills/06-security-and-auditing/hunt-websocket) | Bundled | Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering, so... |
+| [`hunt-xss`](./skills/06-security-and-auditing/hunt-xss) | Bundled | Hunting skill for xss vulnerabilities. Built from 29 cited public bug bounty reports. Use when hunting xss on any target. For markup injection that reflects raw HTML but does NO... |
+| [`hunt-xxe`](./skills/06-security-and-auditing/hunt-xxe) | Bundled | Hunting skill for xxe vulnerabilities. Built from 21 cited public bug bounty reports including SVG-upload XXE, Office-doc (PPTX/DOCX) XXE, SOAP XXE, SAML AssertionConsumer XXE,... |
 | [`install-cli`](./skills/06-security-and-auditing/install-cli) | Bundled | Write the claude-security command to ~/.local/bin, to run a scan by name from your shell. |
+| [`ios-redteam-pipeline`](./skills/06-security-and-auditing/ios-redteam-pipeline) | Bundled | End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Info.plist + entitle... |
 | [`laravel-security`](./skills/06-security-and-auditing/laravel-security) | Bundled | Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing La... |
 | [`llm-trading-agent-security`](./skills/06-security-and-auditing/llm-trading-agent-security) | Bundled | Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend limits, pre-send simulation, circuit breakers, MEV protectio... |
+| [`m365-entra-attack`](./skills/06-security-and-auditing/m365-entra-attack) | Bundled | Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional A... |
+| [`meme-coin-audit`](./skills/06-security-and-auditing/meme-coin-audit) | Bundled | Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis (freeze authority, mint authority, m... |
+| [`mid-engagement-ir-detection`](./skills/06-security-and-auditing/mid-engagement-ir-detection) | Bundled | Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and converting those observations into deli... |
+| [`offensive-osint`](./skills/06-security-and-auditing/offensive-osint) | Bundled | Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, GraphQL/Swagger/REST... |
+| [`okta-attack`](./skills/06-security-and-auditing/okta-attack) | Bundled | Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypa... |
+| [`osint-methodology`](./skills/06-security-and-auditing/osint-methodology) | Bundled | Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments. Use for seed discovery, asset expansion and enrichment, exposure analysis, and... |
 | [`perl-security`](./skills/06-security-and-auditing/perl-security) | Bundled | Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi/CSRF), and perlcritic security polic... |
 | [`production-audit`](./skills/06-security-and-auditing/production-audit) | Bundled | Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and "what breaks in prod?" questions without sending repo data to an external... |
 | [`quarkus-security`](./skills/06-security-and-auditing/quarkus-security) | Bundled | Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks, Bean Validation and custom validators, parameterized Panac... |
 | [`rails-security`](./skills/06-security-and-auditing/rails-security) | Bundled | Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong parameters, SQL injection, XSS and output es... |
+| [`recon-scope-triage`](./skills/06-security-and-auditing/recon-scope-triage) | Bundled | Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the brand name, so fo... |
+| [`redteam-mindset`](./skills/06-security-and-auditing/redteam-mindset) | Bundled | Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT. Built from authorized red-team work where conservative defaults cause... |
+| [`redteam-report-template`](./skills/06-security-and-auditing/redteam-report-template) | Bundled | Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (n... |
+| [`regression-hunting`](./skills/06-security-and-auditing/regression-hunting) | Bundled | Use when re-testing a target you've hunted before, on a retainer/continuous-scope program, or any time the question is "what changed since last time?" rather than "what's here?"... |
+| [`report-writing`](./skills/06-security-and-auditing/report-writing) | Bundled | Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement f... |
 | [`reverse-engineer-anything`](./skills/06-security-and-auditing/reverse-engineer-anything) | Bundled | Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications... |
 | [`security-and-hardening`](./skills/06-security-and-auditing/security-and-hardening) | Bundled | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, o... |
+| [`security-arsenal`](./skills/06-security-and-auditing/security-arsenal) | Bundled | Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table. Use when you need specific payloads for XSS/SS... |
 | [`security-bounty-hunter`](./skills/06-security-and-auditing/security-bounty-hunter) | Bundled | Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities that qualify for real reports instead of noisy local-only find... |
 | [`security-review`](./skills/06-security-and-auditing/security-review) | Bundled | Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API endpoints, or implementing payment and sensitive features. |
 | [`security-scan`](./skills/06-security-and-auditing/security-scan) | Bundled | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield. Checks CLAUDE.md, settings.json,... |
 | [`skill-inspector`](./skills/06-security-and-auditing/skill-inspector) | Bundled | Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustwo... |
 | [`springboot-security`](./skills/06-security-and-auditing/springboot-security) | Bundled | Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services. Use when reviewing Sprin... |
+| [`supply-chain-attack-recon`](./skills/06-security-and-auditing/supply-chain-attack-recon) | Bundled | External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection openings, contai... |
 | [`threat-model`](./skills/06-security-and-auditing/threat-model) | Bundled | Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system is deployed. |
+| [`triage-validation`](./skills/06-security-and-auditing/triage-validation) | Bundled | Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionally valid with chain table, CVSS 3.1 qu... |
 | [`vibesec`](./skills/06-security-and-auditing/vibesec) | Bundled | Bug-hunter secure coding rules and audit workflow for web applications. Use when writing, modifying, or reviewing web code that handles authentication, authorization, webhooks,... |
+| [`vmware-vcenter-attack`](./skills/06-security-and-auditing/vmware-vcenter-attack) | Bundled | VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021-21985 vSAN plugi... |
 | [`web-perimeter-owasp-2025-audit`](./skills/06-security-and-auditing/web-perimeter-owasp-2025-audit) | Bundled | Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host), supply chain manif... |
+| [`web2-recon`](./skills/06-security-and-auditing/web2-recon) | Bundled | Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing (f... |
+| [`web3-audit`](./skills/06-security-and-auditing/web3-audit) | Bundled | Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, p... |
 | [`workspace-surface-audit`](./skills/06-security-and-auditing/workspace-surface-audit) | Bundled | Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-value ECC-native skills, hooks, agents, and operator workflo... |
 
 </details>
