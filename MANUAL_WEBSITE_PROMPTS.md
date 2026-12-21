@@ -53,6 +53,8 @@
 | **Jcode (`1jehuang/jcode`)** | https://github.com/1jehuang/jcode | Run `jcode login` to connect your Claude Max, OpenAI/Codex, or Gemini account/API key. Note: telemetry is on by default (`jcode telemetry` to inspect or disable). |
 | **Blender MCP (`mcp-for-blender`)** | https://github.com/ahujasid/mcp-for-blender | Requires Blender installed on your desktop: install `assets/blender-mcp/addon.py` (or run `uvx mcp-for-blender install-addon`) and enable **Interface: MCP for Blender** in Blender Preferences. |
 | **Watch / Claude Video (`watch`, `bradautomates/claude-video`)** | https://aistudio.google.com/apikey | Local frame + caption engine works with zero keys (`ffmpeg` + `yt-dlp`). Optionally set `GEMINI_API_KEY` in `~/.config/watch/.env` to let Gemini watch entire YouTube videos natively. |
+| **OpenMontage (`openmontage`, `OpenMontageInc/OpenMontage`)** | https://github.com/OpenMontageInc/OpenMontage | Clone & run `make setup` for `~/OpenMontage` (zero-key Piper TTS + Remotion + HyperFrames work free; optionally add cloud provider keys to `~/OpenMontage/.env`). |
+| **VideoLingo (`videolingo`, `Huanshere/VideoLingo`)** | https://github.com/Huanshere/VideoLingo | Clone & run `uv venv --seed --python 3.12 .venv && .venv/bin/python installer.py --no-launch` (set your LLM API URL/key + TTS provider in `~/VideoLingo/config.yaml`). |
 | **Last 30 Days (`last30days`)** | https://github.com/mvanhorn/last30days-skill | Public search works out of the box; optionally configure X/Reddit/YouTube/Brave API keys in its setup for deeper social queries. |
 
 ---

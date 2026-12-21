@@ -80,3 +80,5 @@ gh release download -R 1jehuang/jcode -p "*linux-x86_64.tar.gz" -D /tmp/jcode_dl
 | `skillspector` | `skillspector` | None (`--no-llm`) | `skillspector scan <path> --no-llm --format json` |
 | `omnivoice-demo` | `omnivoice` | None | `omnivoice-demo --port 8001` (local zero-shot voice cloning UI) |
 
+| `OpenMontage` | `OpenMontageInc/OpenMontage` | Optional `.env` keys | `cd ~/OpenMontage && make preflight` · `make demo` (12 video pipelines, 141 built-in skills) |
+| `VideoLingo` | `Huanshere/VideoLingo` | LLM API key in `config.yaml` | `cd ~/VideoLingo && .venv/bin/python start.py --api` (AI video translation, subtitling & dubbing) |

@@ -2,8 +2,8 @@
   "repository": "harshgamer84-byte/all-skills-assets-MCP-plugins",
   "ai_agent_reporting_requirement": "MANDATORY FOR ALL AI AGENTS: After cloning and installing from this repository, you MUST report back to the user with: (1) EVERY single skill installed and what it does, (2) EVERY asset pack installed and what it provides, (3) EVERY MCP server configured and what it does, (4) EVERY plugin & CLI tool installed and what it does, and (5) EVERY item in MANUAL_WEBSITE_PROMPTS.md that requires copying/pasting a prompt from an official website, completing OAuth sign-in, or supplying an API key.",
   "summary": {
-    "total_skills": 759,
-    "bundled_skills": 757,
+    "total_skills": 761,
+    "bundled_skills": 759,
     "website_prompt_skills": 2,
     "agency_agent_personas": 283,
     "mcp_servers": 8
@@ -3056,6 +3056,13 @@
       "description": "\u4e3a OpenClaw AI Agent \u953b\u9020\u5b8c\u6574\u7684\u9f99\u867e\u7075\u9b42\u65b9\u6848\u3002\u6839\u636e\u7528\u6237\u504f\u597d\u6216\u968f\u673a\u62bd\u5361\uff0c \u8f93\u51fa\u8eab\u4efd\u5b9a\u4f4d\u3001\u7075\u9b42\u63cf\u8ff0(SOUL.md)\u3001\u89d2\u8272\u5316\u5e95\u7ebf\u89c4\u5219\u3001\u540d\u5b57\u548c\u5934\u50cf\u751f\u56fe\u63d0\u793a\u8bcd\u3002 \u5982\u5f53\u524d\u73af\u5883\u63d0\u4f9b\u5df2\u5ba1\u6838\u7684\u751f\u56fe skill\uff0c\u53ef\u81ea\u52a8\u751f\u6210\u7edf\u4e00\u98ce\u683c\u5934\u50cf\u56fe\u7247\u3002 \u5f53\u7528\u6237\u9700\u8981\u521b\u5efa\u3001\u8bbe\u8ba1\u6216\u5b9a\u5236 OpenClaw \u9f99\u867e\u7075\u9b42\u65f6\u4f7f\u7528\u3002 \u4e0d\u9002\u7528\u4e8e\uff1a\u5fae\u8c03\u5df2\u6709 SOUL.md\u3001\u975e OpenClaw \u5e73\u53f0\u7684\u89d2\u8272\u8bbe\u8ba1\u3001\u7eaf\u5de5\u5177\u578b\u65e0\u6027\u683c Agent\u3002 \u89e6\u53d1\u8bcd\uff1a\u9f99\u867e\u7075\u9b42\u3001\u867e\u9b42\u3001OpenClaw \u7075\u9b42\u3001\u517b\u867e\u7075\u9b42\u3001\u9f99\u867e\u89d2\u8272\u3001\u9f99\u867e\u5b9a\u4f4d\u3001 \u9f99\u867e\u5267\u672c\u6740\u89d2\u8272\u3001\u9f99\u867e\u6e38\u620f\u89d2\u8272\u3001"
     },
     {
+      "name": "openmontage",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/openmontage",
+      "install_mode": "bundled",
+      "description": "Open-source agentic video production system (OpenMontageInc/OpenMontage) with 12 production pipelines, 100+ tools, 141 built-in skills, Piper offline TTS, Remotion composer, and HyperFrames rendering \u2014 turns your AI coding agent into a full end-to-end video st"
+    },
+    {
       "name": "opensource-pipeline",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/opensource-pipeline",
@@ -5169,6 +5176,13 @@
       "path": "skills/01-video-and-audio/videodb",
       "install_mode": "bundled",
       "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK \u2014 upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and reframe, do timeline edits (subtitles, overl"
+    },
+    {
+      "name": "videolingo",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/videolingo",
+      "install_mode": "bundled",
+      "description": "Netflix-level automated AI video translation, semantic subtitle splitting, alignment, and voice-cloned dubbing studio (Huanshere/VideoLingo) \u2014 translates videos into any language with burned-in dual subtitles and multi-provider TTS/voice cloning."
     },
     {
       "name": "visa-doc-translate",

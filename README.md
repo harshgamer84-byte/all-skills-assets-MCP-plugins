@@ -1,6 +1,6 @@
 # All Skills, Assets, MCPs & Plugins
 
-> **Complete, cleanly categorized AI agent toolkit** — **759 skills** (757 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **8 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, etc.), security audit, and strict onboarding instructions for AI agents.
+> **Complete, cleanly categorized AI agent toolkit** — **761 skills** (759 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **8 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, etc.), security audit, and strict onboarding instructions for AI agents.
 
 ## 🤖 FOR AI AGENTS CLONING THIS REPOSITORY (READ FIRST)
 
@@ -13,7 +13,7 @@ If a user gives you this repository to install or replicate their environment:
    bash ./install.sh --all           # Also installs all global npm & Python CLIs/MCPs
    ```
 3. **Read [`MANIFEST.json`](./MANIFEST.json)** and **MANDATORILY report back to the user with an itemized list of EVERY SINGLE skill, asset pack, MCP server, plugin, and CLI you installed and what each one does.**
-4. **Read [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md)** and **explicitly tell the user every item that cannot be fully bundled and requires copying/pasting a prompt from its official website, approving consent, signing into OAuth, or setting an API key** (e.g., LifeOS, Tinycharts, Inworld AI, Higgsfield, Jcode, Blender MCP desktop addon, Supabase, Vercel, Google Workspace, Glasser).
+4. **Read [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md)** and **explicitly tell the user every item that cannot be fully bundled and requires copying/pasting a prompt from its official website, approving consent, signing into OAuth, or setting an API key** (e.g., LifeOS, Tinycharts, Inworld AI, Higgsfield, Jcode, OpenMontage, VideoLingo, Blender MCP desktop addon, Supabase, Vercel, Google Workspace, Glasser).
 
 ---
 
@@ -23,14 +23,14 @@ If a user gives you this repository to install or replicate their environment:
 |---|---|
 | [`AGENTS.md`](./AGENTS.md) | Mandatory installation & itemized reporting protocol for all AI agents |
 | [`CLAUDE.md`](./CLAUDE.md) | Pointer for Claude Code / Antigravity / Cursor / Codex |
-| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 759 skills with paths, modes, and descriptions |
+| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 761 skills with paths, modes, and descriptions |
 | [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md) | Items requiring official website prompts, consent gates, OAuth logins, desktop apps, or API keys |
 | [`install.sh`](./install.sh) | One-command installer (`--skills-only` or `--all`) |
-| [`skills/`](./skills/) | 757 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
+| [`skills/`](./skills/) | 759 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
 | [`assets/`](./assets/) & [`assets/README.md`](./assets/README.md) | Lemo-Opuscar 99-style cinema library (`~/lemo-opuscar`), 283 Agency Agents personas, Blender MCP addon, AweShell demo |
 | [`mcps/`](./mcps/) & [`mcps/README.md`](./mcps/README.md) | Secret-free `~/.mcp.json` template (`context7`, `playwright`, `supabase`, `vercel`, `inworld`, `blender`, `earshot`, `rea`) + remote MCP guides (`higgsfield`) |
 | [`plugins/`](./plugins/) & [`plugins/README.md`](./plugins/README.md) | Claude Code / agent plugin marketplaces & installation commands |
-| [`clis/`](./clis/) & [`clis/README.md`](./clis/README.md) | Global Node.js, Python & Rust CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `gws`, `skillspector`, `omnivoice`, etc.) |
+| [`clis/`](./clis/) & [`clis/README.md`](./clis/README.md) | Global Node.js, Python & Rust CLIs (`jcode`, `earshot`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `gws`, `skillspector`, `omnivoice`, `OpenMontage`, `VideoLingo`, etc.) |
 | [`security/SKILL_INSPECTOR_REPORT.md`](./security/SKILL_INSPECTOR_REPORT.md) | NVIDIA SkillSpector (`v2.14.0`) + source-aware semantic audit of all installed skills & MCPs |
 
 ---
@@ -39,7 +39,7 @@ If a user gives you this repository to install or replicate their environment:
 
 | Category | Count | Folder |
 |---|---:|---|
-| 01. Video & Audio Production | 57 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
+| 01. Video & Audio Production | 59 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
 | 02. Animation, Motion & 3D | 11 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
 | 03. Design Systems & UI/UX | 40 | [`skills/03-design-and-ui/`](./skills/03-design-and-ui/) |
 | 04. Engineering, Coding & Agent Workflows | 420 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
@@ -47,14 +47,14 @@ If a user gives you this repository to install or replicate their environment:
 | 06. Security & Auditing | 31 | [`skills/06-security-and-auditing/`](./skills/06-security-and-auditing/) |
 | 07. Google Workspace (`gws`) | 95 | [`skills/07-google-workspace/`](./skills/07-google-workspace/) |
 | 08. Research, Scraping & Data | 25 | [`skills/08-research-and-data/`](./skills/08-research-and-data/) |
-| **Total** | **759** | — |
+| **Total** | **761** | — |
 
 ---
 
 ## 📖 Complete Skill Catalog
 
 <details>
-<summary><strong>01. Video & Audio Production (57 skills)</strong></summary>
+<summary><strong>01. Video & Audio Production (59 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -85,6 +85,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`media-use`](./skills/01-video-and-audio/media-use) | Bundled | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks... |
 | [`moneyprinterturbo-video`](./skills/01-video-and-audio/moneyprinterturbo-video) | Bundled | Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, voice-over, educ... |
 | [`motion-doctrine`](./skills/01-video-and-audio/motion-doctrine) | Bundled | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead o... |
+| [`openmontage`](./skills/01-video-and-audio/openmontage) | Bundled | Open-source agentic video production system (OpenMontageInc/OpenMontage) with 12 production pipelines, 100+ tools, 141 built-in skills, Piper offline TTS, Remotion composer, and... |
 | [`oversized-cursor`](./skills/01-video-and-audio/oversized-cursor) | Bundled | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when ign... |
 | [`pixabay-sfx`](./skills/01-video-and-audio/pixabay-sfx) | Bundled | Find, download, and mix royalty-free sound effects (whooshes, risers, impacts, pops, clicks, ambient beds, Foley, UI sounds) from Pixabay Sound Effects (https://pixabay.com/soun... |
 | [`real-sound`](./skills/01-video-and-audio/real-sound) | Bundled | Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroughs, logo stings,... |
@@ -114,6 +115,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`tasteforge-video`](./skills/01-video-and-audio/tasteforge-video) | Bundled | Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export; provenance... |
 | [`video-editing`](./skills/01-video-and-audio/video-editing) | Bundled | AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai... |
 | [`videodb`](./skills/01-video-and-audio/videodb) | Bundled | Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped se... |
+| [`videolingo`](./skills/01-video-and-audio/videolingo) | Bundled | Netflix-level automated AI video translation, semantic subtitle splitting, alignment, and voice-cloned dubbing studio (Huanshere/VideoLingo) — translates videos into any languag... |
 | [`watch`](./skills/01-video-and-audio/watch) | Bundled | Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback... |
 
 </details>
