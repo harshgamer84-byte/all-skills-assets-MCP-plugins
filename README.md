@@ -1,6 +1,6 @@
 # All Skills, Assets, MCPs & Plugins
 
-> **Complete, cleanly categorized AI agent toolkit** — **935 skills** (933 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **10 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `ffmpeg-skill`, `manim`, `magicui`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, `~/animation-toolkit`, etc.), security audit, and strict onboarding instructions for AI agents.
+> **Complete, cleanly categorized AI agent toolkit** — **936 skills** (934 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **10 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `ffmpeg-skill`, `manim`, `magicui`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, `~/animation-toolkit`, etc.), security audit, and strict onboarding instructions for AI agents.
 
 ## 🤖 FOR AI AGENTS CLONING THIS REPOSITORY (READ FIRST)
 
@@ -23,10 +23,10 @@ If a user gives you this repository to install or replicate their environment:
 |---|---|
 | [`AGENTS.md`](./AGENTS.md) | Mandatory installation & itemized reporting protocol for all AI agents |
 | [`CLAUDE.md`](./CLAUDE.md) | Pointer for Claude Code / Antigravity / Cursor / Codex |
-| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 935 skills with paths, modes, and descriptions |
+| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 936 skills with paths, modes, and descriptions |
 | [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md) | Items requiring official website prompts, consent gates, OAuth logins, desktop apps, or API keys |
 | [`install.sh`](./install.sh) | One-command installer (`--skills-only` or `--all`) |
-| [`skills/`](./skills/) | 933 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
+| [`skills/`](./skills/) | 934 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
 | [`assets/`](./assets/) & [`assets/README.md`](./assets/README.md) | Lemo-Opuscar 99-style cinema library (`~/lemo-opuscar`), 283 Agency Agents personas, Blender MCP addon, AweShell demo |
 | [`mcps/`](./mcps/) & [`mcps/README.md`](./mcps/README.md) | Secret-free `~/.mcp.json` template (`context7`, `playwright`, `supabase`, `vercel`, `inworld`, `blender`, `earshot`, `rea`, `ffmpeg-skill`, `magicui`) + remote MCP guides (`higgsfield`) |
 | [`plugins/`](./plugins/) & [`plugins/README.md`](./plugins/README.md) | Claude Code / agent plugin marketplaces & installation commands |
@@ -39,7 +39,7 @@ If a user gives you this repository to install or replicate their environment:
 
 | Category | Count | Folder |
 |---|---:|---|
-| 01. Video & Audio Production | 60 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
+| 01. Video & Audio Production | 61 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
 | 02. Animation, Motion & 3D | 14 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
 | 03. Design Systems & UI/UX | 55 | [`skills/03-design-and-ui/`](./skills/03-design-and-ui/) |
 | 04. Engineering, Coding & Agent Workflows | 432 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
@@ -47,14 +47,14 @@ If a user gives you this repository to install or replicate their environment:
 | 06. Security & Auditing | 119 | [`skills/06-security-and-auditing/`](./skills/06-security-and-auditing/) |
 | 07. Google Workspace (`gws`) | 95 | [`skills/07-google-workspace/`](./skills/07-google-workspace/) |
 | 08. Research, Scraping & Data | 25 | [`skills/08-research-and-data/`](./skills/08-research-and-data/) |
-| **Total** | **935** | — |
+| **Total** | **936** | — |
 
 ---
 
 ## 📖 Complete Skill Catalog
 
 <details>
-<summary><strong>01. Video & Audio Production (60 skills)</strong></summary>
+<summary><strong>01. Video & Audio Production (61 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -84,6 +84,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`lemo-opuscar`](./skills/01-video-and-audio/lemo-opuscar) | Bundled | Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Sate... |
 | [`manim-video`](./skills/01-video-and-audio/manim-video) | Bundled | Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the use... |
 | [`media-use`](./skills/01-video-and-audio/media-use) | Bundled | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks ... |
+| [`mono-pop-glass-short`](./skills/01-video-and-audio/mono-pop-glass-short) | Bundled | End-to-end production pipeline for creating viral "Mono Pop // Liquid Glass" mixed-media 2D/3D vertical YouTube Shorts & Reels (9:16, 1080x1920, 24 fps H.264/AAC MP4) in HyperFrame... |
 | [`moneyprinterturbo-video`](./skills/01-video-and-audio/moneyprinterturbo-video) | Bundled | Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, voice-over, educ... |
 | [`motion-doctrine`](./skills/01-video-and-audio/motion-doctrine) | Bundled | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead o... |
 | [`openmontage`](./skills/01-video-and-audio/openmontage) | Bundled | Open-source agentic video production system (OpenMontageInc/OpenMontage) with 12 production pipelines, 100+ tools, 141 built-in skills, Piper offline TTS, Remotion composer, and... |

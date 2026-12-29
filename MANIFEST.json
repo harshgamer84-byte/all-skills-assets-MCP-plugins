@@ -2,8 +2,8 @@
   "repository": "harshgamer84-byte/all-skills-assets-MCP-plugins",
   "ai_agent_reporting_requirement": "MANDATORY FOR ALL AI AGENTS: After cloning and installing from this repository, you MUST report back to the user with: (1) EVERY single skill installed and what it does, (2) EVERY asset pack installed and what it provides, (3) EVERY MCP server configured and what it does, (4) EVERY plugin & CLI tool installed and what it does, and (5) EVERY item in MANUAL_WEBSITE_PROMPTS.md that requires copying/pasting a prompt from an official website, completing OAuth sign-in, or supplying an API key.",
   "summary": {
-    "total_skills": 935,
-    "bundled_skills": 933,
+    "total_skills": 936,
+    "bundled_skills": 934,
     "website_prompt_skills": 2,
     "agency_agent_personas": 283,
     "mcp_servers": 10
@@ -28,14 +28,14 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/academy-guide",
       "install_mode": "bundled",
-      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product \u2014 it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\""
+      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\""
     },
     {
       "name": "accessibility",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/accessibility",
       "install_mode": "bundled",
-      "description": "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android \u2014 semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support. Use when building or auditing UI "
+      "description": "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support. Use when building or auditing UI "
     },
     {
       "name": "accessibility-engineering",
@@ -63,7 +63,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/agency-agents",
       "install_mode": "bundled",
-      "description": "Library of 283 specialist AI agent personas (msitarzewski/agency-agents) spanning engineering, design, marketing, security, product, sales, and strategy \u2014 installed in ~/.claude/agents/ and ~/.gemini/agents/."
+      "description": "Library of 283 specialist AI agent personas (msitarzewski/agency-agents) spanning engineering, design, marketing, security, product, sales, and strategy — installed in ~/.claude/agents/ and ~/.gemini/agents/."
     },
     {
       "name": "agent-architecture-audit",
@@ -112,7 +112,7 @@
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/agent-reach",
       "install_mode": "bundled",
-      "description": "\u53ea\u8bfb\u8bfb\u53d6\u5404\u5e73\u53f0\u5185\u5bb9\uff1a\u641c\u7d22\u3001\u8bfb\u5e16\u3001\u770b\u8bc4\u8bba\u3001\u53d6\u5b57\u5e55\u3001\u67e5\u884c\u60c5\u548c\u804c\u4f4d\u3002 Use when \u7528\u6237\u63d0\u5230\u6216\u8d34\u51fa\u94fe\u63a5\uff1a\u5c0f\u7ea2\u4e66/xiaohongshu\u3001B\u7ad9/bilibili\u3001Twitter/X\u3001Reddit\u3001 YouTube\uff08\u5b57\u5e55\u3001\u8f6c\u5f55\uff09\u3001GitHub\u3001V2EX\u3001\u96ea\u7403/\u80a1\u7968\u884c\u60c5\u3001LinkedIn/Boss\u76f4\u8058 \u804c\u4f4d\u3001 Instagram\u3001Facebook\u3001\u5c0f\u5b87\u5b99\u64ad\u5ba2\uff1b\u6216\u8bf4\"\u5e2e\u6211\u641c/\u770b\u770b/\u8bfb\u4e00\u4e0b\u8fd9\u4e2a\u94fe\u63a5\"\u800c\u81ea\u5e26\u7f51\u9875\u641c\u7d22/\u8bfb\u53d6\u4e0d\u53ef\u7528\u3001\u5931\u8d25\u6216\u62ff\u4e0d\u5230\u6b63\u6587\uff1b \u6216\u8981\u5b89\u88c5\u3001\u52a0\u4e0a/\u53bb\u6389\u67d0\u4e2a\u5e73\u53f0\u3001\u767b\u5f55/\u9000\u51fa\u3001\u770b\u72b6\u6001\u3001\u66f4\u65b0\u3001\u5378\u8f7d Agent Reac"
+      "description": "只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；或说\"帮我搜/看看/读一下这个链接\"而自带网页搜索/读取不可用、失败或拿不到正文； 或要安装、加上/去掉某个平台、登录/退出、看状态、更新、卸载 Agent Reac"
     },
     {
       "name": "agent-runtime-gateway-smoke-test",
@@ -133,7 +133,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/agent-self-evaluation",
       "install_mode": "bundled",
-      "description": "Use after completing any non-trivial task. The agent self-rates its output on 5 axes \u2014 accuracy, completeness, clarity, actionability, conciseness \u2014 with concrete evidence per criterion. Produces a structured 1-5 scorecard with specific improvement suggestions"
+      "description": "Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, actionability, conciseness — with concrete evidence per criterion. Produces a structured 1-5 scorecard with specific improvement suggestions"
     },
     {
       "name": "agent-sort",
@@ -147,7 +147,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/agent-wrapped",
       "install_mode": "bundled",
-      "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for \u201cmake my Wrapped\u201d, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. E"
+      "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. E"
     },
     {
       "name": "agentic-engineering",
@@ -231,7 +231,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/android-clean-architecture",
       "install_mode": "bundled",
-      "description": "Clean Architecture patterns for Android and Kotlin Multiplatform projects \u2014 module structure, dependency rules, UseCases, Repositories, and data layer patterns. Use when structuring modules, layers, or data flow in an Android or KMP project."
+      "description": "Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns. Use when structuring modules, layers, or data flow in an Android or KMP project."
     },
     {
       "name": "angular-developer",
@@ -273,7 +273,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/apk-redteam-pipeline",
       "install_mode": "bundled",
-      "description": "End-to-end Android APK red-team pipeline \u2014 automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates,"
+      "description": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates,"
     },
     {
       "name": "architecture-decision-records",
@@ -336,14 +336,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/autonomous-loops",
       "install_mode": "bundled",
-      "description": "Patterns and architectures for autonomous Claude Code loops \u2014 from simple sequential pipelines to RFC-driven multi-agent DAG systems. Retained for compatibility only: when new autonomous loop guidance is needed, use continuous-agent-loop instead."
+      "description": "Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems. Retained for compatibility only: when new autonomous loop guidance is needed, use continuous-agent-loop instead."
     },
     {
       "name": "aweshell-cli",
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/aweshell-cli",
       "install_mode": "bundled",
-      "description": "AWESHELL CLI \u8fd0\u7ef4\u52a9\u624b \u2014 \u5185\u7f51\u7a7f\u900f\u3001\u6587\u4ef6\u6258\u7ba1\u3001\u9879\u76ee\u90e8\u7f72"
+      "description": "AWESHELL CLI 运维助手 — 内网穿透、文件托管、项目部署"
     },
     {
       "name": "awesome-design-md",
@@ -518,7 +518,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/bughunter-grill-me",
       "install_mode": "bundled",
-      "description": "Engagement-intake interrogation \u2014 grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal burns the engagement on out-of-scope assets and produces N/A submissions. Two inten"
+      "description": "Engagement-intake interrogation — grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal burns the engagement on out-of-scope assets and produces N/A submissions. Two inten"
     },
     {
       "name": "build",
@@ -560,7 +560,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/captions-overlay",
       "install_mode": "bundled",
-      "description": "Overlay doctrine for captions in HyperFrames videos \u2014 the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitl"
+      "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitl"
     },
     {
       "name": "career-ops",
@@ -679,7 +679,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ccs-align",
       "install_mode": "bundled",
-      "description": "Run the CCS Align seat's hourly breathing cycle \u2014 prove the local claude-mem worker is healthy, pull needle observations through search \u2192 timeline \u2192 get_observations, land them in a seat-owned middle cache via atomic grab \u2192 append \u2192 filter exclude-marks \u2192 repl"
+      "description": "Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observations, land them in a seat-owned middle cache via atomic grab → append → filter exclude-marks → repl"
     },
     {
       "name": "change-impact",
@@ -749,7 +749,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/claude-api",
       "install_mode": "bundled",
-      "description": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER \u2014 read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" \u2014 whenever: the"
+      "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the"
     },
     {
       "name": "claude-automation-recommender",
@@ -819,7 +819,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/cloud-iam-deep",
       "install_mode": "bundled",
-      "description": "Cloud IAM red-team attack chain across AWS, Azure, GCP \u2014 focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via "
+      "description": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via "
     },
     {
       "name": "cloud-sync",
@@ -868,7 +868,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/code-tour",
       "install_mode": "bundled",
-      "description": "Create CodeTour `.tour` files \u2014 persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and structured \"explain how this works\" requests. Use when the user asks for "
+      "description": "Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and structured \"explain how this works\" requests. Use when the user asks for "
     },
     {
       "name": "codebase-design",
@@ -889,7 +889,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/codehealth-mcp",
       "install_mode": "bundled",
-      "description": "Real-time structural Code Health via CodeScene MCP \u2014 review before edits, verify score deltas after changes, gate commits and PRs. Use when reviewing code quality, refactoring, checking if AI changes degraded a file, or before commit/PR."
+      "description": "Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs. Use when reviewing code quality, refactoring, checking if AI changes degraded a file, or before commit/PR."
     },
     {
       "name": "codex-setup",
@@ -938,7 +938,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/competitive-platform-analysis",
       "install_mode": "bundled",
-      "description": "Use when scoping a competitive landscape \u2014 identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill c"
+      "description": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill c"
     },
     {
       "name": "competitive-report-structure",
@@ -973,7 +973,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/compose-multiplatform-patterns",
       "install_mode": "bundled",
-      "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects \u2014 state management, navigation, theming, performance, and platform-specific UI. Use when building Compose or Jetpack Compose UI, state, navigation, or theming in a KMP project."
+      "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-specific UI. Use when building Compose or Jetpack Compose UI, state, navigation, or theming in a KMP project."
     },
     {
       "name": "config-gc",
@@ -1022,7 +1022,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/content-hash-cache-pattern",
       "install_mode": "bundled",
-      "description": "Cache expensive file processing results using SHA-256 content hashes \u2014 path-independent, auto-invalidating, with service layer separation. Use when repeated file processing is slow and results should be cached and invalidated by content rather than path."
+      "description": "Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation. Use when repeated file processing is slow and results should be cached and invalidated by content rather than path."
     },
     {
       "name": "content-strategy",
@@ -1113,7 +1113,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/cost-aware-llm-pipeline",
       "install_mode": "bundled",
-      "description": "Cost optimization patterns for LLM API usage \u2014 model routing by task complexity, budget tracking, retry logic, and prompt caching. Use when LLM spend needs to come down, or when routing tasks across model tiers and budgets."
+      "description": "Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching. Use when LLM spend needs to come down, or when routing tasks across model tiers and budgets."
     },
     {
       "name": "cost-tracking",
@@ -1204,14 +1204,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/customs-trade-compliance",
       "install_mode": "bundled",
-      "description": "Codified customs and trade compliance expertise \u2014 HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, Incoterms 2020, FTA qualification and duty optimization (USMCA, RCEP, FTZs, drawback), denied-party screening, and penal"
+      "description": "Codified customs and trade compliance expertise — HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, Incoterms 2020, FTA qualification and duty optimization (USMCA, RCEP, FTZs, drawback), denied-party screening, and penal"
     },
     {
       "name": "cut-the-curve",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/cut-the-curve",
       "install_mode": "bundled",
-      "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques \u2014 waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the"
+      "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the"
     },
     {
       "name": "dart-flutter-patterns",
@@ -1232,14 +1232,14 @@
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/data-scraper-agent",
       "install_mode": "bundled",
-      "description": "Build a fully automated AI-powered data collection agent for any public source \u2014 job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from use"
+      "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from use"
     },
     {
       "name": "data-throughput-accelerator",
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/data-throughput-accelerator",
       "install_mode": "bundled",
-      "description": "Diagnose and accelerate large data movement \u2014 ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization \u2014 by isolating the true bottleneck, benchmarking variants, and codifying the fastest path with a hard accounting blo"
+      "description": "Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating the true bottleneck, benchmarking variants, and codifying the fastest path with a hard accounting blo"
     },
     {
       "name": "database-migrations",
@@ -1253,14 +1253,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/debugging-and-error-recovery",
       "install_mode": "bundled",
-      "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why \u2014 a systematic appr"
+      "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic appr"
     },
     {
       "name": "deep-research",
       "category": "08-research-and-data",
       "path": "skills/08-research-and-data/deep-research",
       "install_mode": "bundled",
-      "description": "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools \u2014 plan sub-questions, search and deep-read sources, then synthesize findings with inline citations and confidence levels. Use when the user asks to research a topic in d"
+      "description": "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings with inline citations and confidence levels. Use when the user asks to research a topic in d"
     },
     {
       "name": "deepseek-harness-setup",
@@ -1309,7 +1309,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/design-is",
       "install_mode": "bundled",
-      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes \u2014 new design, refine design, or redesign. Use when the user says \"audit this design\", \"design review\", \"check this UI against Ra"
+      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use when the user says \"audit this design\", \"design review\", \"check this UI against Ra"
     },
     {
       "name": "design-system",
@@ -1330,7 +1330,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/devfleet",
       "install_mode": "bundled",
-      "description": "Orchestrate multi-agent coding tasks via Claude DevFleet \u2014 plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their re"
+      "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their re"
     },
     {
       "name": "diagnosing-bugs",
@@ -1344,7 +1344,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/diagnosing-superpowers",
       "install_mode": "bundled",
-      "description": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" \u2014 or wants to build a bug repo"
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug repo"
     },
     {
       "name": "directory-submissions",
@@ -1358,7 +1358,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/discernment-nudge",
       "install_mode": "bundled",
-      "description": "After you give a substantive answer or draft that the user may act on \u2014 advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely"
+      "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely"
     },
     {
       "name": "dispatching-parallel-agents",
@@ -1372,7 +1372,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/django-celery",
       "install_mode": "bundled",
-      "description": "Django + Celery async task patterns \u2014 configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled tasks, or async processing to a Django app."
+      "description": "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled tasks, or async processing to a Django app."
     },
     {
       "name": "django-patterns",
@@ -1400,7 +1400,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/django-verification",
       "install_mode": "bundled",
-      "description": "Run the full Django verification loop \u2014 environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security scans, settings and logging review, and diff review \u2014 producing a phased pass/fail report before r"
+      "description": "Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security scans, settings and logging review, and diff review — producing a phased pass/fail report before r"
     },
     {
       "name": "dmux-workflows",
@@ -1463,7 +1463,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/dotnet-patterns",
       "install_mode": "bundled",
-      "description": "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. Use when writing or reviewing C# / .NET code \u2014 DI, async, or general conventions."
+      "description": "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. Use when writing or reviewing C# / .NET code — DI, async, or general conventions."
     },
     {
       "name": "doubt-driven-development",
@@ -1512,14 +1512,14 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/ecc-guide",
       "install_mode": "bundled",
-      "description": "Answer questions about ECC by reading the live repo surface \u2014 agents, skills, commands, hooks, rules, install profiles, and docs \u2014 instead of memory. Use when the user asks what ECC includes, how to install or reset it, which skill or command fits a task, or h"
+      "description": "Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead of memory. Use when the user asks what ECC includes, how to install or reset it, which skill or command fits a task, or h"
     },
     {
       "name": "ecc-recipes",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ecc-recipes",
       "install_mode": "bundled",
-      "description": "Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-group recipe families read live from the commands directory. Advisory only \u2014 never executes. Use when asked which commands run a workflow, the comm"
+      "description": "Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-group recipe families read live from the commands directory. Advisory only — never executes. Use when asked which commands run a workflow, the comm"
     },
     {
       "name": "ecc-tools-cost-audit",
@@ -1617,14 +1617,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/enterprise-agent-ops",
       "install_mode": "bundled",
-      "description": "Operational controls for long-lived or cloud-hosted agent systems \u2014 runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), least-privilege safety scopes and kill switches, and rollout/rollback change management with audit logs "
+      "description": "Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), least-privilege safety scopes and kill switches, and rollout/rollback change management with audit logs "
     },
     {
       "name": "enterprise-vpn-attack",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/enterprise-vpn-attack",
       "install_mode": "bundled",
-      "description": "External SSL VPN / remote-access appliance attack matrix \u2014 Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2"
+      "description": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2"
     },
     {
       "name": "error-handling",
@@ -1645,7 +1645,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/eval-harness",
       "install_mode": "bundled",
-      "description": "Eval-driven development (EDD) framework for AI coding sessions \u2014 define capability and regression evals before coding, grade with code-based, model-based, rule, or human graders, and track pass@k and pass^k reliability. Use when defining pass/fail criteria for"
+      "description": "Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based, model-based, rule, or human graders, and track pass@k and pass^k reliability. Use when defining pass/fail criteria for"
     },
     {
       "name": "events",
@@ -1659,7 +1659,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/evidence-hygiene",
       "install_mode": "bundled",
-      "description": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data \u2014 names, emails, p"
+      "description": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, p"
     },
     {
       "name": "evm-token-decimals",
@@ -1680,21 +1680,21 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/executing-plans",
       "install_mode": "bundled",
-      "description": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available"
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available"
     },
     {
       "name": "exploit-completion",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/exploit-completion",
       "install_mode": "bundled",
-      "description": "Drive a single exploit attempt all the way to proof instead of giving up one step early \u2014 for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step"
+      "description": "Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step"
     },
     {
       "name": "exploit-research",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/exploit-research",
       "install_mode": "bundled",
-      "description": "Turn vulnerability-scanner and CVE output into a scoped, working proof \u2014 the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have Nessus or OpenVAS results, a service-banner-to-CVE match, an Exploit-DB/searchsploit"
+      "description": "Turn vulnerability-scanner and CVE output into a scoped, working proof — the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have Nessus or OpenVAS results, a service-banner-to-CVE match, an Exploit-DB/searchsploit"
     },
     {
       "name": "faceless-shorts",
@@ -1715,14 +1715,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/fal-ai-media",
       "install_mode": "bundled",
-      "description": "Unified media generation via fal.ai MCP \u2014 image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, o"
+      "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, o"
     },
     {
       "name": "fastapi-patterns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/fastapi-patterns",
       "install_mode": "bundled",
-      "description": "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional service layers, and testing with httpx and pytest. Use when building or reviewing FastAPI apps \u2014 Pydantic"
+      "description": "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional service layers, and testing with httpx and pytest. Use when building or reviewing FastAPI apps — Pydantic"
     },
     {
       "name": "ffmpeg-skill",
@@ -1785,7 +1785,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/foundation-models-on-device",
       "install_mode": "bundled",
-      "description": "Apple FoundationModels framework for on-device LLM \u2014 text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+. Use when adding on-device LLM features with Apple FoundationModels on iOS 26+."
+      "description": "Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+. Use when adding on-device LLM features with Apple FoundationModels on iOS 26+."
     },
     {
       "name": "founder-board",
@@ -1876,7 +1876,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/frontend-a11y",
       "install_mode": "bundled",
-      "description": "Accessibility patterns for React and Next.js \u2014 semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support. Use when building or reviewing forms, modals, dropdowns, tooltips, or tabs, fixing a11y lint or code"
+      "description": "Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support. Use when building or reviewing forms, modals, dropdowns, tooltips, or tabs, fixing a11y lint or code"
     },
     {
       "name": "frontend-design",
@@ -2009,7 +2009,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/golang-testing",
       "install_mode": "bundled",
-      "description": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices. Use when writing Go tests \u2014 table-driven cases, subtests, benchmarks, fuzzing, or coverage."
+      "description": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices. Use when writing Go tests — table-driven cases, subtests, benchmarks, fuzzing, or coverage."
     },
     {
       "name": "google-workspace-ops",
@@ -2023,7 +2023,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/graphify",
       "install_mode": "bundled",
-      "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images,"
+      "description": "Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images,"
     },
     {
       "name": "grill-me",
@@ -2051,7 +2051,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/growth-log",
       "install_mode": "bundled",
-      "description": "Write growth log entries that extract reusable patterns from completed work \u2014 root cause, transferable rule, and a recognizable signal \u2014 instead of diary-style event narration, with a 4-8 sentence template and merge-duplicates discipline. Use when capturing wh"
+      "description": "Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style event narration, with a 4-8 sentence template and merge-duplicates discipline. Use when capturing wh"
     },
     {
       "name": "gws-admin-reports",
@@ -2380,7 +2380,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/healthcare-cdss-patterns",
       "install_mode": "bundled",
-      "description": "Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), alert severity classification, and integration into EMR workflows. Use when building clinical decision support \u2014 drug int"
+      "description": "Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), alert severity classification, and integration into EMR workflows. Use when building clinical decision support — drug int"
     },
     {
       "name": "healthcare-emr-patterns",
@@ -2457,7 +2457,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-soul-id",
       "install_mode": "bundled",
-      "description": "Train a Soul Character \u2014 a personalized model on a person's face that Higgsfield uses for identity-faithful image and video generation. Use when: \"create my Soul\", \"train my face\", \"make my digital twin\", \"build me an avatar\", \"learn my appearance\", \"create a "
+      "description": "Train a Soul Character — a personalized model on a person's face that Higgsfield uses for identity-faithful image and video generation. Use when: \"create my Soul\", \"train my face\", \"make my digital twin\", \"build me an avatar\", \"learn my appearance\", \"create a "
     },
     {
       "name": "higgsfield-video-explainer",
@@ -2471,7 +2471,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/higgsfield-websites",
       "install_mode": "bundled",
-      "description": "Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website \u2026`). Each is a React 19 + TanStack Start SSR app in one Cloudflare Worker (D1/R2/KV/DO/Containers). THREE product types, picked via `--type` on create: `web"
+      "description": "Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website …`). Each is a React 19 + TanStack Start SSR app in one Cloudflare Worker (D1/R2/KV/DO/Containers). THREE product types, picked via `--type` on create: `web"
     },
     {
       "name": "higgsfield-youtube-thumbnail",
@@ -2492,28 +2492,28 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/homelab-network-readiness",
       "install_mode": "bundled",
-      "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewing home network changes \u2014 splitting a flat network into trusted, IoT, guest, or management VLANs, mov"
+      "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewing home network changes — splitting a flat network into trusted, IoT, guest, or management VLANs, mov"
     },
     {
       "name": "homelab-network-setup",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/homelab-network-setup",
       "install_mode": "bundled",
-      "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network \u2014 gateway, switch, AP, IP ranges, DHCP, DNS, or c"
+      "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network — gateway, switch, AP, IP ranges, DHCP, DNS, or c"
     },
     {
       "name": "homelab-pihole-dns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/homelab-pihole-dns",
       "install_mode": "bundled",
-      "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. Use when the task explicitly involves Pi-hole \u2014 installing it, managing blocklists, configuring "
+      "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. Use when the task explicitly involves Pi-hole — installing it, managing blocklists, configuring "
     },
     {
       "name": "homelab-vlan-segmentation",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/homelab-vlan-segmentation",
       "install_mode": "bundled",
-      "description": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik \u2014 including switch trunk config, firewall rules, and wireless SSID mapping. Use when splitting a home network into IoT, guest, trusted, "
+      "description": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall rules, and wireless SSID mapping. Use when splitting a home network into IoT, guest, trusted, "
     },
     {
       "name": "homelab-wireguard-vpn",
@@ -2527,7 +2527,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/hookify-rules",
       "install_mode": "bundled",
-      "description": "Create and configure hookify rules \u2014 markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditions and show warn/block messages to the agent. Use when creating a hookify rule, writing hook rule syntax, configuring ho"
+      "description": "Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditions and show warn/block messages to the agent. Use when creating a hookify rule, writing hook rule syntax, configuring ho"
     },
     {
       "name": "host-observer",
@@ -2562,21 +2562,21 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-api-misconfig",
       "install_mode": "bundled",
-      "description": "Hunt API security misconfiguration \u2014 mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints \u2014 server blindly applies. JWT signature/crypto forging (alg:none"
+      "description": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none"
     },
     {
       "name": "hunt-aspnet",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-aspnet",
       "install_mode": "bundled",
-      "description": "Hunt ASP.NET-specific surface \u2014 ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl e"
+      "description": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl e"
     },
     {
       "name": "hunt-ato",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-ato",
       "install_mode": "bundled",
-      "description": "Hunt account takeover taxonomy \u2014 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link C"
+      "description": "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link C"
     },
     {
       "name": "hunt-auth-bypass",
@@ -2590,7 +2590,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-brute-force",
       "install_mode": "bundled",
-      "description": "Hunt Missing/Weak Rate Limiting \u2014 login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via error-string / status-code / timing differences, weak password policy, missing CAPTCHA (CA"
+      "description": "Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via error-string / status-code / timing differences, weak password policy, missing CAPTCHA (CA"
     },
     {
       "name": "hunt-business-logic",
@@ -2604,28 +2604,28 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-cache-poison",
       "install_mode": "bundled",
-      "description": "Hunting skill for cache poison vulnerabilities. Built from 8 cited public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS cache, reflected\u2192stored XSS via cache, classic Omer-Gil Web Cache Deception, Cloudflare Cache Decept"
+      "description": "Hunting skill for cache poison vulnerabilities. Built from 8 cited public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS cache, reflected→stored XSS via cache, classic Omer-Gil Web Cache Deception, Cloudflare Cache Decept"
     },
     {
       "name": "hunt-captcha-bypass",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-captcha-bypass",
       "install_mode": "bundled",
-      "description": "Hunt CAPTCHA Bypass \u2014 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge (no single-use enforcement), (3) CAPTCHA response accepted on a different endpoint "
+      "description": "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge (no single-use enforcement), (3) CAPTCHA response accepted on a different endpoint "
     },
     {
       "name": "hunt-cicd",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-cicd",
       "install_mode": "bundled",
-      "description": "Hunt CI/CD pipeline vulnerabilities \u2014 GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token"
+      "description": "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token"
     },
     {
       "name": "hunt-clickjacking",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-clickjacking",
       "install_mode": "bundled",
-      "description": "Hunt Clickjacking \u2014 missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot see (UI redressing). Targets: login flows, money transfers, account settings, OA"
+      "description": "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot see (UI redressing). Targets: login flows, money transfers, account settings, OA"
     },
     {
       "name": "hunt-cloud-misconfig",
@@ -2639,28 +2639,28 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-cors",
       "install_mode": "bundled",
-      "description": "Hunt CORS Misconfiguration \u2014 origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin"
+      "description": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin"
     },
     {
       "name": "hunt-crypto",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-crypto",
       "install_mode": "bundled",
-      "description": "Hunt non-JWT application cryptography flaws that pay \u2014 ECB cut-and-paste block forgery, CBC padding-oracle token decrypt/forge, length-extension against homemade H(secret\u2016msg) MACs, and static-IV / hardcoded-key client crypto. Reportable ONLY with a forged art"
+      "description": "Hunt non-JWT application cryptography flaws that pay — ECB cut-and-paste block forgery, CBC padding-oracle token decrypt/forge, length-extension against homemade H(secret‖msg) MACs, and static-IV / hardcoded-key client crypto. Reportable ONLY with a forged art"
     },
     {
       "name": "hunt-csrf",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-csrf",
       "install_mode": "bundled",
-      "description": "Hunting skill for csrf vulnerabilities. Built from 18 cited public bug bounty reports including modern variants \u2014 SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled"
+      "description": "Hunting skill for csrf vulnerabilities. Built from 18 cited public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled"
     },
     {
       "name": "hunt-deserialization",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-deserialization",
       "install_mode": "bundled",
-      "description": "Hunt Insecure Deserialization \u2014 Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell. RCE via deserialization is almost always Critical. Use when target runs Java, PHP seriali"
+      "description": "Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell. RCE via deserialization is almost always Critical. Use when target runs Java, PHP seriali"
     },
     {
       "name": "hunt-dispatch",
@@ -2674,21 +2674,21 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-dom",
       "install_mode": "bundled",
-      "description": "Hunt client-side DOM vulnerabilities \u2014 DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept requests from same-origin script), CSS Injection/Exfiltration (attribute selectors \u2192 "
+      "description": "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept requests from same-origin script), CSS Injection/Exfiltration (attribute selectors → "
     },
     {
       "name": "hunt-exceptional-conditions",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-exceptional-conditions",
       "install_mode": "bundled",
-      "description": "Hunt mishandling of exceptional conditions \u2014 feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak internals: a verbose stack-trace / framework error page that discloses ORM internals, s"
+      "description": "Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak internals: a verbose stack-trace / framework error page that discloses ORM internals, s"
     },
     {
       "name": "hunt-file-upload",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-file-upload",
       "install_mode": "bundled",
-      "description": "Hunt file upload bugs \u2014 RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte ("
+      "description": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte ("
     },
     {
       "name": "hunt-fintech-graphql",
@@ -2702,7 +2702,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-forgot-password",
       "install_mode": "bundled",
-      "description": "Hunt Forgot Password / Account Recovery Authentication Flaws \u2014 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token exposed directly in the API response body, (3) reset token not invalidated after us"
+      "description": "Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token exposed directly in the API response body, (3) reset token not invalidated after us"
     },
     {
       "name": "hunt-graphql",
@@ -2716,21 +2716,21 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-grpc",
       "install_mode": "bundled",
-      "description": "Hunt gRPC vulnerabilities \u2014 server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HTTP/2, internal endpoint disclosure, proto file leakage, gRPC-Web/grpc-gateway trans"
+      "description": "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HTTP/2, internal endpoint disclosure, proto file leakage, gRPC-Web/grpc-gateway trans"
     },
     {
       "name": "hunt-host-header",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-host-header",
       "install_mode": "bundled",
-      "description": "Hunt Host Header Injection \u2014 password reset poisoning \u2192 ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream \u2192 cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth"
+      "description": "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth"
     },
     {
       "name": "hunt-html-injection",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-html-injection",
       "install_mode": "bundled",
-      "description": "Hunt HTML Injection \u2014 user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily JavaScript). Lower severity than XSS but enables phishing, UI manipulation, and cred"
+      "description": "Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily JavaScript). Lower severity than XSS but enables phishing, UI manipulation, and cred"
     },
     {
       "name": "hunt-http-smuggling",
@@ -2751,49 +2751,49 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-jwt-crypto",
       "install_mode": "bundled",
-      "description": "Hunt JWT cryptographic failures \u2014 alg:none signature-stripping and RS256\u2192HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing a secret. Use when the app authenticates with a JSON Web Token (an `eyJ...` Bearer "
+      "description": "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing a secret. Use when the app authenticates with a JSON Web Token (an `eyJ...` Bearer "
     },
     {
       "name": "hunt-k8s",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-k8s",
       "install_mode": "bundled",
-      "description": "Hunt Kubernetes & Docker \u2014 API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC misconfig, secret/SA-token abuse, docker.sock host escape, runc/container-escape ("
+      "description": "Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC misconfig, secret/SA-token abuse, docker.sock host escape, runc/container-escape ("
     },
     {
       "name": "hunt-laravel",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-laravel",
       "install_mode": "bundled",
-      "description": "Hunt Laravel specific vulnerabilities \u2014 Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition RCE (CVE-2021-3129), Signed URL manipulation, Queue Worker abuse, mass assignment"
+      "description": "Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition RCE (CVE-2021-3129), Signed URL manipulation, Queue Worker abuse, mass assignment"
     },
     {
       "name": "hunt-ldap",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-ldap",
       "install_mode": "bundled",
-      "description": "Hunt LDAP Injection and XPath Injection \u2014 authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP special-character set (* ( ) \\\\ NUL /), search-filter-context vs DN-injection, parent"
+      "description": "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP special-character set (* ( ) \\\\ NUL /), search-filter-context vs DN-injection, parent"
     },
     {
       "name": "hunt-lfi",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-lfi",
       "install_mode": "bundled",
-      "description": "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal \u2014 /etc/passwd read, log poisoning \u2192 RCE, PHP filter-chain RCE (no upload needed), php:// / data:// / zip:// / phar:// wrappers, RFI via allow_url_include, directory traversal read"
+      "description": "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed), php:// / data:// / zip:// / phar:// wrappers, RFI via allow_url_include, directory traversal read"
     },
     {
       "name": "hunt-llm-ai",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-llm-ai",
       "install_mode": "bundled",
-      "description": "Hunt LLM/AI feature bugs \u2014 prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10). Patterns: direct injection ('ignore previous instructions'), indirect injection vi"
+      "description": "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10). Patterns: direct injection ('ignore previous instructions'), indirect injection vi"
     },
     {
       "name": "hunt-mfa-bypass",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-mfa-bypass",
       "install_mode": "bundled",
-      "description": "Hunt MFA / 2FA bypass \u2014 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via direct navigation to post-login URL, (3) MFA-token replay (same code accepted twice), ("
+      "description": "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via direct navigation to post-login URL, (3) MFA-token replay (same code accepted twice), ("
     },
     {
       "name": "hunt-misc",
@@ -2807,21 +2807,21 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-nextjs",
       "install_mode": "bundled",
-      "description": "Hunt Next.js specific vulnerabilities \u2014 Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF (/_next/image), RSC payload leakage, getServerSideProps injection, source map expos"
+      "description": "Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF (/_next/image), RSC payload leakage, getServerSideProps injection, source map expos"
     },
     {
       "name": "hunt-nodejs",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-nodejs",
       "install_mode": "bundled",
-      "description": "Hunt Node.js specific vulnerabilities \u2014 Prototype Pollution \u2192 RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine SSTI (EJS/Pug/Handlebars), path traversal in file servers, require() injection, "
+      "description": "Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine SSTI (EJS/Pug/Handlebars), path traversal in file servers, require() injection, "
     },
     {
       "name": "hunt-nosqli",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-nosqli",
       "install_mode": "bundled",
-      "description": "Hunt NoSQL Injection \u2014 MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/Mongoose, CouchDB, Redis, or shows NoSQL error messages."
+      "description": "Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/Mongoose, CouchDB, Redis, or shows NoSQL error messages."
     },
     {
       "name": "hunt-ntlm-info",
@@ -2842,7 +2842,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-open-redirect",
       "install_mode": "bundled",
-      "description": "Hunt Open Redirect \u2014 all types including low-impact, chained to OAuth token theft \u2192 ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header injection. Use when hunting redirect bugs or building ATO chains."
+      "description": "Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header injection. Use when hunting redirect bugs or building ATO chains."
     },
     {
       "name": "hunt-race-condition",
@@ -2856,7 +2856,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-rag-vector",
       "install_mode": "bundled",
-      "description": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) \u2014 persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai"
+      "description": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai"
     },
     {
       "name": "hunt-rce",
@@ -2870,49 +2870,49 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-saml",
       "install_mode": "bundled",
-      "description": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) \u2014 modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin@target.com<!--evil-->@attacker.com \u2192 some parsers see admin@target.com), signature"
+      "description": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin@target.com<!--evil-->@attacker.com → some parsers see admin@target.com), signature"
     },
     {
       "name": "hunt-session",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-session",
       "install_mode": "bundled",
-      "description": "Hunt Session Management vulnerabilities \u2014 session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-entropy session IDs, JWT-as-session with no exp/revocation, refresh-token rotation/r"
+      "description": "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-entropy session IDs, JWT-as-session with no exp/revocation, refresh-token rotation/r"
     },
     {
       "name": "hunt-shadow-api",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-shadow-api",
       "install_mode": "bundled",
-      "description": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) \u2014 enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdomain-based versioning), pull and diff every reachable OpenAPI/Swagger spec (including"
+      "description": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdomain-based versioning), pull and diff every reachable OpenAPI/Swagger spec (including"
     },
     {
       "name": "hunt-sharepoint",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-sharepoint",
       "install_mode": "bundled",
-      "description": "Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms \u2014 anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass (Authentication.asmx), ToolShell precondition chain (CVE-2025-53770), SafeControl reflection enu"
+      "description": "Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass (Authentication.asmx), ToolShell precondition chain (CVE-2025-53770), SafeControl reflection enu"
     },
     {
       "name": "hunt-source-leak",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-source-leak",
       "install_mode": "bundled",
-      "description": "Hunt source code and build artifact leakage \u2014 JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info f"
+      "description": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info f"
     },
     {
       "name": "hunt-spa-api",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-spa-api",
       "install_mode": "bundled",
-      "description": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon \u2014 SPAs ship their entire backend route map to the browser, and "
+      "description": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and "
     },
     {
       "name": "hunt-springboot",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-springboot",
       "install_mode": "bundled",
-      "description": "Hunt Spring Boot specific vulnerabilities \u2014 Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection \u2192 RCE, H2 console RCE, Jolokia JMX exposure, Spring4Shell (CVE-2022-22965), Spring Cloud Function SPEL (CVE"
+      "description": "Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE, Jolokia JMX exposure, Spring4Shell (CVE-2022-22965), Spring Cloud Function SPEL (CVE"
     },
     {
       "name": "hunt-sqli",
@@ -2940,21 +2940,21 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-subdomain",
       "install_mode": "bundled",
-      "description": "Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints \u2014 Microsoft Azure DevOps `cloudapp.azure.com` regional-pool re-issue (1-click OAuth ATO via wildcard `reply_to`, Binary Security), Zendesk help-desk takeover \u2192 email in"
+      "description": "Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Microsoft Azure DevOps `cloudapp.azure.com` regional-pool re-issue (1-click OAuth ATO via wildcard `reply_to`, Binary Security), Zendesk help-desk takeover → email in"
     },
     {
       "name": "hunt-tls-network",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-tls-network",
       "install_mode": "bundled",
-      "description": "Hunt TLS/SSL and DNS misconfigurations \u2014 missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC (email spoofing), DNS Zone Transfer (AXFR), dangling CNAME subdomain takeover, CAA records. Most of "
+      "description": "Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC (email spoofing), DNS Zone Transfer (AXFR), dangling CNAME subdomain takeover, CAA records. Most of "
     },
     {
       "name": "hunt-websocket",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/hunt-websocket",
       "install_mode": "bundled",
-      "description": "Hunt WebSocket vulnerabilities \u2014 Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering, socket.io namespace/room authorization bypass, and handshake-layer Upgrade smuggling."
+      "description": "Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering, socket.io namespace/room authorization bypass, and handshake-layer Upgrade smuggling."
     },
     {
       "name": "hunt-xss",
@@ -3227,7 +3227,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/ios-redteam-pipeline",
       "install_mode": "bundled",
-      "description": "End-to-end iOS red-team pipeline \u2014 IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Info.plist + entitlements + Keychain secret extraction, App Transport Security (ATS) misconfig + certif"
+      "description": "End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Info.plist + entitlements + Keychain secret extraction, App Transport Security (ATS) misconfig + certif"
     },
     {
       "name": "issue-review",
@@ -3248,28 +3248,28 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ito-baskets",
       "install_mode": "bundled",
-      "description": "Read-only It\u00f4 basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-supplied research or a watchlist, build a source-grounded market brief, or draft a non-executable planning worksheet. Use when a user asks to br"
+      "description": "Read-only Itô basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-supplied research or a watchlist, build a source-grounded market brief, or draft a non-executable planning worksheet. Use when a user asks to br"
     },
     {
       "name": "ito-compute",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ito-compute",
       "install_mode": "bundled",
-      "description": "Query live GPU inventory, submit an authenticated It\u00f4 fixed-rate RFQ, inspect RFQ or procurement status, revoke device credentials, and run explicitly gated node qualification through the separately installed canonical CLI. Use when a user asks to find H100/H2"
+      "description": "Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke device credentials, and run explicitly gated node qualification through the separately installed canonical CLI. Use when a user asks to find H100/H2"
     },
     {
       "name": "ito-inference",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ito-inference",
       "install_mode": "bundled",
-      "description": "Inspect the availability of model serving on a completed It\u00f4 compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed serving manifest. Use after ito-compute has booked GPU nodes and the user asks for an OpenAI-compat"
+      "description": "Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed serving manifest. Use after ito-compute has booked GPU nodes and the user asks for an OpenAI-compat"
     },
     {
       "name": "ito-training",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ito-training",
       "install_mode": "bundled",
-      "description": "Inspect the availability of ML training on a completed It\u00f4 compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed training manifest. Use after ito-compute has booked GPU nodes and the user wants pre-training, fine-t"
+      "description": "Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed training manifest. Use after ito-compute has booked GPU nodes and the user wants pre-training, fine-t"
     },
     {
       "name": "java-coding-standards",
@@ -3346,21 +3346,21 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/kotlin-coroutines-flows",
       "install_mode": "bundled",
-      "description": "Kotlin Coroutines and Flow patterns for Android and KMP \u2014 structured concurrency, Flow operators, StateFlow, error handling, and testing. Use when writing coroutines or Flow code on Android or KMP, or debugging cancellation and concurrency."
+      "description": "Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing. Use when writing coroutines or Flow code on Android or KMP, or debugging cancellation and concurrency."
     },
     {
       "name": "kotlin-exposed-patterns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/kotlin-exposed-patterns",
       "install_mode": "bundled",
-      "description": "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern. Use when working with the Exposed ORM \u2014 DSL or DAO queries, transactions, pooling, or migrations."
+      "description": "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern. Use when working with the Exposed ORM — DSL or DAO queries, transactions, pooling, or migrations."
     },
     {
       "name": "kotlin-ktor-patterns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/kotlin-ktor-patterns",
       "install_mode": "bundled",
-      "description": "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing. Use when building a Ktor server \u2014 routing, plugins, auth, DI, serialization, or tests."
+      "description": "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing. Use when building a Ktor server — routing, plugins, auth, DI, serialization, or tests."
     },
     {
       "name": "kotlin-patterns",
@@ -3388,7 +3388,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/laravel-patterns",
       "install_mode": "bundled",
-      "description": "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps. Use when building or reviewing Laravel apps \u2014 controllers, Eloquent, service layers, queues, or API resources."
+      "description": "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps. Use when building or reviewing Laravel apps — controllers, Eloquent, service layers, queues, or API resources."
     },
     {
       "name": "laravel-plugin-discovery",
@@ -3402,7 +3402,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/laravel-security",
       "install_mode": "bundled",
-      "description": "Laravel security best practices \u2014 authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API security, or deployment configuration."
+      "description": "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API security, or deployment configuration."
     },
     {
       "name": "laravel-tdd",
@@ -3416,7 +3416,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/laravel-verification",
       "install_mode": "bundled",
-      "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness. Use when verifying a Laravel project before merge or deploy \u2014 lint, static analysis, tests, coverage, security."
+      "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness. Use when verifying a Laravel project before merge or deploy — lint, static analysis, tests, coverage, security."
     },
     {
       "name": "last30days",
@@ -3430,7 +3430,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/latency-critical-systems",
       "install_mode": "bundled",
-      "description": "Optimize and verify latency-sensitive systems \u2014 realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches \u2014 by tracking p50/p95/p99 latency, freshness age, and queue depth, mapping hot paths, and running live readbacks. U"
+      "description": "Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches — by tracking p50/p95/p99 latency, freshness age, and queue depth, mapping hot paths, and running live readbacks. U"
     },
     {
       "name": "launch",
@@ -3479,7 +3479,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/lemo-opuscar",
       "install_mode": "bundled",
-      "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting \u6cb9\u753b\u539a\u6d82, Watercolor Brush \u6c34\u5f69\u7b14\u5237, Ukiyo-e \u6d6e\u4e16\u7ed8, Satellite Briefing \u536b\u661f\u7b80\u62a5, Exploded Teardown \u4ea7\u54c1\u62c6\u89e3). Use when the user asks for a video, f"
+      "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Satellite Briefing 卫星简报, Exploded Teardown 产品拆解). Use when the user asks for a video, f"
     },
     {
       "name": "LifeOS-INSTALL-ONLY",
@@ -3507,7 +3507,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/liquid-glass-design",
       "install_mode": "bundled",
-      "description": "iOS 26 Liquid Glass design system \u2014 dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit. Use when building iOS 26 Liquid Glass UI in SwiftUI, UIKit, or WidgetKit."
+      "description": "iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit. Use when building iOS 26 Liquid Glass UI in SwiftUI, UIKit, or WidgetKit."
     },
     {
       "name": "living-docs-governance",
@@ -3556,7 +3556,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/m365-entra-attack",
       "install_mode": "bundled",
-      "description": "Microsoft 365 / Entra ID red-team attack chain \u2014 current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional Access bypass options, ROPC + SAML SSO browser flow, Burp/Playwright templates. Buil"
+      "description": "Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional Access bypass options, ROPC + SAML SSO browser flow, Burp/Playwright templates. Buil"
     },
     {
       "name": "mailtrap-email-integration",
@@ -3661,7 +3661,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/mcp-server-patterns",
       "install_mode": "bundled",
-      "description": "Build MCP servers with Node/TypeScript SDK \u2014 tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server \u2014 tools, resources, prompts, validation, or transpo"
+      "description": "Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server — tools, resources, prompts, validation, or transpo"
     },
     {
       "name": "media-use",
@@ -3675,7 +3675,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/megacave",
       "install_mode": "bundled",
-      "description": "Caveman in Classical Chinese: \u6587\u8a00\u6587 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until \"stop caveman\" or \"normal mode\"."
+      "description": "Caveman in Classical Chinese: 文言文 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until \"stop caveman\" or \"normal mode\"."
     },
     {
       "name": "mem-search",
@@ -3696,7 +3696,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/meme-coin-audit",
       "install_mode": "bundled",
-      "description": "Meme coin and token security audit \u2014 rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis (freeze authority, mint authority, metadata mutability), Token-2022 extension risks (transfer hooks, permanent delegate"
+      "description": "Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis (freeze authority, mint authority, metadata mutability), Token-2022 extension risks (transfer hooks, permanent delegate"
     },
     {
       "name": "messages-ops",
@@ -3717,7 +3717,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/mid-engagement-ir-detection",
       "install_mode": "bundled",
-      "description": "Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement \u2014 and converting those observations into deliverable findings. Built from authorized red-team work where the client patched a co"
+      "description": "Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and converting those observations into deliverable findings. Built from authorized red-team work where the client patched a co"
     },
     {
       "name": "migrate-to-shoehorn",
@@ -3783,32 +3783,39 @@
       "description": "Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, voice-over, educational, marketing, social-media, and stock-footage videos. Also use it when the us"
     },
     {
+      "name": "mono-pop-glass-short",
+      "category": "01-video-and-audio",
+      "path": "skills/01-video-and-audio/mono-pop-glass-short",
+      "install_mode": "bundled",
+      "description": "End-to-end production pipeline for creating viral \"Mono Pop // Liquid Glass\" mixed-media 2D/3D vertical YouTube Shorts & Reels (9:16, 1080x1920, 24 fps H.264/AAC MP4) in HyperFrames at $0 AI video credits. Combines layered B&W Swiss newspaper cutouts, tactile 3D fuzzy/plush Fuz Moji characters with fur-safe cutouts, deterministic Apple-style Liquid Glass refractive cards & crystal bubbles, a single micro-accent, and colorful slightly-radiating Power Keywords."
+    },
+    {
       "name": "motion-advanced",
       "category": "02-animation-and-3d",
       "path": "skills/02-animation-and-3d/motion-advanced",
       "install_mode": "bundled",
-      "description": "Advanced motion patterns for React / Next.js \u2014 drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. Requires motion-foundations. Use when building drag and drop, ges"
+      "description": "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. Requires motion-foundations. Use when building drag and drop, ges"
     },
     {
       "name": "motion-doctrine",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/motion-doctrine",
       "install_mode": "bundled",
-      "description": "GATEWAY \u2014 load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit det"
+      "description": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit det"
     },
     {
       "name": "motion-foundations",
       "category": "02-animation-and-3d",
       "path": "skills/02-animation-and-3d/motion-foundations",
       "install_mode": "bundled",
-      "description": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundation layer \u2014 all other motion skills depend on this. Use when setting up motion tokens, spring presets,"
+      "description": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundation layer — all other motion skills depend on this. Use when setting up motion tokens, spring presets,"
     },
     {
       "name": "motion-patterns",
       "category": "02-animation-and-3d",
       "path": "skills/02-animation-and-3d/motion-patterns",
       "install_mode": "bundled",
-      "description": "Production-ready animation patterns for React / Next.js \u2014 button, modal, toast, stagger, page transitions, exit animations, scroll, and layout \u2014 built on motion-foundations tokens and springs. Use when animating a specific UI element in React or Next.js \u2014 butt"
+      "description": "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion-foundations tokens and springs. Use when animating a specific UI element in React or Next.js — butt"
     },
     {
       "name": "mybatis-patterns",
@@ -3836,14 +3843,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/nasiko-control-plane",
       "install_mode": "bundled",
-      "description": "Manage the experimental Nasiko CLI lifecycle through ECC \u2014 read-only status checks, consent-gated install of the pinned qualified version with dry-run preview, and ownership-checked uninstall, under explicit telemetry and secrets boundaries. Use when the user "
+      "description": "Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinned qualified version with dry-run preview, and ownership-checked uninstall, under explicit telemetry and secrets boundaries. Use when the user "
     },
     {
       "name": "nestjs-patterns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/nestjs-patterns",
       "install_mode": "bundled",
-      "description": "NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends. Use when building or reviewing a NestJS backend \u2014 modules, providers, DTO validation, guards, or intercept"
+      "description": "NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends. Use when building or reviewing a NestJS backend — modules, providers, DTO validation, guards, or intercept"
     },
     {
       "name": "netmiko-ssh-automation",
@@ -3878,7 +3885,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/nextjs-turbopack",
       "install_mode": "bundled",
-      "description": "Next.js 16+ and Turbopack guidance \u2014 incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middleware.ts to proxy.ts filename change. Use when developing or debugging Next.js 16+ apps, diagnosing sl"
+      "description": "Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middleware.ts to proxy.ts filename change. Use when developing or debugging Next.js 16+ apps, diagnosing sl"
     },
     {
       "name": "nodejs-keccak256",
@@ -3913,7 +3920,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/offensive-osint",
       "install_mode": "bundled",
-      "description": "Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, GraphQL/Swagger/REST discovery, identity fabric (Entra/Okta/ADFS/Google/SAML/M365 deep \u2014 Teams/SharePoin"
+      "description": "Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, GraphQL/Swagger/REST discovery, identity fabric (Entra/Okta/ADFS/Google/SAML/M365 deep — Teams/SharePoin"
     },
     {
       "name": "offers",
@@ -3934,7 +3941,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/okta-attack",
       "install_mode": "bundled",
-      "description": "Okta-as-IdP red-team attack chain \u2014 tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kit"
+      "description": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kit"
     },
     {
       "name": "onboarding",
@@ -3962,14 +3969,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/openclaw-persona-forge",
       "install_mode": "bundled",
-      "description": "\u4e3a OpenClaw AI Agent \u953b\u9020\u5b8c\u6574\u7684\u9f99\u867e\u7075\u9b42\u65b9\u6848\u3002\u6839\u636e\u7528\u6237\u504f\u597d\u6216\u968f\u673a\u62bd\u5361\uff0c \u8f93\u51fa\u8eab\u4efd\u5b9a\u4f4d\u3001\u7075\u9b42\u63cf\u8ff0(SOUL.md)\u3001\u89d2\u8272\u5316\u5e95\u7ebf\u89c4\u5219\u3001\u540d\u5b57\u548c\u5934\u50cf\u751f\u56fe\u63d0\u793a\u8bcd\u3002 \u5982\u5f53\u524d\u73af\u5883\u63d0\u4f9b\u5df2\u5ba1\u6838\u7684\u751f\u56fe skill\uff0c\u53ef\u81ea\u52a8\u751f\u6210\u7edf\u4e00\u98ce\u683c\u5934\u50cf\u56fe\u7247\u3002 \u5f53\u7528\u6237\u9700\u8981\u521b\u5efa\u3001\u8bbe\u8ba1\u6216\u5b9a\u5236 OpenClaw \u9f99\u867e\u7075\u9b42\u65f6\u4f7f\u7528\u3002 \u4e0d\u9002\u7528\u4e8e\uff1a\u5fae\u8c03\u5df2\u6709 SOUL.md\u3001\u975e OpenClaw \u5e73\u53f0\u7684\u89d2\u8272\u8bbe\u8ba1\u3001\u7eaf\u5de5\u5177\u578b\u65e0\u6027\u683c Agent\u3002 \u89e6\u53d1\u8bcd\uff1a\u9f99\u867e\u7075\u9b42\u3001\u867e\u9b42\u3001OpenClaw \u7075\u9b42\u3001\u517b\u867e\u7075\u9b42\u3001\u9f99\u867e\u89d2\u8272\u3001\u9f99\u867e\u5b9a\u4f4d\u3001 \u9f99\u867e\u5267\u672c\u6740\u89d2\u8272\u3001\u9f99\u867e\u6e38\u620f\u89d2\u8272\u3001"
+      "description": "为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡， 输出身份定位、灵魂描述(SOUL.md)、角色化底线规则、名字和头像生图提示词。 如当前环境提供已审核的生图 skill，可自动生成统一风格头像图片。 当用户需要创建、设计或定制 OpenClaw 龙虾灵魂时使用。 不适用于：微调已有 SOUL.md、非 OpenClaw 平台的角色设计、纯工具型无性格 Agent。 触发词：龙虾灵魂、虾魂、OpenClaw 灵魂、养虾灵魂、龙虾角色、龙虾定位、 龙虾剧本杀角色、龙虾游戏角色、"
     },
     {
       "name": "openmontage",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/openmontage",
       "install_mode": "bundled",
-      "description": "Open-source agentic video production system (OpenMontageInc/OpenMontage) with 12 production pipelines, 100+ tools, 141 built-in skills, Piper offline TTS, Remotion composer, and HyperFrames rendering \u2014 turns your AI coding agent into a full end-to-end video st"
+      "description": "Open-source agentic video production system (OpenMontageInc/OpenMontage) with 12 production pipelines, 100+ tools, 141 built-in skills, Piper offline TTS, Remotion composer, and HyperFrames rendering — turns your AI coding agent into a full end-to-end video st"
     },
     {
       "name": "opensource-pipeline",
@@ -3990,42 +3997,42 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/orch-add-feature",
       "install_mode": "bundled",
-      "description": "Orchestrate building a brand-new feature end to end \u2014 research, plan, TDD implementation, review, and gated commit \u2014 by delegating each phase to the matching ECC agent. Use when adding a capability that does not exist yet."
+      "description": "Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit — by delegating each phase to the matching ECC agent. Use when adding a capability that does not exist yet."
     },
     {
       "name": "orch-build-mvp",
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/orch-build-mvp",
       "install_mode": "bundled",
-      "description": "Orchestrate bootstrapping a working MVP from a design or spec document \u2014 ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generator-evaluator build loop with review and gated feat commits. Use when a design or sp"
+      "description": "Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generator-evaluator build loop with review and gated feat commits. Use when a design or sp"
     },
     {
       "name": "orch-change-feature",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/orch-change-feature",
       "install_mode": "bundled",
-      "description": "Orchestrate altering an existing, working feature to new desired behavior \u2014 update its tests to the new spec, change the implementation to match, review, and gated commit. Use when behavior is not broken but should be different."
+      "description": "Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to match, review, and gated commit. Use when behavior is not broken but should be different."
     },
     {
       "name": "orch-fix-defect",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/orch-fix-defect",
       "install_mode": "bundled",
-      "description": "Orchestrate fixing a bug \u2014 reproduce it as a failing regression test, fix to green, review, and gated commit \u2014 by delegating each phase to the matching ECC agent. Use when existing behavior is broken or wrong."
+      "description": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delegating each phase to the matching ECC agent. Use when existing behavior is broken or wrong."
     },
     {
       "name": "orch-pipeline",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/orch-pipeline",
       "install_mode": "bundled",
-      "description": "Shared orchestration engine behind the orch-* skill family \u2014 the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and command map, and two human gates (plan approval, commit confirmation) that orch-* operation skills delegate to. Use indi"
+      "description": "Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and command map, and two human gates (plan approval, commit confirmation) that orch-* operation skills delegate to. Use indi"
     },
     {
       "name": "orch-refine-code",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/orch-refine-code",
       "install_mode": "bundled",
-      "description": "Orchestrate a behavior-preserving refactor \u2014 confirm tests are green, restructure without changing behavior, keep tests green, review, and gated commit. Use when the structure should improve but behavior must not change."
+      "description": "Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and gated commit. Use when the structure should improve but behavior must not change."
     },
     {
       "name": "os-ask-simple",
@@ -4186,14 +4193,14 @@
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-customer-support",
       "install_mode": "bundled",
-      "description": "Manage customer support \u2014 track tickets, respond, escalate issues."
+      "description": "Manage customer support — track tickets, respond, escalate issues."
     },
     {
       "name": "persona-event-coordinator",
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-event-coordinator",
       "install_mode": "bundled",
-      "description": "Plan and manage events \u2014 scheduling, invitations, and logistics."
+      "description": "Plan and manage events — scheduling, invitations, and logistics."
     },
     {
       "name": "persona-exec-assistant",
@@ -4207,42 +4214,42 @@
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-hr-coordinator",
       "install_mode": "bundled",
-      "description": "Handle HR workflows \u2014 onboarding, announcements, and employee comms."
+      "description": "Handle HR workflows — onboarding, announcements, and employee comms."
     },
     {
       "name": "persona-it-admin",
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-it-admin",
       "install_mode": "bundled",
-      "description": "Administer IT \u2014 monitor security and configure Workspace."
+      "description": "Administer IT — monitor security and configure Workspace."
     },
     {
       "name": "persona-project-manager",
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-project-manager",
       "install_mode": "bundled",
-      "description": "Coordinate projects \u2014 track tasks, schedule meetings, and share docs."
+      "description": "Coordinate projects — track tasks, schedule meetings, and share docs."
     },
     {
       "name": "persona-researcher",
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-researcher",
       "install_mode": "bundled",
-      "description": "Organize research \u2014 manage references, notes, and collaboration."
+      "description": "Organize research — manage references, notes, and collaboration."
     },
     {
       "name": "persona-sales-ops",
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-sales-ops",
       "install_mode": "bundled",
-      "description": "Manage sales workflows \u2014 track deals, schedule calls, client comms."
+      "description": "Manage sales workflows — track deals, schedule calls, client comms."
     },
     {
       "name": "persona-team-lead",
       "category": "07-google-workspace",
       "path": "skills/07-google-workspace/persona-team-lead",
       "install_mode": "bundled",
-      "description": "Lead a team \u2014 run standups, coordinate tasks, and communicate."
+      "description": "Lead a team — run standups, coordinate tasks, and communicate."
     },
     {
       "name": "pixabay-sfx",
@@ -4263,14 +4270,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/plan-orchestrate",
       "install_mode": "bundled",
-      "description": "Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the step identifier and scope in the command's own documented argument form. Generative only \u2014 never invokes commands itsel"
+      "description": "Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the step identifier and scope in the command's own documented argument form. Generative only — never invokes commands itsel"
     },
     {
       "name": "plankton-code-quality",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/plankton-code-quality",
       "install_mode": "bundled",
-      "description": "Write-time code quality enforcement using Plankton \u2014 auto-formatting, linting, and Claude-powered fixes on every file edit via hooks. Use when setting up write-time formatting, linting, or auto-fix hooks on file edits."
+      "description": "Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks. Use when setting up write-time formatting, linting, or auto-fix hooks on file edits."
     },
     {
       "name": "planning-and-task-breakdown",
@@ -4354,7 +4361,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/pptx",
       "install_mode": "bundled",
-      "description": "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted conte"
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted conte"
     },
     {
       "name": "pr",
@@ -4389,7 +4396,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/prisma-patterns",
       "install_mode": "bundled",
-      "description": "Prisma ORM patterns for TypeScript backends \u2014 schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records, $transaction timeouts, migrate dev resetting the DB, @updatedAt skipped on bulk writes, a"
+      "description": "Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records, $transaction timeouts, migrate dev resetting the DB, @updatedAt skipped on bulk writes, a"
     },
     {
       "name": "product-capability",
@@ -4403,7 +4410,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/product-lens",
       "install_mode": "bundled",
-      "description": "Validate the why before building through four product diagnostics \u2014 a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review scoring product-market-fit signals, a user journey audit measuring time-to-value, "
+      "description": "Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review scoring product-market-fit signals, a user journey audit measuring time-to-value, "
     },
     {
       "name": "product-marketing",
@@ -4452,7 +4459,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/prompt-optimizer",
       "install_mode": "bundled",
-      "description": "Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and rationale \u2014 advisory only, never executes the task. Use when the user says 'optimize prompt', 'imp"
+      "description": "Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and rationale — advisory only, never executes the task. Use when the user says 'optimize prompt', 'imp"
     },
     {
       "name": "prospecting",
@@ -4494,7 +4501,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/python-testing",
       "install_mode": "bundled",
-      "description": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests \u2014 fixtures, mocks, parametrization, or coverage."
+      "description": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests — fixtures, mocks, parametrization, or coverage."
     },
     {
       "name": "pytorch-patterns",
@@ -4557,14 +4564,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/ralphinho-rfc-pipeline",
       "install_mode": "bundled",
-      "description": "Split an RFC into a multi-agent execution DAG \u2014 decompose into work units with dependencies and acceptance tests, run research, plan, implement, test, and review per unit, then merge through a queue with re-based branches and final system verification. Use whe"
+      "description": "Split an RFC into a multi-agent execution DAG — decompose into work units with dependencies and acceptance tests, run research, plan, implement, test, and review per unit, then merge through a queue with re-based branches and final system verification. Use whe"
     },
     {
       "name": "react-native-patterns",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/react-native-patterns",
       "install_mode": "bundled",
-      "description": "React Native and Expo app patterns \u2014 Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant lists, NativeWind/StyleSheet styling, native APIs, and secure storage. Use when building or editing Reac"
+      "description": "React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant lists, NativeWind/StyleSheet styling, native APIs, and secure storage. Use when building or editing Reac"
     },
     {
       "name": "react-patterns",
@@ -4578,7 +4585,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/react-performance",
       "install_mode": "bundled",
-      "description": "React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://github.com/vercel-labs/agent-skills). Organizes 70+ rules across 8 priority categories \u2014 waterfalls, bundle size, server-side, client fetching, "
+      "description": "React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://github.com/vercel-labs/agent-skills). Organizes 70+ rules across 8 priority categories — waterfalls, bundle size, server-side, client fetching, "
     },
     {
       "name": "react-testing",
@@ -4900,14 +4907,14 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/recon-scope-triage",
       "install_mode": "bundled",
-      "description": "Triage ASM/recon output for ownership before testing \u2014 separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the brand name, so for any target whose name is a common/dictionary word, the output is dominated by ass"
+      "description": "Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the brand name, so for any target whose name is a common/dictionary word, the output is dominated by ass"
     },
     {
       "name": "recsys-pipeline-architect",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/recsys-pipeline-architect",
       "install_mode": "bundled",
-      "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source\u2192Hydrator\u2192Filter\u2192Scorer\u2192Selector\u2192SideEffect framework popularized by xAI's open-sourced For You algorithm. Use this skill whenever the user is building any system that pick"
+      "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's open-sourced For You algorithm. Use this skill whenever the user is building any system that pick"
     },
     {
       "name": "recursive-decision-ledger",
@@ -4928,14 +4935,14 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/redteam-mindset",
       "install_mode": "bundled",
-      "description": "Red-team operator discipline \u2014 the mindset corrections that separate offensive testing from defensive WAPT. Built from authorized red-team work where conservative defaults caused multiple findings to be missed and one to be incorrectly retracted. Use at the ST"
+      "description": "Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT. Built from authorized red-team work where conservative defaults caused multiple findings to be missed and one to be incorrectly retracted. Use at the ST"
     },
     {
       "name": "redteam-report-template",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/redteam-report-template",
       "install_mode": "bundled",
-      "description": "Client-facing red-team deliverable format \u2014 codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (not bug-bounty platform reports). Different audience, different tone, different cade"
+      "description": "Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (not bug-bounty platform reports). Different audience, different tone, different cade"
     },
     {
       "name": "referrals",
@@ -4949,14 +4956,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/regex-vs-llm-structured-text",
       "install_mode": "bundled",
-      "description": "Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline \u2014 regex extraction handles 95%+ cheaply, a confidence scorer flags low-confidence items, and an LLM validator fixes only the edge cas"
+      "description": "Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ cheaply, a confidence scorer flags low-confidence items, and an LLM validator fixes only the edge cas"
     },
     {
       "name": "regression-hunting",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/regression-hunting",
       "install_mode": "bundled",
-      "description": "Use when re-testing a target you've hunted before, on a retainer/continuous-scope program, or any time the question is \"what changed since last time?\" rather than \"what's here?\". Diff-based hunting against the deterministic `cbh diff` engine \u2014 surfaces new ass"
+      "description": "Use when re-testing a target you've hunted before, on a retainer/continuous-scope program, or any time the question is \"what changed since last time?\" rather than \"what's here?\". Diff-based hunting against the deterministic `cbh diff` engine — surfaces new ass"
     },
     {
       "name": "release",
@@ -5075,7 +5082,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/remotion-video-creation",
       "install_mode": "bundled",
-      "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion \u2014 animations, audio, captions, charts, or transitions."
+      "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio, captions, charts, or transitions."
     },
     {
       "name": "replica-architect",
@@ -5166,7 +5173,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/report-writing",
       "install_mode": "bundled",
-      "description": "Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi \u2014 report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement formula, severity decision guide, downgrade counters, pre-submit checklist. Validati"
+      "description": "Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement formula, severity decision guide, downgrade counters, pre-submit checklist. Validati"
     },
     {
       "name": "request-progress",
@@ -5215,7 +5222,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/reverse-any-video",
       "install_mode": "bundled",
-      "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or \u300c\u590d\u523b\u8fd9\u4e2a\u89c6\u9891\u300d\u300c\u7167\u7740\u8fd9\u4e2a\u89c6\u9891\u505a\u4e00\u4e2a\u300d."
+      "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」."
     },
     {
       "name": "reverse-engineer-anything",
@@ -5250,7 +5257,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/rules-distill",
       "install_mode": "bundled",
-      "description": "Scan skills to extract cross-cutting principles and distill them into rules \u2014 append, revise, or create new rule files. Use when the same principle keeps recurring across skills and belongs in a rule file instead."
+      "description": "Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files. Use when the same principle keeps recurring across skills and belongs in a rule file instead."
     },
     {
       "name": "rust-patterns",
@@ -5264,7 +5271,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/rust-testing",
       "install_mode": "bundled",
-      "description": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology. Use when writing Rust tests \u2014 unit, integration, async, property-based, or coverage."
+      "description": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology. Use when writing Rust tests — unit, integration, async, property-based, or coverage."
     },
     {
       "name": "safe-refactor",
@@ -5348,7 +5355,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/scientific-thinking-scholar-evaluation",
       "install_mode": "bundled",
-      "description": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedback. Use when evaluating academic or scientific work \u2014 papers, proposals, methods sections, or evide"
+      "description": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedback. Use when evaluating academic or scientific work — papers, proposals, methods sections, or evide"
     },
     {
       "name": "screenpipe",
@@ -5369,7 +5376,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/seam-craft",
       "install_mode": "bundled",
-      "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos \u2014 the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut o"
+      "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut o"
     },
     {
       "name": "search-first",
@@ -5523,7 +5530,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-flow",
       "install_mode": "bundled",
-      "description": "FLOW framework integration: evidence-led SEO using the Find \u2192 Leverage \u2192 Optimize \u2192 Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base (41 prompts, CC BY 4.0). Use when user says \"FLOW\", \"FLOW framework\", \"seo flow\", \"evidence-led SEO\", "
+      "description": "FLOW framework integration: evidence-led SEO using the Find → Leverage → Optimize → Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base (41 prompts, CC BY 4.0). Use when user says \"FLOW\", \"FLOW framework\", \"seo flow\", \"evidence-led SEO\", "
     },
     {
       "name": "seo-geo",
@@ -5614,7 +5621,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/seo-project-setup",
       "install_mode": "bundled",
-      "description": "Populate a project's shared OpenSEO context \u2014 site scope, goals, positioning, competitors, key pages, and preferences \u2014 plus MCP checks and Search Console intake."
+      "description": "Populate a project's shared OpenSEO context — site scope, goals, positioning, competitors, key pages, and preferences — plus MCP checks and Search Console intake."
     },
     {
       "name": "seo-publish",
@@ -5733,7 +5740,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/skill-comply",
       "install_mode": "bundled",
-      "description": "Visualize whether skills, rules, and agent definitions are actually followed \u2014 auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full tool call timelines. Use when checking w"
+      "description": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full tool call timelines. Use when checking w"
     },
     {
       "name": "skill-creator",
@@ -5831,7 +5838,7 @@
       "category": "05-seo-and-marketing",
       "path": "skills/05-seo-and-marketing/social-publisher",
       "install_mode": "bundled",
-      "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, or Pinterest \u2014 or when managin"
+      "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, or Pinterest — or when managin"
     },
     {
       "name": "software-factory",
@@ -5859,7 +5866,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/springboot-patterns",
       "install_mode": "bundled",
-      "description": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work. Use when building or reviewing a Spring Boot backend \u2014 REST layer, services, data access, caching,"
+      "description": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work. Use when building or reviewing a Spring Boot backend — REST layer, services, data access, caching,"
     },
     {
       "name": "springboot-security",
@@ -5880,7 +5887,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/springboot-verification",
       "install_mode": "bundled",
-      "description": "Run the full Spring Boot verification loop \u2014 Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers integration tests with JaCoCo coverage, OWASP dependency and secret scans, and diff review \u2014 producing a pass/fail readin"
+      "description": "Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers integration tests with JaCoCo coverage, OWASP dependency and secret scans, and diff review — producing a pass/fail readin"
     },
     {
       "name": "standup",
@@ -5894,14 +5901,14 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/stock-footage",
       "install_mode": "bundled",
-      "description": "\u514d\u8d39\u5b9e\u62cd/\u6863\u6848\u7d20\u6750\u68c0\u7d22\u2014\u201416 \u4e2a\u514d\u767b\u5f55\u6216\u514d\u8d39\u6ce8\u518c\u7d20\u6750\u6e90\uff08NASA/Wikimedia/Archive.org/LOC/NARA/Mixkit/Pexels/Pixabay \u7b49\uff09\u7edf\u4e00\u641c\u7d22\u3001\u4e0b\u8f7d\u3001\u6eaf\u6e90\u6e05\u5355\u3002\u505a\u5b9e\u62cd\u6df7\u526a\u3001\u7eaa\u5f55\u7247\u611f\u3001\u7a7a\u955c B-roll \u7c7b\u89c6\u9891\u9700\u8981\u771f\u5b9e\u7d20\u6750\u65f6\u8c03\u7528\uff1b\u4e5f\u53ef\u4e3a\u6587\u7ae0\u914d\u56fe\u627e\u516c\u6709\u9886\u57df\u56fe\u3002\u53ea\u6536\u514d\u8d39/\u81ea\u7531\u8bb8\u53ef\u6e90\uff0c\u4e0e\u300c\u6570\u636e\u901a\u9053\u53ea\u7528\u514d\u767b\u5f55\u516c\u5f00\u6e90\u300d\u5b9a\u89c4\u540c\u6784\u3002"
+      "description": "免费实拍/档案素材检索——16 个免登录或免费注册素材源（NASA/Wikimedia/Archive.org/LOC/NARA/Mixkit/Pexels/Pixabay 等）统一搜索、下载、溯源清单。做实拍混剪、纪录片感、空镜 B-roll 类视频需要真实素材时调用；也可为文章配图找公有领域图。只收免费/自由许可源，与「数据通道只用免登录公开源」定规同构。"
     },
     {
       "name": "story-lifecycle",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/story-lifecycle",
       "install_mode": "bundled",
-      "description": "Manage a file-based epic \u2192 story \u2192 sprint development loop without requiring an external project management tool. Creates and tracks epics, breaks them into user stories, assigns them to sprints, and drives implementation story by story. Use when starting a ne"
+      "description": "Manage a file-based epic → story → sprint development loop without requiring an external project management tool. Creates and tracks epics, breaks them into user stories, assigns them to sprints, and drives implementation story by story. Use when starting a ne"
     },
     {
       "name": "strategic-compact",
@@ -5922,7 +5929,7 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/style-sampling",
       "install_mode": "bundled",
-      "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", \u300c\u7528\u8fd9\u4e2a\u98ce\u683c\u505a\u4e00\u96c6\u300d. One video to "
+      "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to "
     },
     {
       "name": "subagent-driven-development",
@@ -5936,7 +5943,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/supply-chain-attack-recon",
       "install_mode": "bundled",
-      "description": "External recon for software supply-chain attack surface \u2014 package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection openings, container image registry exposure, SBOM mining, internal-package-name leakage, and CI/CD "
+      "description": "External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection openings, container image registry exposure, SBOM mining, internal-package-name leakage, and CI/CD "
     },
     {
       "name": "surgical-patch",
@@ -5950,21 +5957,21 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/swift-actor-persistence",
       "install_mode": "bundled",
-      "description": "Thread-safe data persistence in Swift using actors \u2014 in-memory cache with file-backed storage, eliminating data races by design. Use when persisting data in Swift and a data race or thread-safety problem needs designing out."
+      "description": "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design. Use when persisting data in Swift and a data race or thread-safety problem needs designing out."
     },
     {
       "name": "swift-concurrency-6-2",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/swift-concurrency-6-2",
       "install_mode": "bundled",
-      "description": "Swift 6.2 Approachable Concurrency \u2014 single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types. Use when adopting Swift 6.2 concurrency \u2014 offloading with @concurrent or resolving main-actor isolation"
+      "description": "Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types. Use when adopting Swift 6.2 concurrency — offloading with @concurrent or resolving main-actor isolation"
     },
     {
       "name": "swift-protocol-di-testing",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/swift-protocol-di-testing",
       "install_mode": "bundled",
-      "description": "Protocol-based dependency injection for testable Swift code \u2014 mock file system, network, and external APIs using focused protocols and Swift Testing. Use when Swift code needs testing and file system, network, or external APIs must be mocked."
+      "description": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing. Use when Swift code needs testing and file system, network, or external APIs must be mocked."
     },
     {
       "name": "swiftui-patterns",
@@ -5985,7 +5992,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/taste",
       "install_mode": "bundled",
-      "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family \u2014 a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipeline chaining ECC's video skills from b-r"
+      "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipeline chaining ECC's video skills from b-r"
     },
     {
       "name": "taste-application",
@@ -6048,7 +6055,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/team-agent-orchestration",
       "install_mode": "bundled",
-      "description": "Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibility, and merge gates. Use when coordinating multiple agents in parallel across branches or worktrees \u2014 multi-agent fan-ou"
+      "description": "Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibility, and merge gates. Use when coordinating multiple agents in parallel across branches or worktrees — multi-agent fan-ou"
     },
     {
       "name": "team-builder",
@@ -6132,7 +6139,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/tinystruct-patterns",
       "install_mode": "bundled",
-      "description": "Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinystruct \u2014 including generating the bin/dispatcher and bin/dispatcher.cmd launcher scripts when a project lacks them, creat"
+      "description": "Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinystruct — including generating the bin/dispatcher and bin/dispatcher.cmd launcher scripts when a project lacks them, creat"
     },
     {
       "name": "to-questionnaire",
@@ -6181,7 +6188,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/triage-validation",
       "install_mode": "bundled",
-      "description": "Finding validation before writing any report \u2014 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionally valid with chain table, CVSS 3.1 quick reference, severity decision guide, report title formula, 60-second pre-submit "
+      "description": "Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionally valid with chain table, CVSS 3.1 quick reference, severity decision guide, report title formula, 60-second pre-submit "
     },
     {
       "name": "typescript-patterns",
@@ -6230,7 +6237,7 @@
       "category": "03-design-and-ui",
       "path": "skills/03-design-and-ui/uipro-design-system",
       "install_mode": "bundled",
-      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive\u2192semantic\u2192component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-complian"
+      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-complian"
     },
     {
       "name": "ultracave",
@@ -6244,7 +6251,7 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/uncloud",
       "install_mode": "bundled",
-      "description": "Use when managing an Uncloud cluster \u2014 deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspecting logs, or managing machines and volumes with the `uc` CLI."
+      "description": "Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspecting logs, or managing machines and volumes with the `uc` CLI."
     },
     {
       "name": "unified-memory",
@@ -6342,14 +6349,14 @@
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/videodb",
       "install_mode": "bundled",
-      "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK \u2014 upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and reframe, do timeline edits (subtitles, overl"
+      "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and reframe, do timeline edits (subtitles, overl"
     },
     {
       "name": "videolingo",
       "category": "01-video-and-audio",
       "path": "skills/01-video-and-audio/videolingo",
       "install_mode": "bundled",
-      "description": "Netflix-level automated AI video translation, semantic subtitle splitting, alignment, and voice-cloned dubbing studio (Huanshere/VideoLingo) \u2014 translates videos into any language with burned-in dual subtitles and multi-provider TTS/voice cloning."
+      "description": "Netflix-level automated AI video translation, semantic subtitle splitting, alignment, and voice-cloned dubbing studio (Huanshere/VideoLingo) — translates videos into any language with burned-in dual subtitles and multi-provider TTS/voice cloning."
     },
     {
       "name": "visa-doc-translate",
@@ -6370,7 +6377,7 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/vmware-vcenter-attack",
       "install_mode": "bundled",
-      "description": "VMware vSphere / vCenter Server external attack matrix \u2014 version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021-21985 vSAN plugin RCE, CVE-2022-22954 Workspace ONE SSTI, CVE-2023-20887 Aria RCE, CVE-2024-37085 E"
+      "description": "VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021-21985 vSAN plugin RCE, CVE-2022-22954 Workspace ONE SSTI, CVE-2023-20887 Aria RCE, CVE-2024-37085 E"
     },
     {
       "name": "vue-patterns",
@@ -6426,14 +6433,14 @@
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/web2-recon",
       "install_mode": "bundled",
-      "description": "Web2 recon pipeline \u2014 subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing (ffuf), JS analysis (LinkFinder, SecretFinder), continuous monitoring (new subdomain "
+      "description": "Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing (ffuf), JS analysis (LinkFinder, SecretFinder), continuous monitoring (new subdomain "
     },
     {
       "name": "web3-audit",
       "category": "06-security-and-auditing",
       "path": "skills/06-security-and-auditing/web3-audit",
       "install_mode": "bundled",
-      "description": "Smart contract security audit \u2014 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy), pre-dive kill signals (TVL < $500K etc), Foundry PoC template, grep patterns"
+      "description": "Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy), pre-dive kill signals (TVL < $500K etc), Foundry PoC template, grep patterns"
     },
     {
       "name": "webapp-testing",
@@ -6454,14 +6461,14 @@
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/weekly-digests",
       "install_mode": "bundled",
-      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week \u2014 each receiving the prior week's carry-forward block \u2014 to produce one chapter per"
+      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week — each receiving the prior week's carry-forward block — to produce one chapter per"
     },
     {
       "name": "what-the",
       "category": "04-engineering-and-workflow",
       "path": "skills/04-engineering-and-workflow/what-the",
       "install_mode": "bundled",
-      "description": "What the? Use when the user wants a plain-English breakdown of something technical \u2014 the who, what, where, why, and when."
+      "description": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when."
     },
     {
       "name": "windows-desktop-e2e",
