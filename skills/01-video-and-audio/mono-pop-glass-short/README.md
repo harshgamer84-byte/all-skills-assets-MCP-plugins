@@ -18,4 +18,13 @@ Reusable Agent Skill for producing **Mono Pop // Liquid Glass** mixed-media 2D/3
 - `scripts/cutout_sprites.py`: v4 fur-safe sprite extraction (`--vision` macOS / `--fur-matte` cross-platform / `--newsprint-card` B&W portrait cards) with alpha color-unmixing decontamination and split Obsidian/Hot-Magenta `--fur-audit` sheets.
 - `scripts/prep_shorts_audio.py`: Silence-tightening, pitch-preserved Shorts tempo, monotonic `words.json`, and 24 fps `voice_rms_24fps.json`.
 - `scripts/synth_mono_pop_score.py`: 3-act neo-Rhodes & glass-bell score + 12 tactile Foley SFX (`bubble_pop`, `glass_shimmer`, `keyword_radiate`, `paper_slide`, `paper_rip`, `plush_boop`, etc.) normalized to `-14.0 LUFS`.
+- `scripts/render_mono_pop_short.py`: Fast cross-platform multi-worker headless Chromium (`1080x1920 @ 24 fps`) + FFmpeg renderer (no HyperFrames CLI required).
 - `scripts/qa_mono_pop_short.py`: `CRF 21` `1080x1920` Shorts master + `480x854` inline preview + `ffprobe` loudness audit + 24-frame decoded QA sheet.
+
+## Produced Sample Short (`examples/`)
+
+- **`The Fake Price Trap`** (*The Economist* Decoy Effect Experiment — MIT Sloan 2008, `49.0s`, `24 fps`, `-14 LUFS` target, `$0` AI video credits):
+  - `examples/the_fake_price_trap_preview_480x854.mp4` — Compact playable preview MP4.
+  - `examples/the_fake_price_trap_cover.jpg` — `1080x1920` Shorts cover frame.
+  - `examples/the_fake_price_trap_contact_sheet.jpg` — 24-frame decoded H.264 QA contact sheet.
+
