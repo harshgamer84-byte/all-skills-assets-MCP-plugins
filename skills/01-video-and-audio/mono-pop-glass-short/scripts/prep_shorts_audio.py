@@ -184,8 +184,10 @@ def transcribe_words(wav_16k: str, whisper_prefix: str, model_arg: Optional[str]
     # Cross-platform fallback via faster-whisper if installed
     try:
         from faster_whisper import WhisperModel  # type: ignore
+        with wave.open(wav_16k, "rb") as wf:
+            audio_np = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
         model = WhisperModel("small.en", device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(wav_16k, word_timestamps=True)
+        segs, _ = model.transcribe(audio_np, word_timestamps=True)
         words = []
         for seg in segs:
             for w in seg.words or []:
