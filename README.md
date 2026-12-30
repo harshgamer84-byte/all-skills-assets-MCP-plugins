@@ -1,6 +1,6 @@
 # All Skills, Assets, MCPs & Plugins
 
-> **Complete, cleanly categorized AI agent toolkit** — **936 skills** (934 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **10 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `ffmpeg-skill`, `manim`, `magicui`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, `~/animation-toolkit`, etc.), security audit, and strict onboarding instructions for AI agents.
+> **Complete, cleanly categorized AI agent toolkit** — **938 skills** (936 bundled + 2 official website-prompt installs), **283 Agency Agent specialist personas**, creative asset libraries (99 film/color/LUT styles + Blender MCP addon), **10 MCP server configs** (+ Higgsfield & Vercel remote MCPs), plugins, CLIs (`jcode`, `earshot`, `ffmpeg-skill`, `manim`, `magicui`, `rea-agents`, `higgsfield`, `inworld`, `hyperframes`, `skillspector`, `OpenMontage`, `VideoLingo`, `~/animation-toolkit`, etc.), security audit, and strict onboarding instructions for AI agents.
 
 ## 🤖 FOR AI AGENTS CLONING THIS REPOSITORY (READ FIRST)
 
@@ -23,10 +23,10 @@ If a user gives you this repository to install or replicate their environment:
 |---|---|
 | [`AGENTS.md`](./AGENTS.md) | Mandatory installation & itemized reporting protocol for all AI agents |
 | [`CLAUDE.md`](./CLAUDE.md) | Pointer for Claude Code / Antigravity / Cursor / Codex |
-| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 936 skills with paths, modes, and descriptions |
+| [`MANIFEST.json`](./MANIFEST.json) | Machine-readable catalog of all 938 skills with paths, modes, and descriptions |
 | [`MANUAL_WEBSITE_PROMPTS.md`](./MANUAL_WEBSITE_PROMPTS.md) | Items requiring official website prompts, consent gates, OAuth logins, desktop apps, or API keys |
 | [`install.sh`](./install.sh) | One-command installer (`--skills-only` or `--all`) |
-| [`skills/`](./skills/) | 934 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
+| [`skills/`](./skills/) | 936 bundled skills + 2 `*-INSTALL-ONLY` stubs sorted into 8 clean categories |
 | [`assets/`](./assets/) & [`assets/README.md`](./assets/README.md) | Lemo-Opuscar 99-style cinema library (`~/lemo-opuscar`), 283 Agency Agents personas, Blender MCP addon, AweShell demo |
 | [`mcps/`](./mcps/) & [`mcps/README.md`](./mcps/README.md) | Secret-free `~/.mcp.json` template (`context7`, `playwright`, `supabase`, `vercel`, `inworld`, `blender`, `earshot`, `rea`, `ffmpeg-skill`, `magicui`) + remote MCP guides (`higgsfield`) |
 | [`plugins/`](./plugins/) & [`plugins/README.md`](./plugins/README.md) | Claude Code / agent plugin marketplaces & installation commands |
@@ -40,14 +40,14 @@ If a user gives you this repository to install or replicate their environment:
 | Category | Count | Folder |
 |---|---:|---|
 | 01. Video & Audio Production | 61 | [`skills/01-video-and-audio/`](./skills/01-video-and-audio/) |
-| 02. Animation, Motion & 3D | 14 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
+| 02. Animation, Motion & 3D | 15 | [`skills/02-animation-and-3d/`](./skills/02-animation-and-3d/) |
 | 03. Design Systems & UI/UX | 55 | [`skills/03-design-and-ui/`](./skills/03-design-and-ui/) |
-| 04. Engineering, Coding & Agent Workflows | 432 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
+| 04. Engineering, Coding & Agent Workflows | 433 | [`skills/04-engineering-and-workflow/`](./skills/04-engineering-and-workflow/) |
 | 05. SEO, Content & Marketing | 135 | [`skills/05-seo-and-marketing/`](./skills/05-seo-and-marketing/) |
 | 06. Security & Auditing | 119 | [`skills/06-security-and-auditing/`](./skills/06-security-and-auditing/) |
 | 07. Google Workspace (`gws`) | 95 | [`skills/07-google-workspace/`](./skills/07-google-workspace/) |
 | 08. Research, Scraping & Data | 25 | [`skills/08-research-and-data/`](./skills/08-research-and-data/) |
-| **Total** | **936** | — |
+| **Total** | **938** | — |
 
 ---
 
@@ -123,7 +123,7 @@ If a user gives you this repository to install or replicate their environment:
 </details>
 
 <details>
-<summary><strong>02. Animation, Motion & 3D (14 skills)</strong></summary>
+<summary><strong>02. Animation, Motion & 3D (15 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -131,6 +131,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`anatomy`](./skills/02-animation-and-3d/anatomy) | Bundled | Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plot... |
 | [`anima`](./skills/02-animation-and-3d/anima) | Bundled | Create crafted, accurate visualizations of anatomy, neurobiology, pharmacology, drugs, cells, and molecular biology. Show real biological structures and make their mechanisms vi... |
 | [`blender-motion-state-inspection`](./skills/02-animation-and-3d/blender-motion-state-inspection) | Bundled | Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough. |
+| [`bloodshot`](./skills/02-animation-and-3d/bloodshot) | Bundled | Direct, write, render and check Bloodshot films in Blood. Use for motion graphics, kinetic type, 3D modeling, materials, lights, simulation, cameras, acting, tracking, editin... |
 | [`factory-skill`](./skills/02-animation-and-3d/factory-skill) | Bundled | Turn a one line description of a factory ("a line that makes 2,000 e-bike motors a day", "a bakery that bakes 10,000 croissants an hour", "a battery cell gigafactory") into a si... |
 | [`manimce-best-practices`](./skills/02-animation-and-3d/manimce-best-practices) | Bundled | Trigger when: (1) User mentions "manim" or "Manim Community" or "ManimCE", (2) Code contains `from manim import *`, (3) User runs `manim` CLI commands, (4) Working with Scene, M... |
 | [`motion-advanced`](./skills/02-animation-and-3d/motion-advanced) | Bundled | Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full A... |
@@ -208,7 +209,7 @@ If a user gives you this repository to install or replicate their environment:
 </details>
 
 <details>
-<summary><strong>04. Engineering, Coding & Agent Workflows (432 skills)</strong></summary>
+<summary><strong>04. Engineering, Coding & Agent Workflows (433 skills)</strong></summary>
 
 | Skill | Mode | Description |
 |---|---|---|
@@ -241,6 +242,7 @@ If a user gives you this repository to install or replicate their environment:
 | [`benchmark-methodology`](./skills/04-engineering-and-workflow/benchmark-methodology) | Bundled | Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought... |
 | [`benchmark-optimization-loop`](./skills/04-engineering-and-workflow/benchmark-optimization-loop) | Bundled | Turn a user's improvement goal into a bounded benchmark-guided loop: define success and hard constraints, establish a baseline, test one-hypothesis variants, and promote the bes... |
 | [`bengali-nlp`](./skills/04-engineering-and-workflow/bengali-nlp) | Bundled | Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices for AI appli... |
+| [`blood`](./skills/04-engineering-and-workflow/blood) | Bundled | Write, test and ship Blood code, or work on the Blood compiler. Use when a task touches .blood files, a package.blood or workspace.blood, a Blood store directory, @derive, th... |
 | [`blueprint`](./skills/04-engineering-and-workflow/blueprint) | Bundled | Turn a one-line objective into a step-by-step construction plan for multi-session, multi-agent engineering projects: one-PR-sized steps with self-contained context briefs, depen... |
 | [`brownfield-retrospective`](./skills/04-engineering-and-workflow/brownfield-retrospective) | Bundled | Run the ECC engineering process retroactively against an existing project slice. Audit current state, reconstruct past decisions, produce a four-axis gap register (thinking, cod... |
 | [`browser-qa`](./skills/04-engineering-and-workflow/browser-qa) | Bundled | Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke checks, form and au... |
